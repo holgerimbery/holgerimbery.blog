@@ -16,7 +16,7 @@ tags:
   - governance
   - m365admincenter
   - microsoft365
-featured: true
+featured: false
 toc: true
 ---
 

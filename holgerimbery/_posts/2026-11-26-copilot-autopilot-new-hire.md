@@ -18,7 +18,7 @@ tags:
   - governance
   - ignite2026
   - microsoft365
-featured: true
+featured: false
 toc: true
 ---
 

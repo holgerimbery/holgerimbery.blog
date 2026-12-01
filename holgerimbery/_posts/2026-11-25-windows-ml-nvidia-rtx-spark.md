@@ -20,7 +20,7 @@ tags:
   - windows
   - windowsml
   - windowsonarm
-featured: true
+featured: false
 toc: true
 ---
 
