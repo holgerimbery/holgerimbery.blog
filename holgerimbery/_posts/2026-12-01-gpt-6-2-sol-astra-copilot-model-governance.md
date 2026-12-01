@@ -3,7 +3,7 @@ layout: post
 canonical_url: https://holgerimbery.blog/gpt-6-2-sol-astra-copilot-model-governance
 title: "New Models in Copilot: Who Decides, Who Pays and Who Has to Turn Them On"
 description: "GPT-6.2 Sol and GPT-6.2 Astra are rolling out in Microsoft Copilot, Copilot Cowork and Copilot Studio. The model quality is the smaller story. The bigger one is control: a subprocessor setting gates Astra, usage-based billing applies in Cowork and Copilot Studio, and model choice has become a governance and budget decision that admins need to own."
-date: 26-11-30
+date: 26-12-01
 author: admin
 slug: gpt-6-2-sol-astra-copilot-model-governance
 image: https://raw.githubusercontent.com/holgerimbery/holgerimbery.blog/main/holgerimbery/images/2026/12/chris-leipelt-4UgUpo3YdKk-unsplash.jpg
