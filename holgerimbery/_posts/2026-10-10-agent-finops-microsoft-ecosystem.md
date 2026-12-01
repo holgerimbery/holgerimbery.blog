@@ -1,9 +1,9 @@
 ---
 layout: post
 canonical_url: https://holgerimbery.blog/agent-finops-microsoft-ecosystem
-title: "Agent FinOps in the Microsoft Ecosystem - Rev2"
-description: "A living article on Copilot and agent costs. Where Copilot, Cowork, Copilot Studio, and Foundry agents show their costs, which controls actually stop spending, how to charge costs back, and what Microsoft has changed recently."
-date: 26-11-03
+title: "Agent FinOps in the Microsoft Ecosystem - Rev3"
+description: "A living article on Copilot and agent costs. Where Copilot, Cowork, Copilot Studio, and Foundry agents show their costs, which controls actually stop spending, how to charge costs back, and which controls are still in preview."
+date: 26-12-01
 author: admin
 slug: agent-finops-microsoft-ecosystem
 image: https://raw.githubusercontent.com/holgerimbery/holgerimbery.blog/main/holgerimbery/images/2026/10/immo-wegmann-lLRm3S-7Kfw-unsplash.jpg
@@ -48,7 +48,7 @@ Three things make agents harder than normal cloud costs.
 | Microsoft 365 Copilot | A license per user; agents are billed per use for people without one | Microsoft 365 admin center | Yes, a monthly limit per user |
 | Copilot Cowork | Copilot Credits per task, always | Microsoft 365 admin center | Yes, a monthly limit per user |
 | Copilot Studio | Copilot Credits per agent action | Power Platform admin center | Yes, a monthly limit per agent |
-| Foundry agents | Model tokens, tools, storage, compute | Azure Cost Management | No, budgets only warn |
+| Foundry agents | Model tokens, tools, storage, compute | Azure Cost Management | Only in preview: Foundry cost controls can block requests |
 
 Credit use in the first three comes out of one pool per tenant. Foundry is billed through Azure and is completely separate.
 
@@ -56,9 +56,9 @@ Credit use in the first three comes out of one pool per tenant. Foundry is bille
 
 ### Where it is and what it covers
 
-The cost screen for Copilot Credits is in the Microsoft 365 admin center under **Copilot > Cost management**. Microsoft's [usage-based billing overview](https://learn.microsoft.com/en-us/microsoft-365/copilot/usage-based-billing-overview-copilot-credits) (updated October 30, 2026) calls it "a centralized place to govern and monitor AI experiences". You can see usage by spending policy, user, group, agent, service, and funding source.
+The cost screen for Copilot Credits is in the Microsoft 365 admin center under **Copilot > Cost management**. Microsoft's [usage-based billing overview](https://learn.microsoft.com/en-us/copilot/plan/usage-based-billing-overview-copilot-credits) (updated November 17, 2026) calls it "a centralized place to govern and monitor AI experiences". You can see usage by spending policy, user, group, agent, service, and funding source.
 
-The list of covered services grew in October. The overview now names Cowork, advanced work in SharePoint and in OneDrive, the Work IQ API, Copilot Managed Runtime, Teams Phone Agent, and Code. Copilot Studio is a special case. You can [move it here](https://learn.microsoft.com/en-us/microsoft-365/copilot/usage-based-billing-manage-copilot-studio-costs) for chosen environments or agents, but you don't have to: "Copilot Studio environment and agent policies are opt-in". Until you do, the Power Platform admin center stays in charge. More on that under recent changes below.
+The overview names these covered services: Cowork, advanced work in SharePoint and in OneDrive, the Work IQ API, Copilot Managed Runtime, Teams Phone Agent, Code, Copilot Agents with Work IQ, Autopilot (Frontier), "Models with usage-based billing in Copilot Chat and Office", Opal, Clipchamp video creation, consecutive interpretation and Intelligent Call Delegation in Teams, Microsoft Copilot Studio, Contact Center Intelligence, and Windows 365 Agent. Copilot Studio is a special case. You can [move it here](https://learn.microsoft.com/en-us/microsoft-365/copilot/usage-based-billing-manage-copilot-studio-costs) for chosen environments or agents, but you don't have to: "Copilot Studio environment and agent policies are opt-in". Until you do, the Power Platform admin center stays in charge. More on that under Agent 365 cost management below.
 
 Before any of this can run, someone has to switch it on. The Configuration tab is where you turn on usage-based billing, pick how you pay (pay-as-you-go, pre-purchase, or capacity packs), and link an Azure subscription. The [USL and UBB page](https://learn.microsoft.com/en-us/microsoft-365/copilot/user-subscription-license-usage-based-billing) is clear: "Admins must set up a billing policy before a user can use" these experiences.
 
@@ -71,11 +71,11 @@ Spending policies are the main control. The rules are simple once you've read th
 * If a user is in several policies, only one applies: the one with the highest per-user limit, then the largest policy limit, then the newest. "The chosen policy applies in full and settings from other policies aren't combined."
 * When a user reaches the limit, "they lose access to agents and services for the rest of the month". Moving them to another group doesn't help: "Moving a user between groups or spending policies doesn't reset the user's consumption."
 * Policies cap spending. They "don't reserve or allocate Copilot Credits".
-* A policy can now cover people (users and groups) or resources (agents and environments). Resource-based policies are how Copilot Studio comes in. When both could apply, "a policy for the agent or its environment takes precedence over a policy for the person using the agent."
+* A policy can cover people (users and groups) or resources (agents and environments). Resource-based policies are how Copilot Studio comes in. When both could apply, "a policy for the agent or its environment takes precedence over a policy for the person using the agent."
 * Microsoft sets a floor for user limits: "Set at least 2,000 credits per user per month". A policy below that minimum can't be saved.
-* For Cowork, a policy can also limit which AI models people can use. Microsoft calls these "model profiles": a saved set of at least two models that you attach to a policy. They are "currently available only for Copilot Cowork".
+* For Cowork, a policy can also limit which AI models people can use. Microsoft calls these "model templates" (some pages still say "model profiles"): a saved set of at least two models that you attach to a policy. "Model templates currently apply only to Copilot Cowork."
 * Credits are used in a fixed order: capacity packs first, then the pre-purchase plan, then pay-as-you-go.
-* You can change a policy's billing method later. This used to be impossible. Since the [setup page](https://learn.microsoft.com/en-us/microsoft-365/copilot/usage-based-billing-copilot-credits-setup) was updated on October 2, 2026, it says: "Changing the billing method doesn't require you to delete and recreate the policy." Scope, limits, alerts, and services stay as they are.
+* You can change a policy's billing method later. The [setup page](https://learn.microsoft.com/en-us/copilot/implement/usage-based-billing-copilot-credits-setup) says: "Changing the billing method doesn't require you to delete and recreate the policy." Scope, limits, alerts, and services stay as they are.
 
 For Cowork, a spending policy does more than cap money. The [Cowork admin page](https://learn.microsoft.com/en-us/microsoft-365/copilot/cowork/cowork-admin-governance) says: "A spending policy is an access control, not only a budget." If someone isn't in a policy, they can't use Cowork.
 
@@ -84,7 +84,7 @@ The setting "Auto-apply new services" is on by default. Every new service Micros
 
 ### Who can do what
 
-The [setup page](https://learn.microsoft.com/en-us/microsoft-365/copilot/usage-based-billing-copilot-credits-setup) splits the work across roles, which helps if finance and IT share the job. Microsoft changed this on October 2, 2026: the AI and License admins can now edit policies, but no longer create them.
+The [setup page](https://learn.microsoft.com/en-us/microsoft-365/copilot/usage-based-billing-copilot-credits-setup) splits the work across roles, which helps if finance and IT share the job. The AI and License admins can edit policies, but they can't create them.
 
 | Role | What they can do |
 |---|---|
@@ -94,11 +94,11 @@ The [setup page](https://learn.microsoft.com/en-us/microsoft-365/copilot/usage-b
 
 For Copilot Studio, the [Copilot Studio cost page](https://learn.microsoft.com/en-us/microsoft-365/copilot/usage-based-billing-manage-copilot-studio-costs) suggests giving Power Platform admins the AI Administrator role and environment admins the AI Reader role. Makers need no new role. An existing Power Platform role doesn't turn into a Microsoft 365 role by itself.
 
-There is also an API now. The [Copilot Cost Management API](https://learn.microsoft.com/en-us/microsoft-365/copilot/extensibility/api/admin-settings/cost-management/overview) in Microsoft Graph can read the credit balance and create, change, and delete spending policies. It's in beta, and Microsoft says: "Use of these APIs in production applications is not supported." It works in credits only and leaves out prices and invoices.
+There is also an API. The [Copilot Cost Management API](https://learn.microsoft.com/en-us/microsoft-365/copilot/extensibility/api/admin-settings/cost-management/overview) in Microsoft Graph can read the credit balance and create, change, and delete spending policies. It's still in beta, and Microsoft says: "Use of these APIs in production applications is not supported." It works in credits only and leaves out prices and invoices.
 
 ### What users see
 
-In Cowork, a user can type `/cost` to see what a task used and how many credits they have left this month. The [/cost page](https://learn.microsoft.com/en-us/microsoft-365/copilot/usage-based-billing-copilot-credits-cost) (updated August 13, 2026) also says what it doesn't do: "It does not provide month-over-month trends, usage history". Microsoft says more is coming, including "new ways to view their credit consumption or request credits from their admin", but gives no date.
+A user can type `/cost` in Chat, Cowork, or Code to see what a task used and how many credits they have left this month. The [usage and /cost page](https://learn.microsoft.com/en-us/copilot/implement/usage-based-billing-copilot-credits-cost) (updated November 17, 2026) shows history, but only for the current month: users "See your overall credit usage, remaining balance, and session history for the current billing period." Anything longer is still missing. The page says they "don't provide month-over-month trends, usage history across billing periods, or long-range forecasts."
 
 Users can also ask for more credits. Admins can send those requests to their own IT portal or a ServiceNow workflow instead of handling them in the admin center.
 
@@ -127,7 +127,7 @@ The credit rates for each agent action are in [Understanding Microsoft Copilot L
 
 ### When the meter starts
 
-The [harnesses overview](https://learn.microsoft.com/en-us/microsoft-copilot-studio/harnesses-overview) (updated October 22, 2026) says: "The harness you use affects the billing, features, and capabilities of what you build."
+The [harnesses overview](https://learn.microsoft.com/en-us/microsoft-copilot-studio/harnesses-overview) (updated November 13, 2026) says: "The harness you use affects the billing, features, and capabilities of what you build."
 
 | Harness | What it's for | When charging starts |
 |---|---|---|
@@ -211,11 +211,12 @@ The [Foundry Agent Service pricing page](https://azure.microsoft.com/en-us/prici
 | Hosted agents (Agent Framework, LangGraph) | The container compute they run on, per hour |
 | Fabric, SharePoint, Bing grounding, Foundry IQ, Logic Apps connectors | Charged separately, on top of tokens |
 
-The [cost planning page](https://learn.microsoft.com/en-us/azure/foundry/concepts/manage-costs) (updated October 22, 2026) adds three things that catch teams in the second month:
+The [cost planning page](https://learn.microsoft.com/en-us/azure/foundry/concepts/manage-costs) (updated November 17, 2026) adds four things that catch teams in the second month:
 
 * Fine-tuning is charged three times, for training, hosting, and inference. A fine-tuned deployment costs money while it exists, even if nobody uses it.
 * Failed calls aren't automatically free: "HTTP status codes alone don't determine whether usage is billed."
-* There's no emergency brake. OpenAI offers hard spending limits; Azure OpenAI "doesn't currently provide this functionality."
+* A hard stop exists, but only in preview. The page lists "Cost controls (preview)" that "can send alerts or block requests" when spending or tokens reach a budget. You find them under Manage > Cost > Cost Control, or under Monitor > Cost Control in a project.
+* Costs per agent start in November 2026. "Agent usage before November 2026 isn't assigned to an agent", so older usage counts as direct model cost.
 
 ### Where you see the cost
 
@@ -235,30 +236,34 @@ The [cost planning page](https://learn.microsoft.com/en-us/azure/foundry/concept
 
 **Treat the model router mode as a cost setting.** Balanced picks cheaper models that stay within about 1 to 2% of the best quality. Cost mode allows about 5 to 6%. Quality mode ignores cost. The usable context window is limited by the smallest model behind the router.
 
-## Recent changes to cost management
+## Agent 365 cost management
 
-On September 25 Microsoft [announced](https://blogs.microsoft.com/blog/2026/09/25/introducing-the-new-copilot-with-home-code-and-autopilot/) that cost management will cover more services:
+Microsoft calls the cost side of the Microsoft 365 admin center "Agent 365 cost management". Agent 365 costs $15 per user (€13.00 on Microsoft's German page) or is included in E7. The [Agent 365 service description](https://learn.microsoft.com/en-us/office365/servicedescriptions/microsoft-agent-365/microsoft-agent-365) (updated November 20, 2026) lists the cost features: spending policies for tenants, groups, users, agents, and environments, chargeback to Azure subscriptions and resource groups, handing policy management to other people, and spend projections. Analytics and alerts for agents from other vendors are a premium feature there.
 
-> Cost management in Agent 365 is expanding beyond Cowork and Work IQ APIs to include Code and Copilot Managed Runtime, with support for agents built in Microsoft Copilot Studio planned for October.
->
-> <cite>Official Microsoft Blog, September 25, 2026</cite>
+### Copilot Studio in the Microsoft 365 admin center
 
-It has now arrived, as an opt-in. Since October 30, 2026, [Manage Copilot Studio costs in the Microsoft 365 admin center](https://learn.microsoft.com/en-us/microsoft-365/copilot/usage-based-billing-manage-copilot-studio-costs) explains how. You create a resource-based spending policy for specific agents, specific environments, or all environments. A policy for environments also covers "apps and workflows deployed in those environments". Changes can take up to 12 minutes to apply. In the Power Platform admin center, the capacity and agent screens show a note when an environment or agent is managed from the Microsoft 365 side.
+Copilot Studio costs can move here as an opt-in. Microsoft's Copilot Studio blog post [How to manage costs for Copilot Studio agents](https://techcommunity.microsoft.com/blog/copilot-studio-blog/how-to-manage-costs-for-copilot-studio-agents/4576413) gives the status: "Resource and environment policies are in public preview now, and identity-based policies are coming soon." A policy limit "applies to prepaid and pay-as-you-go alike", and Microsoft recommends Agent 365 cost management "going forward". Role and limit recommendations are planned for early 2027.
+
+[Manage Copilot Studio costs in the Microsoft 365 admin center](https://learn.microsoft.com/en-us/microsoft-365/copilot/usage-based-billing-manage-copilot-studio-costs) explains how it works. You create a resource-based spending policy for specific agents, specific environments, or all environments. A policy for environments also covers "apps and workflows deployed in those environments". Changes can take up to 12 minutes to apply. In the Power Platform admin center, the capacity and agent screens show a note when an environment or agent is managed from the Microsoft 365 side.
 
 My advice: start with one test environment, as Microsoft also suggests. "All environments" moves every environment at once, including new ones, and switches off their Power Platform allocations and billing plans.
 
-A note on the name. The blog calls it "cost management in Agent 365". Agent 365 has been generally available since May 1, 2026, at $15 per user (€13.00 on Microsoft's German page) or included in E7, and it's managed in the admin center under **Agents**. But on Microsoft's documentation pages, cost management sits under **Copilot > Cost management**, and the [Agent 365 service description](https://learn.microsoft.com/en-us/office365/servicedescriptions/microsoft-agent-365/microsoft-agent-365) (updated October 1, 2026) still lists no cost features. I read "Agent 365" here as the name of the direction, and the Copilot area of the admin center as the place where you actually find the settings.
+### Business Analytics and partner views
 
-The same post announced more controls. Here is where each one stands as of November 1, 2026:
+[Agent 365 Business Analytics](https://learn.microsoft.com/en-us/a365-business-analytics/introduction) adds a value view on top of the cost data. It is rolling out in Frontier. The [Microsoft Copilot Blog](https://www.microsoft.com/en-us/copilot/blog/2026/11/17/copilot-at-microsoft-ignite-expanding-whats-possible-with-intelligence-built-for-work/) says it "connects spend, guardrails, adoption, and ROI" and measures "work completed, not simply tokens". The [AI FinOps blog](https://techcommunity.microsoft.com/blog/ai-finops-blog/introducing-microsoft-agent-365-business-analytics-turn-ai-investment-into-busin/4574149) gives the plan: Cowork first, agents in December 2026. Tenants need at least 50 Copilot licenses at first, and tenants with one or more licenses follow by mid-December. Analytics for AI services from other vendors need Agent 365 or E7.
 
-| Announced | Status |
+Partners get their own view. [Multitenant AI cost management](https://learn.microsoft.com/en-us/microsoft-365/admin/multi-tenant/manage-costs-across-multiple-tenants?view=o365-worldwide) in the Microsoft 365 admin center is in public preview ([Partner Center, November 2026](https://learn.microsoft.com/en-us/partner-center/announcements/2026-november)). A partner can apply spending-policy templates across customer tenants. Each template creates a separate policy in each tenant, and Microsoft says this view isn't the invoice.
+
+### What works today
+
+| Control | Status |
 |---|---|
-| Code and Copilot Managed Runtime in cost management | Done. Both are on Learn's list of covered services (updated October 30, 2026), together with Teams Phone Agent and advanced work in SharePoint and OneDrive |
-| Copilot Studio agents | Documented on October 30, 2026, as an opt-in for chosen agents or environments |
-| Managing spending policies through an API | Documented as a beta API in Microsoft Graph; not supported for production use yet |
-| Sending credit requests to your own approval workflow | Already available and documented |
-| Choosing model families per user group, which also limits what Auto picks | Partly there: "model profiles" in spending policies, for Cowork only |
-| Users see usage, remaining credits, and history in Copilot | Remaining credits yes; history not yet |
+| Code, Copilot Managed Runtime, Teams Phone Agent, and advanced SharePoint and OneDrive work | Covered by spending policies |
+| Copilot Studio agents and environments | Opt-in, in public preview; policies for people "coming soon" |
+| Managing spending policies through an API | Beta API in Microsoft Graph; not supported for production use |
+| Sending credit requests to your own approval workflow | Available |
+| Choosing model families per user group, which also limits what Auto picks | Partly: "model templates" in spending policies, for Cowork only |
+| Users see usage, remaining credits, and history in Copilot | Yes, in Chat, Cowork, and Code, with history for the current month only |
 | Insights on which Cowork tasks pay off | Available in the [Insights consumption dashboard](https://learn.microsoft.com/en-us/viva/insights/org-team-insights/ai-cost-dashboard), for Cowork and the Work IQ API only |
 
 Policies for autonomous agents and unlicensed users follow the agent or environment, "rather than the identity of the person using it". And an agent that hits its limit doesn't fall back to the user's own policy.
@@ -341,33 +346,37 @@ Steps one to four cost time, not money. Steps five to seven are engineering with
 
 ## Sources
 
-- Official Microsoft Blog, [Introducing the new Copilot with Home, Code and Autopilot](https://blogs.microsoft.com/blog/2026/09/25/introducing-the-new-copilot-with-home-code-and-autopilot/), September 25, 2026: the cost management expansion, Copilot Studio planned for October, the other announced controls
-- Microsoft Learn, [Usage-Based Billing and Cost Management for Copilot Credits](https://learn.microsoft.com/en-us/microsoft-365/copilot/usage-based-billing-overview-copilot-credits), last updated October 30, 2026: where cost management is, which services it covers, Auto-apply on by default
-- Microsoft Learn, [Managing AI experiences enabled by usage-based billing](https://learn.microsoft.com/en-us/microsoft-365/copilot/usage-based-billing-manage-copilot-credits), last updated October 2, 2026: spending policy rules, 2,000-credit minimum per user, which policy wins, model profiles, the shared pool
-- Microsoft Learn, [Set up usage-based billing for Copilot Credits](https://learn.microsoft.com/en-us/microsoft-365/copilot/usage-based-billing-copilot-credits-setup), last updated October 28, 2026: roles, billing method can be changed, order of credit use, Auto-apply advice, tenant limit not inherited
+- Microsoft Copilot Blog, [Copilot at Microsoft Ignite: Expanding what's possible with intelligence built for work](https://www.microsoft.com/en-us/copilot/blog/2026/11/17/copilot-at-microsoft-ignite-expanding-whats-possible-with-intelligence-built-for-work/), November 17, 2026: Agent 365 Business Analytics, Agent 365 Cost Management
+- Microsoft AI FinOps Blog, [Introducing Microsoft Agent 365 Business Analytics](https://techcommunity.microsoft.com/blog/ai-finops-blog/introducing-microsoft-agent-365-business-analytics-turn-ai-investment-into-busin/4574149), November 17, 2026: rollout plan and license requirements
+- Microsoft Learn, [Agent 365 Business Analytics introduction](https://learn.microsoft.com/en-us/a365-business-analytics/introduction), last updated November 23, 2026: what Business Analytics covers
+- Microsoft Copilot Studio Blog, [How to manage costs for Copilot Studio agents](https://techcommunity.microsoft.com/blog/copilot-studio-blog/how-to-manage-costs-for-copilot-studio-agents/4576413), November 24, 2026, updated November 25, 2026: public preview status, policies for people coming soon, limits for prepaid and pay-as-you-go, roles, plans for early 2027
+- Microsoft Learn, [November 2026 announcements: Partner Center](https://learn.microsoft.com/en-us/partner-center/announcements/2026-november), read December 1, 2026: multitenant AI cost management in public preview
+- Microsoft Learn, [Manage costs across multiple tenants](https://learn.microsoft.com/en-us/microsoft-365/admin/multi-tenant/manage-costs-across-multiple-tenants?view=o365-worldwide), last updated November 9, 2026: spending-policy templates, one policy per tenant, not the invoice view
+- Microsoft Learn, [Usage-Based Billing and Cost Management for Copilot Credits](https://learn.microsoft.com/en-us/copilot/plan/usage-based-billing-overview-copilot-credits), last updated November 17, 2026: where cost management is, which services it covers, the services added in November, Auto-apply on by default
+- Microsoft Learn, [Managing AI experiences enabled by usage-based billing](https://learn.microsoft.com/en-us/copilot/implement/usage-based-billing-manage-copilot-credits), last updated November 10, 2026: spending policy rules, 2,000-credit minimum per user, which policy wins, model templates, the shared pool
+- Microsoft Learn, [Set up usage-based billing for Copilot Credits](https://learn.microsoft.com/en-us/microsoft-365/copilot/usage-based-billing-copilot-credits-setup), last updated November 10, 2026: roles, billing method can be changed, order of credit use, Auto-apply advice, tenant limit not inherited
 - Microsoft Learn, [Monitor Copilot Credit spending](https://learn.microsoft.com/en-us/microsoft-365/copilot/usage-based-billing-copilot-credits-monitor-spending): refresh times, credit requests, custom request policies
-- Microsoft Learn, [View Copilot Credit consumption in the Microsoft 365 admin center and on your Azure bill](https://learn.microsoft.com/en-us/microsoft-365/copilot/usage-based-billing-compare-dashboard-views), last updated September 25, 2026: one Azure service name, capacity packs missing from Azure, reconciliation, service tags
-- Microsoft Learn, [Understanding the user subscription license (USL) and usage-based billing (UBB)](https://learn.microsoft.com/en-us/microsoft-365/copilot/user-subscription-license-usage-based-billing), last updated September 25, 2026: billing policy required, more user views coming
-- Microsoft Learn, [Check your credit usage for Cowork tasks with /cost](https://learn.microsoft.com/en-us/microsoft-365/copilot/usage-based-billing-copilot-credits-cost), last updated August 13, 2026: what users see, no usage history
-- Microsoft Learn, [Manage Copilot Cowork for your organization](https://learn.microsoft.com/en-us/microsoft-365/copilot/cowork/cowork-admin-governance), last updated September 14, 2026: spending policy as access control
+- Microsoft Learn, [View Copilot Credit consumption in the Microsoft 365 admin center and on your Azure bill](https://learn.microsoft.com/en-us/microsoft-365/copilot/usage-based-billing-compare-dashboard-views), last updated November 3, 2026: one Azure service name, capacity packs missing from Azure, reconciliation, service tags
+- Microsoft Learn, [Understanding the user subscription license (USL) and usage-based billing (UBB)](https://learn.microsoft.com/en-us/microsoft-365/copilot/user-subscription-license-usage-based-billing), last updated October 5, 2026: billing policy required, more user views coming
+- Microsoft Learn, [Usage and /cost](https://learn.microsoft.com/en-us/copilot/implement/usage-based-billing-copilot-credits-cost), last updated November 17, 2026: /cost in Chat, Cowork, and Code, session history for the current billing period only
+- Microsoft Learn, [Manage Copilot Cowork for your organization](https://learn.microsoft.com/en-us/copilot/cowork/cowork-admin-governance), last updated November 18, 2026: spending policy as access control
 - Microsoft Learn, [Microsoft Copilot Agents usage report (Preview)](https://learn.microsoft.com/en-us/microsoft-365/admin/activity-reports/microsoft-365-copilot-agents-new), last updated August 18, 2026: what the adoption report shows and leaves out
 - Microsoft, [Microsoft Copilot Plans and Pricing: Enterprise](https://www.microsoft.com/en-us/copilot/pricing/enterprise), read September 29, 2026: employee-facing and API footnotes, Azure subscription for agents
-- Microsoft Learn, [Harnesses in Copilot Studio](https://learn.microsoft.com/en-us/microsoft-copilot-studio/harnesses-overview), last updated October 22, 2026: the harnesses and how they're billed, Customer Conversation harness
-- Microsoft Learn, [Manage Copilot Studio costs in the Microsoft 365 admin center](https://learn.microsoft.com/en-us/microsoft-365/copilot/usage-based-billing-manage-copilot-studio-costs), last updated October 30, 2026: opt-in move, resource-based policies, per-agent limits, roles, policy order, fallback to Power Platform settings
-- Microsoft Learn, [Microsoft 365 Copilot Cost Management API overview](https://learn.microsoft.com/en-us/microsoft-365/copilot/extensibility/api/admin-settings/cost-management/overview), read November 1, 2026: beta API for spending policies and credit balances
+- Microsoft Learn, [Harnesses in Copilot Studio](https://learn.microsoft.com/en-us/microsoft-copilot-studio/harnesses-overview), last updated November 13, 2026: the harnesses and how they're billed, Customer Conversation harness
+- Microsoft Learn, [Manage Copilot Studio costs in the Microsoft 365 admin center](https://learn.microsoft.com/en-us/microsoft-365/copilot/usage-based-billing-manage-copilot-studio-costs), last updated November 3, 2026: opt-in move, resource-based policies, per-agent limits, roles, policy order, fallback to Power Platform settings
+- Microsoft Learn, [Microsoft 365 Copilot Cost Management API overview](https://learn.microsoft.com/en-us/microsoft-365/copilot/extensibility/api/admin-settings/cost-management/overview), last updated November 18, 2026: beta API for spending policies and credit balances
 - Microsoft Learn, [Overview of usage-based billing for the GitHub Copilot harness](https://learn.microsoft.com/en-us/microsoft-copilot-studio/agents-experience/billing-credit-overview), last updated September 28, 2026: charging from the first build action, what credits cover
-- Microsoft Learn, [Manage costs for agents powered by the GitHub Copilot harness](https://learn.microsoft.com/en-us/power-platform/admin/manage-usage-github-copilot-harness), last updated October 14, 2026: no per-user attribution, budgets don't stop use, developer and trial environments, the environment group rule
-- Microsoft Learn, [Billing rates and management: Copilot Studio](https://learn.microsoft.com/en-us/microsoft-copilot-studio/requirements-messages-management), last updated August 3, 2026: reasoning surcharge, flow trigger rule, computer use, Power Automate flows, the 125% rule
-- Microsoft Learn, [Manage Copilot Credits and capacity for Copilot Studio](https://learn.microsoft.com/en-us/power-platform/admin/manage-copilot-studio-copilot-credits-capacity), last updated October 2, 2026: reports, data retention, per-agent limits and hard stop, environment allocation
+- Microsoft Learn, [Manage costs for agents powered by the GitHub Copilot harness](https://learn.microsoft.com/en-us/power-platform/admin/manage-usage-github-copilot-harness), last updated October 28, 2026: no per-user attribution, budgets don't stop use, developer and trial environments, the environment group rule
+- Microsoft Learn, [Billing rates and management: Copilot Studio](https://learn.microsoft.com/en-us/microsoft-copilot-studio/requirements-messages-management), last updated November 24, 2026: reasoning surcharge, flow trigger rule, computer use, Power Automate flows, the 125% rule
+- Microsoft Learn, [Manage Copilot Credits and capacity for Copilot Studio](https://learn.microsoft.com/en-us/power-platform/admin/manage-copilot-studio-copilot-credits-capacity), last updated October 15, 2026: reports, data retention, per-agent limits and hard stop, environment allocation
 - Microsoft Learn, [Set up a pay-as-you-go plan](https://learn.microsoft.com/en-us/power-platform/admin/pay-as-you-go-set-up), last updated December 16, 2025: billing plans, the hidden Power Platform account resource, tagging it for cost allocation
-- Microsoft Learn, [Microsoft Agent 365: Service Description](https://learn.microsoft.com/en-us/office365/servicedescriptions/microsoft-agent-365/microsoft-agent-365), last updated October 1, 2026: no cost features listed
-- Microsoft Learn, [Agent management in Microsoft 365 admin center](https://learn.microsoft.com/en-us/microsoft-365/admin/manage/agent-365-overview), last updated August 20, 2026: the Agents area of the admin center
+- Microsoft Learn, [Microsoft Agent 365: Service Description](https://learn.microsoft.com/en-us/office365/servicedescriptions/microsoft-agent-365/microsoft-agent-365), last updated November 20, 2026: cost features, chargeback, delegated policy management, spend projections, premium analytics for other vendors' agents
+- Microsoft Learn, [Agent management in Microsoft 365 admin center](https://learn.microsoft.com/en-us/microsoft-365/admin/manage/agent-365-overview), last updated October 22, 2026: the Agents area of the admin center
 - Microsoft Security Blog, [Microsoft Agent 365, now generally available](https://www.microsoft.com/en-us/security/blog/2026/05/01/microsoft-agent-365-now-generally-available-expands-capabilities-and-integrations/), May 1, 2026: general availability and price
 - Microsoft Licensing, [Copilot Credits Guide: October 2026](https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/microsoft/bade/documents/products-and-services/en-us/ai/Copilot-Credits-Guide.pdf): credits pooled per tenant, central management statement, Code and Copilot Managed Runtime billed in credits
 - Microsoft Learn, [How to use the Consumption Dashboard in Insights](https://learn.microsoft.com/en-us/viva/insights/org-team-insights/ai-cost-dashboard), last updated September 8, 2026: Cowork and Work IQ consumption in Insights
-- Microsoft Copilot Blog, [Copilot Managed Runtime public preview](https://www.microsoft.com/en-us/copilot/blog/copilot-studio/build-where-you-want-run-with-confidence-now-microsoft-hosts-and-manages-the-code-created-by-copilot/), September 25, 2026: Managed Runtime in public preview
-- Microsoft Azure, [Foundry Agent Service pricing](https://azure.microsoft.com/en-us/pricing/details/foundry-agent-service/), read September 29, 2026: no charge for Foundry-native agents, tool prices, hosted agents
-- Microsoft Learn, [Plan and manage costs for Microsoft Foundry](https://learn.microsoft.com/en-us/azure/foundry/concepts/manage-costs), last updated October 22, 2026: fine-tuning, failed calls, no hard limits, meter names, portal estimates, project tag chargeback
+- Microsoft Azure, [Foundry Agent Service pricing](https://azure.microsoft.com/en-us/pricing/details/foundry-agent-service/), read December 1, 2026: no charge for Foundry-native agents, tool prices, hosted agents
+- Microsoft Learn, [Plan and manage costs for Microsoft Foundry](https://learn.microsoft.com/en-us/azure/foundry/concepts/manage-costs), last updated November 17, 2026: fine-tuning, failed calls, cost controls in preview, agent cost from November 2026, meter names, portal estimates, project tag chargeback
 - Microsoft Learn, [Provisioned throughput billing and cost management](https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/provisioned-throughput-billing), last updated May 26, 2026: no pause, shared quota, reservation order
 - Microsoft Learn, [Getting started with Azure OpenAI batch deployments](https://learn.microsoft.com/en-us/azure/foundry/openai/how-to/batch), last updated June 5, 2026: 50% less than global standard
 - Microsoft Learn, [Prompt caching with Azure OpenAI](https://learn.microsoft.com/en-us/azure/foundry/openai/how-to/prompt-caching), last updated August 11, 2026: read discounts, write charges, 1,024-token rule
@@ -384,5 +393,6 @@ Steps one to four cost time, not money. Steps five to seven are engineering with
 
 | Date | Change |
 |---|---|
-| November 3, 2026 | Rev2. Removed the intro quote and the series wording, and made the section on recent changes general. Copilot Studio cost management can now move to the Microsoft 365 admin center as an opt-in: added resource-based policies, per-agent limits, roles, and what happens to Power Platform allocations. Code, Copilot Managed Runtime, Teams Phone Agent, and advanced SharePoint and OneDrive work are now on the list of managed services. Added the 2,000-credit minimum per user, the beta Cost Management API, and the Customer Conversation harness. Updated the October status table. Removed the lists of open questions and of Microsoft pages that disagree. |
-| October 10, 2026 | Rev1. First published as part two of the living series. |
+| December 1, 2026 | Rev3. Rewrote past announcements as current facts and turned the section on recent changes into a section on Agent 365 cost management. Copilot Studio cost management in the Microsoft 365 admin center is in public preview, with policies for people coming soon and one limit for prepaid and pay-as-you-go. Added the services that joined usage-based billing in November, "model templates", session history in /cost for the current month, Agent 365 cost features in the service description, Agent 365 Business Analytics, multitenant cost management for partners, and Foundry cost controls in preview with cost per agent from November 2026. |
+| November 3, 2026 | Rev2. Removed the intro quote and the part numbers, and made the section on recent changes general. Copilot Studio cost management can now move to the Microsoft 365 admin center as an opt-in: added resource-based policies, per-agent limits, roles, and what happens to Power Platform allocations. Code, Copilot Managed Runtime, Teams Phone Agent, and advanced SharePoint and OneDrive work are now on the list of managed services. Added the 2,000-credit minimum per user, the beta Cost Management API, and the Customer Conversation harness. Updated the October status table. Removed two lists of notes. |
+| October 10, 2026 | Rev1. First published. |
