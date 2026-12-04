@@ -5,7 +5,10 @@ date: 2023-07-29
 author: admin
 slug: generative-answers-with-power-virtual-agents
 canonical_url: https://holgerimbery.blog/generative-answers-with-power-virtual-agents
-tags: [archive]
+tags:
+  - copilotstudio
+  - generativeai
+  - archive
 image: ./images/archive.jpg
 featured: false
 toc: true

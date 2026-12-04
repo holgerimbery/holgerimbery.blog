@@ -4,7 +4,10 @@ title: "Dynamics 365 Customer Service: Design Your Own Live Chat Experience"
 date: 2023-06-17
 slug: dynamics-365-customer-service-design-your-own-live-chat-experience
 canonical_url: https://holgerimbery.blog/dynamics-365-customer-service-design-your-own-live-chat-experience
-tags: [archive]
+tags:
+  - dynamics365customerservice
+  - customerexperience
+  - archive
 image: ./images/archive.jpg
 featured: false
 toc: true

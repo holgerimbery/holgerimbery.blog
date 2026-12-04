@@ -7,7 +7,12 @@ author: admin
 slug: multilingual-ivr-replacement-for-dynamics-365-customer-service-voice-bot
 canonical_url: https://holgerimbery.blog/multilingual-ivr-replacement-for-dynamics-365-customer-service-voice-bot
 image: ./images/archive.jpg
-tags: [archive]
+tags:
+  - dynamics365customerservice
+  - voice
+  - multilingual
+  - customerexperience
+  - archive
 featured: false
 toc: true
 

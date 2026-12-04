@@ -7,7 +7,10 @@ author: admin
 slug: kickstart-your-experience-with-copilot-in-microsoft-teams-meetings
 canonical_url: https://holgerimbery.blog/kickstart-your-experience-with-copilot-in-microsoft-teams-meetings
 image: ./images/kickstart-your-experience-with-copilot-in-microsoft-teams-meetings.jpeg
-tags: [copilot, microsoft365copilot]
+tags:
+  - microsoft365copilot
+  - microsoftteams
+  - productivity
 featured: false
 toc: true
 

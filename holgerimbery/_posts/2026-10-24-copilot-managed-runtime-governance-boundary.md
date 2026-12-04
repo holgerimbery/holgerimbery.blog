@@ -9,16 +9,13 @@ slug: copilot-managed-runtime-governance-boundary
 image: https://raw.githubusercontent.com/holgerimbery/holgerimbery.blog/main/holgerimbery/images/2026/10/khaleelah-ajibola-3TlpZl0_Y5w-unsplash.jpg
 image_caption: Photo by <a href="https://unsplash.com/@akt_?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText">Khaleelah Ajibola</a> on <a href="https://unsplash.com/photos/a-close-up-of-a-person-typing-on-a-laptop-3TlpZl0_Y5w?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText">Unsplash</a>
 tags:
-  - agent365
-  - alm
-  - copilotcowork
-  - copilotmanagedruntime
-  - copilotstudio
-  - dlp
-  - finops
-  - governance
-  - m365copilot
   - powerplatform
+  - copilotstudio
+  - microsoft365copilot
+  - copilotcowork
+  - governance
+  - licensing
+  - alm
 featured: false
 toc: true
 ---

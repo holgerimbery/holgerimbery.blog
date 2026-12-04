@@ -5,7 +5,10 @@ date: 2023-11-18
 author: admin
 slug: multilingual-magic-power-virtual-agents-copilots-for-global-engagement-preview
 canonical_url: https://holgerimbery.blog/multilingual-magic-power-virtual-agents-copilots-for-global-engagement-preview
-tags: [archive]
+tags:
+  - copilotstudio
+  - multilingual
+  - archive
 image: ./images/archive.jpg
 featured: false
 toc: true

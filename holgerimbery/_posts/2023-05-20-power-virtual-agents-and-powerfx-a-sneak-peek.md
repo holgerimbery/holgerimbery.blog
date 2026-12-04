@@ -5,7 +5,9 @@ date: 2023-05-20
 author: admin
 slug: power-virtual-agents-and-powerfx-a-sneak-peek
 canonical_url: https://holgerimbery.blog/power-virtual-agents-and-powerfx-a-sneak-peek
-tags: [archive]
+tags:
+  - copilotstudio
+  - archive
 image: ./images/archive.jpg
 featured: false
 toc: true

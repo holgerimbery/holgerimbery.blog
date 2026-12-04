@@ -5,7 +5,11 @@ date: 2023-07-01
 author: admin
 slug: dynamics-365-customer-service-effortlessly-detect-clients-in-conversations
 canonical_url: https://holgerimbery.blog/dynamics-365-customer-service-effortlessly-detect-clients-in-conversations
-tags: [archive]
+tags:
+  - dynamics365customerservice
+  - customerexperience
+  - productivity
+  - archive
 image: ./images/archive.jpg
 featured: false
 toc: true

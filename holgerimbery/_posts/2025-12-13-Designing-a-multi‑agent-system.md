@@ -10,7 +10,13 @@ canonical_url: https://holgerimbery.blog/Designing-a-multi‑agent-system
 image: https://raw.githubusercontent.com/holgerimbery/holgerimbery.blog/main/holgerimbery/images/2025/12/goffredo-crollalanza-joDP04dvSBM-unsplash.jpg
 image_caption: Photo by <a href="https://unsplash.com/@goffpix?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText">goffredo crollalanza</a> on <a href="https://unsplash.com/photos/people-gather-to-look-at-the-chanel-store-joDP04dvSBM?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText">Unsplash</a>
       
-tags: [copilot, dynamics365, automation, agents, multiagent, sales, customerservice]
+tags:
+  - dynamics365customerservice
+  - copilotstudio
+  - dynamics365sales
+  - orchestration
+  - automation
+  - customerexperience
 featured: false
 toc: true
 ---

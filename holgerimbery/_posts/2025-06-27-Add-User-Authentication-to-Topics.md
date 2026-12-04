@@ -5,7 +5,10 @@ description: Learn how to add user authentication to specific topics in Microsof
 date: 2025-06-27
 image: https://raw.githubusercontent.com/holgerimbery/holgerimbery.blog/main/holgerimbery/images/2025/06/ed-hardie-RMIsZlv8qv4-unsplash.jpg
 image_caption: Photo by <a href="https://unsplash.com/@edhardie?utm_content=creditCopyText&utm_medium=referral&utm_source=unsplash">Ed Hardie</a> on <a href="https://unsplash.com/photos/a-screenshot-of-a-phone-RMIsZlv8qv4?utm_content=creditCopyText&utm_medium=referral&utm_source=unsplash">Unsplash</a>
-tags: [copilotstudio, agents, authentication]
+tags:
+  - copilotstudio
+  - security
+  - governance
 author: admin
 slug: Add-User-Authentication-to-Topics
 canonical_url: https://holgerimbery.blog/Add-User-Authentication-to-Topics

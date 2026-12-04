@@ -9,8 +9,9 @@ canonical_url: https://holgerimbery.blog/Classic-Orchestration-and-Generative-Or
 image: https://raw.githubusercontent.com/holgerimbery/holgerimbery.blog/main/holgerimbery/images/2025/02/larisa-birta-slbOcNlWNHA-unsplash.jpg
 image_caption: Photo by <a href="https://unsplash.com/@larisabirta?utm_content=creditCopyText&utm_medium=referral&utm_source=unsplash">Larisa Birta</a> on <a href="https://unsplash.com/photos/people-playing-violin-inside-dim-room-slbOcNlWNHA?utm_content=creditCopyText&utm_medium=referral&utm_source=unsplash">Unsplash</a>
 tags:
-  - agents
   - copilotstudio
+  - orchestration
+  - generativeai
 featured: false
 toc: true
 ---

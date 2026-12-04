@@ -5,7 +5,11 @@ date: 2023-03-18
 author: admin
 slug: dynamics-365-customer-service-always-an-answer-to-every-question
 canonical_url: https://holgerimbery.blog/dynamics-365-customer-service-always-an-answer-to-every-question
-tags: [archive]
+tags:
+  - dynamics365customerservice
+  - customerexperience
+  - voice
+  - archive
 image: ./images/archive.jpg
 featured: false
 toc: true

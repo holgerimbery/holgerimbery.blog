@@ -7,7 +7,9 @@ author: admin
 slug: streamline-your-excel-work-effective-data-management-with-copilot
 canonical_url: https://holgerimbery.blog/streamline-your-excel-work-effective-data-management-with-copilot
 image: ./images/streamline-your-excel-work-effective-data-management-with-copilot.jpeg
-tags: [copilot, microsoft365copilot]
+tags:
+  - microsoft365copilot
+  - productivity
 featured: false
 toc: true
 

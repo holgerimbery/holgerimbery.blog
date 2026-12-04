@@ -6,7 +6,10 @@ date: 2023-07-22
 author: admin
 slug: enhancing-customer-support-with-power-virtual-agent-copilot
 canonical_url: https://holgerimbery.blog/enhancing-customer-support-with-power-virtual-agent-copilot
-tags: [archive]
+tags:
+  - copilotstudio
+  - customerexperience
+  - archive
 image: ./images/archive.jpg
 featured: false
 toc: true

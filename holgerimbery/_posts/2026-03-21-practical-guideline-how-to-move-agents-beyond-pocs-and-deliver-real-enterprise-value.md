@@ -9,7 +9,12 @@ canonical_url: https://holgerimbery.blog/practical-guideline-how-to-move-agents-
 image: https://raw.githubusercontent.com/holgerimbery/holgerimbery.blog/main/holgerimbery/images/2026/03/thao-lee-yYSY93clr4w-unsplash.jpg
 image_caption: Photo by <a href="https://unsplash.com/@h4x0r3?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText">Thao LEE</a> on <a href="https://unsplash.com/photos/group-of-martial-artists-sitting-on-the-grounds-yYSY93clr4w?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText">Unsplash</a>
       
-tags: [copilotstudio, agents, aifoundry, aiadoption, enterpriseai, frontierfirm, implementation, governance, value]
+tags:
+  - copilotstudio
+  - microsoftfoundry
+  - governance
+  - agents
+  - architecture
 featured: false
 toc: true
 ---

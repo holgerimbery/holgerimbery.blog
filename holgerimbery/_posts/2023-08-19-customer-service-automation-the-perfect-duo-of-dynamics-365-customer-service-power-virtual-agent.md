@@ -5,7 +5,12 @@ date: 2023-08-19
 author: admin
 slug: customer-service-automation-the-perfect-duo-of-dynamics-365-customer-service-power-virtual-agent
 canonical_url: https://holgerimbery.blog/customer-service-automation-the-perfect-duo-of-dynamics-365-customer-service-power-virtual-agent
-tags: [archive]
+tags:
+  - dynamics365customerservice
+  - copilotstudio
+  - automation
+  - customerexperience
+  - archive
 image: ./images/archive.jpg
 featured: false
 toc: true

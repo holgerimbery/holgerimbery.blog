@@ -7,7 +7,9 @@ author: admin
 slug: unleashing-the-power-of-ai-with-copilot-in-dynamics-365-sales
 canonical_url: https://holgerimbery.blog/unleashing-the-power-of-ai-with-copilot-in-dynamics-365-sales
 image: ./images/unleashing-the-power-of-ai-with-copilot-in-dynamics-365-sales.jpeg
-tags: [copilot]
+tags:
+  - dynamics365sales
+  - productivity
 featured: false
 toc: true
 

@@ -7,7 +7,13 @@ author: admin
 slug: dynamics-365-customer-service-with-power-virtual-agents-part-2-automation-with-voicevoice-bots
 canonical_url: https://holgerimbery.blog/dynamics-365-customer-service-with-power-virtual-agents-part-2-automation-with-voicevoice-bots
 image: ./images/archive.jpg
-tags: [archive]
+tags:
+  - dynamics365customerservice
+  - copilotstudio
+  - voice
+  - automation
+  - customerexperience
+  - archive
 featured: false
 toc: true
 

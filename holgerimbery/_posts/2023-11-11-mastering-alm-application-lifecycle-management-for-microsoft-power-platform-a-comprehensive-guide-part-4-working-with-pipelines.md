@@ -5,7 +5,12 @@ date: 2023-11-11
 author: admin
 slug: mastering-alm-application-lifecycle-management-for-microsoft-power-platform-a-comprehensive-guide-part-4-working-with-pipelines
 canonical_url: https://holgerimbery.blog/mastering-alm-application-lifecycle-management-for-microsoft-power-platform-a-comprehensive-guide-part-4-working-with-pipelines
-tags: [archive]
+tags:
+  - powerplatform
+  - alm
+  - governance
+  - automation
+  - archive
 image: ./images/archive.jpg
 featured: false
 toc: true

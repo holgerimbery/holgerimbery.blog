@@ -7,7 +7,10 @@ author: admin
 slug: revolutionizing-teamwork-unleashing-the-power-of-copilot-pages-for-seamless-document-collaboration-with-links-for-it-admins
 canonical_url: https://holgerimbery.blog/revolutionizing-teamwork-unleashing-the-power-of-copilot-pages-for-seamless-document-collaboration-with-links-for-it-admins
 image: ./images/revolutionizing-teamwork-unleashing-the-power-of-copilot-pages-for-seamless-document-collaboration-with-links-for-it-admins.jpeg
-tags: [copilot, microsoft365copilot]
+tags:
+  - microsoft365copilot
+  - integration
+  - productivity
 featured: false
 toc: true
 

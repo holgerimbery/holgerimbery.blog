@@ -7,7 +7,9 @@ author: admin
 slug: utilize-copilot-for-microsoft-365-to-enhance-the-effectiveness-of-your-email
 canonical_url: https://holgerimbery.blog/utilize-copilot-for-microsoft-365-to-enhance-the-effectiveness-of-your-email
 image: ./images/utilize-copilot-for-microsoft-365-to-enhance-the-effectiveness-of-your-email.jpeg
-tags: [copilot, microsoft365copilot]
+tags:
+  - microsoft365copilot
+  - productivity
 featured: false
 toc: true
 

@@ -5,7 +5,12 @@ date: 2023-03-04
 author: admin
 slug: dynamics-365-customer-service-realtime-translation-to-break-barriers-in-text-chats
 canonical_url: https://holgerimbery.blog/dynamics-365-customer-service-realtime-translation-to-break-barriers-in-text-chats
-tags: [archive]
+tags:
+  - dynamics365customerservice
+  - multilingual
+  - customerexperience
+  - voice
+  - archive
 image: ./images/archive.jpg
 featured: false
 toc: true

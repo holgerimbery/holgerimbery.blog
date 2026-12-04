@@ -8,15 +8,12 @@ canonical_url: https://holgerimbery.blog/power-fx-in-copilot-studio-the-computat
 image: https://raw.githubusercontent.com/holgerimbery/holgerimbery.blog/main/holgerimbery/images/2026/01/microsoft-365-oUbzU87d1Gc-unsplash-new.jpg
 image_caption: Photo by <a href="https://unsplash.com/@microsoft365?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText">Microsoft 365</a> on <a href="https://unsplash.com/photos/a-person-sitting-at-a-table-with-a-laptop-oUbzU87d1Gc?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText">Unsplash</a>
 tags:
-  - agents
-  - automation
-  - azureai
   - copilotstudio
-  - dataverse
-  - enterprise
-  - llm
-  - lowcode
-  - powerfx
+  - powerplatform
+  - microsoftfoundry
+  - automation
+  - generativeai
+  - productivity
 featured: false
 toc: true
 ---

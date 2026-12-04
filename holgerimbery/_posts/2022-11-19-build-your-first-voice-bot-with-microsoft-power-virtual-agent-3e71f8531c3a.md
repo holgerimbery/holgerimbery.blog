@@ -7,7 +7,10 @@ author: admin
 slug: build-your-first-voice-bot-with-microsoft-power-virtual-agent-3e71f8531c3a
 canonical_url: https://holgerimbery.blog/build-your-first-voice-bot-with-microsoft-power-virtual-agent-3e71f8531c3a
 image: ./images/archive.jpg
-tags: [archive]
+tags:
+  - copilotstudio
+  - voice
+  - archive
 featured: false
 toc: true
 

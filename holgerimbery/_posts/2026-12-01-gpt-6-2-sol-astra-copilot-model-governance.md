@@ -9,14 +9,13 @@ slug: gpt-6-2-sol-astra-copilot-model-governance
 image: https://raw.githubusercontent.com/holgerimbery/holgerimbery.blog/main/holgerimbery/images/2026/12/chris-leipelt-4UgUpo3YdKk-unsplash.jpg
 image_caption: Photo by <a href="https://unsplash.com/@cleipelt?utm_source=unsplash&amp;utm_medium=referral&amp;utm_content=creditCopyText">Chris Leipelt</a> on <a href="https://unsplash.com/photos/person-holding-airplane-control-panel-4UgUpo3YdKk?utm_source=unsplash&amp;utm_medium=referral&amp;utm_content=creditCopyText">Unsplash</a>
 tags:
-  - agentfinops
-  - copilotcowork
   - copilotstudio
-  - governance
   - microsoft365copilot
+  - copilotcowork
   - microsoftfoundry
-  - modelchoice
-  - openai
+  - licensing
+  - governance
+  - generativeai
 featured: true
 toc: true
 ---

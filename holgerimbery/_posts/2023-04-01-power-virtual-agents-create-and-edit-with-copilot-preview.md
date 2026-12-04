@@ -5,7 +5,9 @@ date: 2023-04-01
 author: admin
 slug: power-virtual-agents-create-and-edit-with-copilot-preview
 canonical_url: https://holgerimbery.blog/power-virtual-agents-create-and-edit-with-copilot-preview
-tags: [archive]
+tags:
+  - copilotstudio
+  - archive
 image: ./images/archive.jpg
 featured: false
 toc: true

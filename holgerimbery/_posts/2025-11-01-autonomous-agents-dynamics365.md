@@ -5,7 +5,13 @@ description: Technical overview and configuration guide for Microsoft first‑pa
 date: 2025-11-01
 image: https://raw.githubusercontent.com/holgerimbery/holgerimbery.blog/main/holgerimbery/images/2025/11/charlesdeluvio-Lks7vei-eAg-unsplash.jpg
 image_caption: Photo by <a href="https://unsplash.com/@charlesdeluvio?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText">charlesdeluvio</a> on <a href="https://unsplash.com/photos/man-using-macbook-Lks7vei-eAg?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText">Unsplash</a>
-tags: [dynamics365, sales, customerservice, copilotstudio, agents]
+tags:
+  - dynamics365customerservice
+  - copilotstudio
+  - dynamics365sales
+  - automation
+  - customerexperience
+  - productivity
 author: admin
 slug: autonomous-agents-dynamics365
 canonical_url: https://holgerimbery.blog/autonomous-agents-dynamics365

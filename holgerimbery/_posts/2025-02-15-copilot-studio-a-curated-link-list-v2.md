@@ -9,9 +9,9 @@ canonical_url: https://holgerimbery.blog/copilot-studio-a-curated-link-list-v2
 image: https://raw.githubusercontent.com/holgerimbery/holgerimbery.blog/main/holgerimbery/images/copilot-studio-a-curated-link-list.jpeg
 image_caption: Photo by <a href="https://unsplash.com/@rawkkim?utm_content=creditCopyText&utm_medium=referral&utm_source=unsplash">rawkkim</a> on <a href="https://unsplash.com/photos/people-sitting-on-wooden-chairs-BW6IojhaiDU?utm_content=creditCopyText&utm_medium=referral&utm_source=unsplash">Unsplash</a>
 tags:
-  - agents
   - copilotstudio
-  - curatedlist
+  - integration
+  - automation
 featured: false
 toc: false
 ---

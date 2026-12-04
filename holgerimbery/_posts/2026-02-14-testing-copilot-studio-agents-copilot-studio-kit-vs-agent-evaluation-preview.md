@@ -9,10 +9,9 @@ canonical_url: https://holgerimbery.blog/testing-copilot-studio-agents-copilot-s
 image: https://raw.githubusercontent.com/holgerimbery/holgerimbery.blog/main/holgerimbery/images/2026/02/cdc-CfS6A4U5g8M-unsplash.jpg
 image_caption: Photo by <a href="https://unsplash.com/@cdc?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText">CDC</a> on <a href="https://unsplash.com/photos/person-holding-white-plastic-container-CfS6A4U5g8M?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText">Unsplash</a>
 tags:
-  - agentevaluation
-  - agents
   - copilotstudio
   - testing
+  - observability
 featured: false
 toc: true
 ---

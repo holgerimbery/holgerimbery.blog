@@ -7,7 +7,11 @@ author: admin
 slug: the-new-voice-capabilities-of-copilot-studio-a-comprehensive-overview
 canonical_url: https://holgerimbery.blog/the-new-voice-capabilities-of-copilot-studio-a-comprehensive-overview
 image: ./images/the-new-voice-capabilities-of-copilot-studio-a-comprehensive-overview.jpeg
-tags: [copilot, dynamics365, copilotstudio, contactcenter]
+tags:
+  - copilotstudio
+  - dynamics365contactcenter
+  - voice
+  - customerexperience
 featured: false
 toc: true
 

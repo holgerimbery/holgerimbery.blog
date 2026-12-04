@@ -10,13 +10,12 @@ image: https://raw.githubusercontent.com/holgerimbery/holgerimbery.blog/main/hol
 image_caption: Photo by <a href="https://unsplash.com/@andretaissin?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText">Andre Taissin</a> on <a href="https://unsplash.com/photos/pink-pig-coin-bank-on-brown-wooden-table-5OUMf1Mr5pU?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText">Unsplash</a>
 "\r": null
 tags:
-  - agents
-  - copilotstudio
-  - dataverse
-  - dynamics365contactcenter
-  - dynamics365customerservice
-  - licensing
   - powerplatform
+  - copilotstudio
+  - dynamics365contactcenter
+  - licensing
+  - customerexperience
+  - integration
 featured: true
 toc: true
 ---

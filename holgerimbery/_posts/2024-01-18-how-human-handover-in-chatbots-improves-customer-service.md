@@ -7,7 +7,11 @@ author: admin
 slug: how-human-handover-in-chatbots-improves-customer-service
 canonical_url: https://holgerimbery.blog/how-human-handover-in-chatbots-improves-customer-service
 image: ./images/how-human-handover-in-chatbots-improves-customer-service.jpeg
-tags: [customerservice, salesforce, dynamics365, servicenow, genesys, copilotstudio]
+tags:
+  - dynamics365customerservice
+  - copilotstudio
+  - integration
+  - customerexperience
 featured: false
 toc: true
 

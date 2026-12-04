@@ -7,7 +7,8 @@ author: admin
 slug: enjoy-copilots-writing-assistance-anywhere-in-your-browser-at-no-extra-charge
 canonical_url: https://holgerimbery.blog/enjoy-copilots-writing-assistance-anywhere-in-your-browser-at-no-extra-charge
 image: ./images/enjoy-copilots-writing-assistance-anywhere-in-your-browser-at-no-extra-charge.jpeg
-tags: [copilot]
+tags:
+  - productivity
 featured: false
 toc: true
 

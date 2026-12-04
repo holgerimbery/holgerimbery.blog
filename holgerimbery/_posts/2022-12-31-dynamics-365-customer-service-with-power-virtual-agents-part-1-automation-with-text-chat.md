@@ -7,7 +7,12 @@ author: admin
 slug: dynamics-365-customer-service-with-power-virtual-agents-part-1-automation-with-text-chat
 canonical_url: https://holgerimbery.blog/dynamics-365-customer-service-with-power-virtual-agents-part-1-automation-with-text-chat
 image: ./images/archive.jpg
-tags: [archive]
+tags:
+  - copilotstudio
+  - dynamics365customerservice
+  - automation
+  - customerexperience
+  - archive
 featured: false
 toc: true
 

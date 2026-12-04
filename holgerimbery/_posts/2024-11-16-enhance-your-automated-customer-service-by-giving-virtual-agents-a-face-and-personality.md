@@ -7,7 +7,11 @@ author: admin
 slug: enhance-your-automated-customer-service-by-giving-virtual-agents-a-face-and-personality
 canonical_url: https://holgerimbery.blog/enhance-your-automated-customer-service-by-giving-virtual-agents-a-face-and-personality
 image: ./images/enhance-your-automated-customer-service-by-giving-virtual-agents-a-face-and-personality.png
-tags: [virtualassistant, customerservice]
+tags:
+  - dynamics365customerservice
+  - automation
+  - customerexperience
+  - voice
 featured: false
 toc: true
 

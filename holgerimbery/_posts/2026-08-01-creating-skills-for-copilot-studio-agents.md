@@ -8,12 +8,10 @@ canonical_url: https://holgerimbery.blog/creating-skills-copilot-studio-agents
 image: https://raw.githubusercontent.com/holgerimbery/holgerimbery.blog/main/holgerimbery/images/2026/08/swello-ly8NZU7Nsdg-unsplash.jpg
 image_caption: Photo by <a href="https://unsplash.com/@getswello?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText">Swello</a> on <a href="https://unsplash.com/photos/people-working-on-laptops-with-notebooks-and-notebooks-ly8NZU7Nsdg?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText">Unsplash</a>
 tags:
-  - agents
-  - agentskills
-  - behavior-as-code
   - copilotstudio
-  - orchestration
   - skills
+  - orchestration
+  - governance
 featured: false
 toc: true
 date: 26-08-01

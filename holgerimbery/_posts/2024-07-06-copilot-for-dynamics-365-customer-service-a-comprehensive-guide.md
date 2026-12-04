@@ -7,7 +7,9 @@ author: admin
 slug: copilot-for-dynamics-365-customer-service-a-comprehensive-guide
 canonical_url: https://holgerimbery.blog/copilot-for-dynamics-365-customer-service-a-comprehensive-guide
 image: ./images/copilot-for-dynamics-365-customer-service-a-comprehensive-guide.jpeg
-tags: [copilot]
+tags:
+  - dynamics365customerservice
+  - customerexperience
 featured: false
 toc: true
 

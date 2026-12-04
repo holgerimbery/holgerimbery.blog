@@ -7,7 +7,11 @@ author: admin
 slug: microsoft-copilot-a-curated-link-list
 canonical_url: https://holgerimbery.blog/microsoft-copilot-a-curated-link-list
 image: ./images/microsoft-copilot-a-curated-link-list.jpeg
-tags: [copilot]
+tags:
+  - microsoft365copilot
+  - security
+  - generativeai
+  - productivity
 featured: false
 toc: true
 

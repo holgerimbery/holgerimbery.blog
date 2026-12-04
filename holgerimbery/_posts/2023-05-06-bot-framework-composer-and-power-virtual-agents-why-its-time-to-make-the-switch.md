@@ -5,7 +5,9 @@ date: 2023-05-06
 author: admin
 slug: bot-framework-composer-and-power-virtual-agents-why-its-time-to-make-the-switch
 canonical_url: https://holgerimbery.blog/bot-framework-composer-and-power-virtual-agents-why-its-time-to-make-the-switch
-tags: [archive]
+tags:
+  - copilotstudio
+  - archive
 image: ./images/archive.jpg
 featured: false
 toc: true

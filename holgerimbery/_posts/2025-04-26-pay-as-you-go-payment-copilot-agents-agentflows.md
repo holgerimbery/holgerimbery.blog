@@ -9,12 +9,10 @@ canonical_url: https://holgerimbery.blog/pay-as-you-go-payment-copilot-agents-ag
 image: https://raw.githubusercontent.com/holgerimbery/holgerimbery.blog/main/holgerimbery/images/2025/04/blake-wisz-q3o_8MteFM0-unsplash.jpg
 image_caption: Photo by <a href="https://unsplash.com/@blakewisz?utm_content=creditCopyText&utm_medium=referral&utm_source=unsplash">Blake Wisz</a> on <a href="https://unsplash.com/photos/woman-holding-magnetic-card-q3o_8MteFM0?utm_content=creditCopyText&utm_medium=referral&utm_source=unsplash">Unsplash</a>
 tags:
-  - agentflows
-  - agents
-  - azure
   - copilotstudio
-  - pay-as-you-go
-  - subscription
+  - licensing
+  - automation
+  - observability
 featured: false
 toc: true
 ---

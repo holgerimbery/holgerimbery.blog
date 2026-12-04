@@ -7,7 +7,9 @@ author: admin
 slug: microsoft-365-graph-grounded-chat-prompts
 canonical_url: https://holgerimbery.blog/microsoft-365-graph-grounded-chat-prompts
 image: ./images/microsoft-365-graph-grounded-chat-prompts.jpeg
-tags: [copilot, microsoft365copilot]
+tags:
+  - microsoft365copilot
+  - productivity
 featured: false
 toc: true
 

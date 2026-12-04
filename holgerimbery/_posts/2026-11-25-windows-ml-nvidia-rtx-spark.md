@@ -10,16 +10,9 @@ image: https://raw.githubusercontent.com/holgerimbery/holgerimbery.blog/main/hol
 image_caption: Photo by <a href="https://unsplash.com/@ikukevk?utm_source=unsplash&amp;utm_medium=referral&amp;utm_content=creditCopyText">Kevin Ku</a> on <a href="https://unsplash.com/photos/closeup-photo-of-eyeglasses-w7ZyuGYNpRQ?utm_source=unsplash&amp;utm_medium=referral&amp;utm_content=creditCopyText">Unsplash</a>
 tags:
   - foundrylocal
+  - microsoftfoundry
   - localai
-  - nvidia
-  - onnx
-  - rtxspark
-  - surface
-  - surfacelaptopultra
-  - tensorrt
-  - windows
-  - windowsml
-  - windowsonarm
+  - memory
 featured: false
 toc: true
 ---

@@ -5,7 +5,10 @@ date: 2023-10-14
 author: admin
 slug: revolutionizing-bot-building-unleash-the-power-of-generative-actions-in-power-virtual-agents
 canonical_url: https://holgerimbery.blog/revolutionizing-bot-building-unleash-the-power-of-generative-actions-in-power-virtual-agents
-tags: [archive]
+tags:
+  - copilotstudio
+  - generativeai
+  - archive
 image: ./images/archive.jpg
 featured: false
 toc: true

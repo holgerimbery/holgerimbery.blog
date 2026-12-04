@@ -9,10 +9,10 @@ canonical_url: https://holgerimbery.blog/VisualStudioCode-AI-Toolkit
 image: https://raw.githubusercontent.com/holgerimbery/holgerimbery.blog/main/holgerimbery/images/2025/12/barn-images-t5YUoHW6zRo-unsplash.jpg
 image_caption: Visual Studio Code AI Toolkit
 tags:
-  - agents
-  - aifoundry
-  - development
-  - vscode
+  - microsoftfoundry
+  - mcp
+  - testing
+  - orchestration
 featured: false
 toc: true
 ---

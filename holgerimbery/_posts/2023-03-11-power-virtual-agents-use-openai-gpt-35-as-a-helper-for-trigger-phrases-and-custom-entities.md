@@ -5,7 +5,11 @@ date: 2023-03-11
 author: admin
 slug: power-virtual-agents-use-openai-gpt-35-as-a-helper-for-trigger-phrases-and-custom-entities
 canonical_url: https://holgerimbery.blog/power-virtual-agents-use-openai-gpt-35-as-a-helper-for-trigger-phrases-and-custom-entities
-tags: [archive]
+tags:
+  - copilotstudio
+  - generativeai
+  - productivity
+  - archive
 image: ./images/archive.jpg
 featured: false
 toc: true

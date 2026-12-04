@@ -7,7 +7,9 @@ author: admin
 slug: power-virtual-agents-extensions-for-dynamics-365-workaround-on-installation-hiccups
 canonical_url: https://holgerimbery.blog/power-virtual-agents-extensions-for-dynamics-365-workaround-on-installation-hiccups
 image: ./images/archive.jpg
-tags: [archive]
+tags:
+  - copilotstudio
+  - archive
 featured: false
 toc: true
 

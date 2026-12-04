@@ -7,7 +7,10 @@ author: admin
 slug: extend-power-virtual-agent-with-azure-cognitive-services-eab95018b7f6
 canonical_url: https://holgerimbery.blog/extend-power-virtual-agent-with-azure-cognitive-services-eab95018b7f6
 image: ./images/archive.jpg
-tags: [archive]
+tags:
+  - copilotstudio
+  - multilingual
+  - archive
 featured: false
 toc: true
 

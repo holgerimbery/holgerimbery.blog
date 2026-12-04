@@ -5,7 +5,10 @@ date: 2023-06-24
 author: admin
 slug: dynamics-365-customer-service-assessing-customer-experience-with-surveys
 canonical_url: https://holgerimbery.blog/dynamics-365-customer-service-assessing-customer-experience-with-surveys
-tags: [archive]
+tags:
+  - dynamics365customerservice
+  - customerexperience
+  - archive
 image: ./images/archive.jpg
 featured: false
 toc: true

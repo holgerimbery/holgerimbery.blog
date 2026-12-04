@@ -7,7 +7,11 @@ author: admin
 slug: dynamics-365-customer-service-voice-channel
 canonical_url: https://holgerimbery.blog/dynamics-365-customer-service-voice-channel
 image: ./images/archive.jpg
-tags: [archive]
+tags:
+  - dynamics365customerservice
+  - voice
+  - customerexperience
+  - archive
 featured: false
 toc: true
 

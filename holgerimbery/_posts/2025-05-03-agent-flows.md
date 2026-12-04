@@ -9,11 +9,11 @@ canonical_url: https://holgerimbery.blog/agent-flows
 image: https://raw.githubusercontent.com/holgerimbery/holgerimbery.blog/main/holgerimbery/images/2025/05/stackie-jia-12ea-y_1-UE-unsplash.jpg
 image_caption: Photo by <a href="https://unsplash.com/@stackia?utm_content=creditCopyText&utm_medium=referral&utm_source=unsplash">Stackie Jia</a> on <a href="https://unsplash.com/photos/timelapse-photography-of-vehicle-tailights-in-street-with-lighted-post-beside-buildings-at-daytime-12ea-y_1-UE?utm_content=creditCopyText&utm_medium=referral&utm_source=unsplash">Unsplash</a>
 tags:
-  - agentflows
-  - agents
-  - automation
   - copilotstudio
-  - powerautomate
+  - powerplatform
+  - automation
+  - integration
+  - licensing
 featured: false
 toc: true
 ---

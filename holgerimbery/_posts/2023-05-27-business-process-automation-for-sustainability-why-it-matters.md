@@ -5,7 +5,10 @@ date: 2023-05-27
 author: admin
 slug: business-process-automation-for-sustainability-why-it-matters
 canonical_url: https://holgerimbery.blog/business-process-automation-for-sustainability-why-it-matters
-tags: [archive]
+tags:
+  - powerplatform
+  - automation
+  - archive
 image: ./images/archive.jpg
 featured: false
 toc: true

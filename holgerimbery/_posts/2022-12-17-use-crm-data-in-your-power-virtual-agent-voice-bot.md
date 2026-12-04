@@ -7,7 +7,12 @@ author: admin
 slug: use-crm-data-in-your-power-virtual-agent-voice-bot
 canonical_url: https://holgerimbery.blog/use-crm-data-in-your-power-virtual-agent-voice-bot
 image: ./images/archive.jpg
-tags: [archive]
+tags:
+  - copilotstudio
+  - voice
+  - automation
+  - integration
+  - archive
 featured: false
 toc: true
 ---

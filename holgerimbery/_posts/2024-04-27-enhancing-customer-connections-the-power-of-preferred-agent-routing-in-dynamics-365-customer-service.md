@@ -7,7 +7,9 @@ author: admin
 slug: enhancing-customer-connections-the-power-of-preferred-agent-routing-in-dynamics-365-customer-service
 canonical_url: https://holgerimbery.blog/enhancing-customer-connections-the-power-of-preferred-agent-routing-in-dynamics-365-customer-service
 image: ./images/enhancing-customer-connections-the-power-of-preferred-agent-routing-in-dynamics-365-customer-service.jpeg
-tags: [dynamics365, customerservice]
+tags:
+  - dynamics365customerservice
+  - customerexperience
 featured: false
 toc: true
 
