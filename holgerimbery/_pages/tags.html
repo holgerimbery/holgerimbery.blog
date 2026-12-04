@@ -1,11 +1,22 @@
 ---
 layout: default
-title: Explore Our Topics
-description: Explore our Topics page to easily navigate the wide range of content available on our blog. This is your gateway to discovering the diverse conversations and ideas that our blog covers.
+title: Explore My Topics
+description: Explore my Topics page to easily navigate the wide range of content available on my blog. This is your gateway to discovering the diverse conversations and ideas that my blog covers.
 permalink: /tags/
 ---
 {% capture site_tags %}{% for tag in site.tags %}{{ tag | first }}{% unless forloop.last %},{% endunless %}{% endfor %}{% endcapture %}
 {% assign tag_words = site_tags | split:',' | sort %}
+{% assign product_tags = '' | split: '' %}
+{% assign topic_tags = '' | split: '' %}
+{% for word in tag_words %}
+  {% assign word = word | strip_newlines %}
+  {% if site.data.tags.products contains word %}
+    {% assign product_tags = product_tags | push: word %}
+  {% else %}
+    {% assign topic_tags = topic_tags | push: word %}
+  {% endif %}
+{% endfor %}
+{% assign tag_groups = product_tags | concat: topic_tags %}
 
 <!-- begin hero -->
 <section class="hero">
@@ -32,20 +43,23 @@ permalink: /tags/
   <div class="tag__head">
     <div class="container">
       <div class="row">
-      {% for item in (0..site.tags.size) %}
-        {% unless forloop.last %}
-          {% capture this_word %}{{ tag_words[item] | strip_newlines }}{% endcapture %}
+        <div class="col col-12"><h2 class="tag__title">Products</h2></div>
+        {% for this_word in product_tags %}
           <div class="col col-4 col-d-6 col-t-12">
             <a href="#{{ this_word | cgi_escape | url_decode }}" class="tag__link">{{ this_word }} ({{ site.tags[this_word].size }})</a>
           </div>
-        {% endunless %}
-      {% endfor %}
+        {% endfor %}
+        <div class="col col-12"><h2 class="tag__title">Topics</h2></div>
+        {% for this_word in topic_tags %}
+          <div class="col col-4 col-d-6 col-t-12">
+            <a href="#{{ this_word | cgi_escape | url_decode }}" class="tag__link">{{ this_word }} ({{ site.tags[this_word].size }})</a>
+          </div>
+        {% endfor %}
       </div>
     </div>
   </div>
 
-  {% for item in (0..site.tags.size) %}{% unless forloop.last %}
-  {% capture this_word %}{{ tag_words[item] | strip_newlines }}{% endcapture %}
+  {% for this_word in tag_groups %}
   <div class="tags__inner">
 
     <div class="container">
@@ -73,7 +87,6 @@ permalink: /tags/
 
   </div>
 
-{% endunless %}
 {% endfor %}
 
 </section>
