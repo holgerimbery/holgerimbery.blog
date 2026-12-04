@@ -7,7 +7,13 @@ author: admin
 slug: easy-steps-to-create-multilingual-ivrs-with-copilot-studio-in-dynamics-365-customer-service-or-contactcenter
 canonical_url: https://holgerimbery.blog/easy-steps-to-create-multilingual-ivrs-with-copilot-studio-in-dynamics-365-customer-service-or-contactcenter
 image: ./images/easy-steps-to-create-multilingual-ivrs-with-copilot-studio-in-dynamics-365-customer-service-or-contactcenter.jpeg
-tags: [copilotstudio, customerservice, dynamics365]
+tags:
+  - copilotstudio
+  - dynamics365customerservice
+  - dynamics365contactcenter
+  - voice
+  - multilingual
+  - customerexperience
 featured: false
 toc: true
 

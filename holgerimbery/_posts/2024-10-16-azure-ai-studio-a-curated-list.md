@@ -7,7 +7,9 @@ author: admin
 slug: azure-ai-studio-a-curated-list
 canonical_url: https://holgerimbery.blog/azure-ai-studio-a-curated-list
 image: ./images/azure-ai-studio-a-curated-list.jpeg
-tags: [azureaistudio]
+tags:
+  - microsoftfoundry
+  - generativeai
 featured: false
 toc: true
 

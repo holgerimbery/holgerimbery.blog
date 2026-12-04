@@ -5,14 +5,12 @@ description: Reflections on Contact Center Intelligence one month after the prev
 date: 2026-11-12
 author: Holger Imbery
 tags:
-    - Contact Center
-    - Copilot Studio
-    - Architecture
-    - ContactCenterIntelligence
-    - CopilotStudio
-    - Genesys
-    - CustomerService
-    - Governance
+  - copilotstudio
+  - dynamics365contactcenter
+  - contactcenterintelligence
+  - governance
+  - architecture
+  - integration
 canonical_url: https://holgerimbery.blog/contact-center-intelligence-month-prepare-ga-dates
 slug: contact-center-intelligence-month-prepare-ga-dates
 featured: false

@@ -7,7 +7,12 @@ author: admin
 slug: personalized-customer-experience-with-voice-bots-and-dynamics-365-customer-service
 canonical_url: https://holgerimbery.blog/personalized-customer-experience-with-voice-bots-and-dynamics-365-customer-service
 image: ./images/archive.jpg
-tags: [archive]
+tags:
+  - dynamics365customerservice
+  - voice
+  - customerexperience
+  - automation
+  - archive
 featured: false
 toc: true
 

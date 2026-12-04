@@ -9,14 +9,10 @@ canonical_url: https://holgerimbery.blog/copilot-studio-orchestration-part2
 image: https://raw.githubusercontent.com/holgerimbery/holgerimbery.blog/main/holgerimbery/images/2026/05/andy-kelly-0E_vhMVqL9g-unsplash.jpg
 image_caption: Photo by <a href="https://unsplash.com/@askkell?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText">Andy Kelly</a> on <a href="https://unsplash.com/photos/photo-of-girl-laying-left-hand-on-white-digital-robot-0E_vhMVqL9g?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText">Unsplash</a>
 tags:
-  - a2a
-  - agents
-  - anti-patterns
   - copilotstudio
-  - multiagent
   - orchestration
-  - scenarios
   - mcp
+  - a2a
 featured: false
 toc: true
 ---

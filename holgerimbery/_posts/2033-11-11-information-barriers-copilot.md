@@ -9,15 +9,12 @@ slug: information-barriers-copilot
 image: https://raw.githubusercontent.com/holgerimbery/holgerimbery.blog/main/holgerimbery/images/2026/09/shane-monarc-RH-lqMBPYiM-unsplash.jpg
 image_caption: Photo by <a href="https://unsplash.com/@calowaii?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText">Shane Monarc</a> on <a href="https://unsplash.com/photos/wire-fence-on-grassy-hill-RH-lqMBPYiM?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText">Unsplash</a>
 tags:
-  - agentbuilder
-  - compliance
-  - copilot
-  - copilotstudio
-  - cowork
-  - governance
-  - informationbarriers
   - purview
   - sharepoint
+  - copilotstudio
+  - governance
+  - agents
+  - security
 featured: true
 toc: true
 ---

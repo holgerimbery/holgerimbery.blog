@@ -9,7 +9,13 @@ canonical_url: https://holgerimbery.blog/microsoft-frontier-agents-a-deep-techni
 image: https://raw.githubusercontent.com/holgerimbery/holgerimbery.blog/main/holgerimbery/images/2026/02/dan-meyers-aGLFozyvXsQ-unsplash.jpg
 image_caption: Photo by <a href="https://unsplash.com/@dmey503?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText">Dan Meyers</a> on <a href="https://unsplash.com/photos/body-of-water-near-mountain-during-sunset-aGLFozyvXsQ?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText">Unsplash</a>
       
-tags: [copilotstudio, frontier, agents, enterpriseai, agent365, microsoft365copilot]
+tags:
+  - microsoft365copilot
+  - copilotstudio
+  - agent365
+  - agents
+  - architecture
+  - governance
 featured: false
 toc: true
 ---

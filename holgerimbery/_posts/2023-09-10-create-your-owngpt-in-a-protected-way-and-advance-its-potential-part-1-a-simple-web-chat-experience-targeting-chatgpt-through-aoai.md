@@ -5,7 +5,10 @@ date: 2023-09-10
 author: admin
 slug: create-your-owngpt-in-a-protected-way-and-advance-its-potential-part-1-a-simple-web-chat-experience-targeting-chatgpt-through-aoai
 canonical_url: https://holgerimbery.blog/create-your-owngpt-in-a-protected-way-and-advance-its-potential-part-1-a-simple-web-chat-experience-targeting-chatgpt-through-aoai
-tags: [archive]
+tags:
+  - microsoftfoundry
+  - generativeai
+  - archive
 image: ./images/archive.jpg
 featured: false
 toc: true

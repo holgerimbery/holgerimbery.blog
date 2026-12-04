@@ -9,14 +9,12 @@ slug: customer-conversation-harness-copilot-studio
 image: https://raw.githubusercontent.com/holgerimbery/holgerimbery.blog/main/holgerimbery/images/2026/10/christina-wocintechchat-com-m-eF7HN40WbAQ-unsplash.jpg
 image_caption: Photo by <a href="https://unsplash.com/@wocintechchat?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText">Christina @ wocintechchat.com M</a> on <a href="https://unsplash.com/photos/two-women-sitting-on-chair-eF7HN40WbAQ?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText">Unsplash</a>
 tags:
-  - agents
-  - contactcenter
-  - copilotcredits
   - copilotstudio
-  - customerservice
-  - governance
-  - harness
+  - dynamics365contactcenter
+  - dynamics365customerservice
   - voice
+  - governance
+  - licensing
 featured: false
 toc: true
 ---

@@ -9,7 +9,12 @@ canonical_url: https://holgerimbery.blog/microsoft-365-e7-why-microsoft-s-new-li
 image: https://raw.githubusercontent.com/holgerimbery/holgerimbery.blog/main/holgerimbery/images/2026/03/luke-heibert-gthSas4oYC0-unsplash.jpg
 image_caption: Photo by <a href="https://unsplash.com/@lukeheibert?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText">Luke Heibert</a> on <a href="https://unsplash.com/photos/a-lot-of-brown-boxes-that-are-open-gthSas4oYC0?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText">Unsplash</a>
       
-tags: [microsoft365copilot, e7, enterprise-licensing, agents, agent365, copilot]
+tags:
+  - microsoft365copilot
+  - agent365
+  - licensing
+  - roadmap
+  - governance
 featured: false
 toc: true
 ---

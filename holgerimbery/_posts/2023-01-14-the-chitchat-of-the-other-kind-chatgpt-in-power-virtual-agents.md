@@ -7,7 +7,10 @@ author: admin
 slug: the-chitchat-of-the-other-kind-chatgpt-in-power-virtual-agents
 canonical_url: https://holgerimbery.blog/the-chitchat-of-the-other-kind-chatgpt-in-power-virtual-agents
 image: ./images/archive.jpg
-tags: [archive]
+tags:
+  - copilotstudio
+  - generativeai
+  - archive
 featured: false
 toc: true
 

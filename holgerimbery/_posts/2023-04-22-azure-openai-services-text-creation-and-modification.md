@@ -5,7 +5,11 @@ date: 2023-04-22
 author: admin
 slug: azure-openai-services-text-creation-and-modification
 canonical_url: https://holgerimbery.blog/azure-openai-services-text-creation-and-modification
-tags: [archive]
+tags:
+  - microsoftfoundry
+  - generativeai
+  - productivity
+  - archive
 image: ./images/archive.jpg
 featured: false
 toc: true

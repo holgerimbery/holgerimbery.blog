@@ -7,7 +7,11 @@ author: admin
 slug: dynamics-365-customer-service-configure-call-recording-and-transcription-for-voice-bots-and-agent-dialogues
 canonical_url: https://holgerimbery.blog/dynamics-365-customer-service-configure-call-recording-and-transcription-for-voice-bots-and-agent-dialogues
 image: ./images/archive.jpg
-tags: [archive]
+tags:
+  - dynamics365customerservice
+  - voice
+  - customerexperience
+  - archive
 featured: false
 toc: true
 

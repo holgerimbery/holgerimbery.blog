@@ -7,9 +7,11 @@ image: https://raw.githubusercontent.com/holgerimbery/holgerimbery.blog/main/hol
 image_caption: Photo by <a href="https://unsplash.com/@adamanium?utm_content=creditCopyText&utm_medium=referral&utm_source=unsplash">Anton Dmitriev</a> on <a href="https://unsplash.com/photos/shallow-focus-photo-of-man-fixing-steel-cable-kBKOaghy8mU?utm_content=creditCopyText&utm_medium=referral&utm_source=unsplash">Unsplash</a>
 "\r": null
 tags:
-  - agents
-  - aifoundry
   - copilotstudio
+  - microsoftfoundry
+  - integration
+  - automation
+  - productivity
 author: admin
 slug: triggering-the-backend
 canonical_url: https://holgerimbery.blog/triggering-the-backend

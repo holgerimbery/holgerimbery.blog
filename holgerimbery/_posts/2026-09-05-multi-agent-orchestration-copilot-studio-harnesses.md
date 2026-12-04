@@ -9,17 +9,10 @@ slug: multi-agent-orchestration-copilot-studio-harnesses
 image: https://raw.githubusercontent.com/holgerimbery/holgerimbery.blog/main/holgerimbery/images/2026/09/vitaly-gariev-Q3Y8kK1aV3M-unsplash.jpg
 image_caption: Photo by <a href="https://unsplash.com/@silverkblack?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText">Vitaly Gariev</a> on <a href="https://unsplash.com/photos/people-looking-at-canvas-in-studio-Q3Y8kK1aV3M?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText">Unsplash</a>
 tags:
-  - a2a
-  - agents
-  - childagents
-  - connectedagents
   - copilotstudio
-  - githubcopilotharness
-  - mcp
-  - multiagent
   - orchestration
+  - a2a
   - skills
-  - standardharness
 featured: false
 toc: true
 ---

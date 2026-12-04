@@ -9,7 +9,12 @@ canonical_url: https://holgerimbery.blog/introducing-mate-a-modular-testing-envi
 image: https://raw.githubusercontent.com/holgerimbery/holgerimbery.blog/main/holgerimbery/images/2026/03/helena-lopes-PGnqT0rXWLs-unsplash.jpg
 image_caption: Photo by <a href="https://unsplash.com/@helenalopesph?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText">Helena Lopes</a> on <a href="https://unsplash.com/photos/four-person-hands-wrap-around-shoulders-while-looking-at-sunset-PGnqT0rXWLs?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText">Unsplash</a>
       
-tags: [copilotstudio, agents, agentevaluation, testing]
+tags:
+  - copilotstudio
+  - microsoftagentframework
+  - testing
+  - automation
+  - orchestration
 featured: false
 toc: true
 ---

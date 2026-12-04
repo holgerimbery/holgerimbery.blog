@@ -9,7 +9,12 @@ canonical_url: https://holgerimbery.blog/multi-agent-orchestration
 image: https://raw.githubusercontent.com/holgerimbery/holgerimbery.blog/main/holgerimbery/images/2025/12/hannah-busing-Zyx1bK9mqmA-unsplash.jpg
 image_caption: Photo by <a href="https://unsplash.com/@hannahbusing?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText">Hannah Busing</a> on <a href="https://unsplash.com/photos/person-in-red-sweater-holding-babys-hand-Zyx1bK9mqmA?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText">Unsplash</a>
       
-tags: [copilotstudio, agents, multiagent, modelcontextprotocol, aifoundry]
+tags:
+  - copilotstudio
+  - microsoftfoundry
+  - mcp
+  - orchestration
+  - governance
 featured: false
 toc: true
 ---

@@ -8,7 +8,12 @@ image: https://raw.githubusercontent.com/holgerimbery/holgerimbery.blog/main/hol
 image_caption: Photo by <a href="https://unsplash.com/@rocinante_11?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText">Mick Haupt</a> on <a href="https://unsplash.com/photos/green-and-red-chili-pepper-REqGEwTeFZ4?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText">Unsplash</a>
       
        
-tags: [dynamics365, sales, copilotstudio, agents]
+tags:
+  - dynamics365sales
+  - copilotstudio
+  - mcp
+  - automation
+  - security
 author: admin
 slug: prioritize-hot-leads-mcp-d365-sales
 canonical_url: https://holgerimbery.blog/prioritize-hot-leads-mcp-d365-sales

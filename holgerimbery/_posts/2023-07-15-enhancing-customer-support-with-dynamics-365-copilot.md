@@ -5,7 +5,11 @@ datePublished: Sat Jul 15 2023 07:18:21 GMT+0000 (Coordinated Universal Time)
 date: 2023-07-15
 slug: enhancing-customer-support-with-dynamics-365-copilot
 canonical_url: https://holgerimbery.blog/enhancing-customer-support-with-dynamics-365-copilot
-tags: [archive]
+tags:
+  - dynamics365customerservice
+  - customerexperience
+  - productivity
+  - archive
 image: ./images/archive.jpg
 featured: false
 toc: true

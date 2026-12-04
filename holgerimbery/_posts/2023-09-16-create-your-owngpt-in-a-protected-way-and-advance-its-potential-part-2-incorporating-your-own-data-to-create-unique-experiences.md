@@ -5,7 +5,10 @@ date: 2023-09-16
 author: admin
 slug: create-your-owngpt-in-a-protected-way-and-advance-its-potential-part-2-incorporating-your-own-data-to-create-unique-experiences
 canonical_url: https://holgerimbery.blog/create-your-owngpt-in-a-protected-way-and-advance-its-potential-part-2-incorporating-your-own-data-to-create-unique-experiences
-tags: [archive]
+tags:
+  - microsoftfoundry
+  - generativeai
+  - archive
 image: ./images/archive.jpg
 featured: false
 toc: true

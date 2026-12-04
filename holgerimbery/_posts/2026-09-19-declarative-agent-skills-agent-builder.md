@@ -9,14 +9,11 @@ slug: declarative-agent-skills-agent-builder
 image: https://raw.githubusercontent.com/holgerimbery/holgerimbery.blog/main/holgerimbery/images/2026/09/herry-sutanto-hQKJ5FlQSzY-unsplash.jpg
 image_caption: Photo by <a href="https://unsplash.com/@sutanto?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText">Herry Sutanto</a> on <a href="https://unsplash.com/photos/cozy-library-lounge-with-bookshelves-hQKJ5FlQSzY?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText">Unsplash</a>
 tags:
-  - agentbuilder
-  - copilot
   - copilotstudio
-  - declarativeagents
-  - governance
-  - microsoft365
-  - promptlibrary
+  - microsoft365copilot
   - skills
+  - agents
+  - governance
 featured: false
 toc: true
 ---

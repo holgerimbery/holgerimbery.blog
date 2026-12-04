@@ -5,7 +5,9 @@ date: 2023-05-13
 author: admin
 slug: power-virtual-agents-find-online-content-based-topic-suggestions
 canonical_url: https://holgerimbery.blog/power-virtual-agents-find-online-content-based-topic-suggestions
-tags: [archive]
+tags:
+  - copilotstudio
+  - archive
 image: ./images/archive.jpg
 featured: false
 toc: true

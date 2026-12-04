@@ -5,7 +5,13 @@ date: 2023-04-29
 author: admin
 slug: power-virtual-agents-licensing
 canonical_url: https://holgerimbery.blog/power-virtual-agents-licensing
-tags: [archive]
+tags:
+  - copilotstudio
+  - microsoftteams
+  - licensing
+  - integration
+  - skills
+  - archive
 image: ./images/archive.jpg
 featured: false
 toc: true

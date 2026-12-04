@@ -7,7 +7,9 @@ author: admin
 slug: enhancing-whiteboard-capabilities-with-copilot
 canonical_url: https://holgerimbery.blog/enhancing-whiteboard-capabilities-with-copilot
 image: ./images/enhancing-whiteboard-capabilities-with-copilot.jpeg
-tags: [copilot, microsoft365copilot]
+tags:
+  - microsoft365copilot
+  - productivity
 featured: false
 toc: true
 

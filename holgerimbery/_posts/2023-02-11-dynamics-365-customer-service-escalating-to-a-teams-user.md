@@ -7,7 +7,10 @@ author: admin
 slug: dynamics-365-customer-service-escalating-to-a-teams-user
 canonical_url: https://holgerimbery.blog/dynamics-365-customer-service-escalating-to-a-teams-user
 image: ./images/archive.jpg
-tags: [archive]
+tags:
+  - dynamics365customerservice
+  - customerexperience
+  - archive
 featured: false
 toc: true
 

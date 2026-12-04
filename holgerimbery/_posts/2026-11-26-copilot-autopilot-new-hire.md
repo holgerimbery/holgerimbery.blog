@@ -9,16 +9,12 @@ slug: copilot-autopilot-new-hire
 image: https://raw.githubusercontent.com/holgerimbery/holgerimbery.blog/main/holgerimbery/images/2026/11/liv-bruce-tKTxGPswME8-unsplash.jpg
 image_caption: Photo by <a href="https://unsplash.com/@livbruce6?utm_source=unsplash&amp;utm_medium=referral&amp;utm_content=creditCopyText">Liv Bruce</a> on <a href="https://unsplash.com/photos/aerial-photography-of-ocean-tKTxGPswME8?utm_source=unsplash&amp;utm_medium=referral&amp;utm_content=creditCopyText">Unsplash</a>
 tags:
-  - agentid
-  - autopilot
-  - copilot
-  - copilotcredits
-  - cowork
+  - microsoft365copilot
+  - copilotcowork
   - entra
-  - frontier
+  - roadmap
   - governance
-  - ignite2026
-  - microsoft365
+  - licensing
 featured: false
 toc: true
 ---

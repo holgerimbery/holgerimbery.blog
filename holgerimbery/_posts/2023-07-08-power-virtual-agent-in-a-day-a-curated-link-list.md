@@ -5,7 +5,11 @@ author: admin
 date: 2023-07-08
 slug: power-virtual-agent-in-a-day-a-curated-link-list
 canonical_url: https://holgerimbery.blog/power-virtual-agent-in-a-day-a-curated-link-list
-tags: [archive]
+tags:
+  - copilotstudio
+  - automation
+  - multilingual
+  - archive
 image: ./images/archive.jpg
 featured: false
 toc: true

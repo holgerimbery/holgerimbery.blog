@@ -7,7 +7,11 @@ author: admin
 slug: add-a-copilot-studio-bot-to-dynamics-365-customer-service-for-improved-assistance
 canonical_url: https://holgerimbery.blog/add-a-copilot-studio-bot-to-dynamics-365-customer-service-for-improved-assistance
 image: ./images/add-a-copilot-studio-bot-to-dynamics-365-customer-service-for-improved-assistance.jpeg
-tags: [customerservice, dynamics365, copilotstudio]
+tags:
+  - copilotstudio
+  - dynamics365customerservice
+  - customerexperience
+  - integration
 featured: false
 toc: true
 

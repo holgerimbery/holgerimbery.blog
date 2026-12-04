@@ -9,12 +9,10 @@ image_caption: Photo by <a href="https://unsplash.com/@spotonpos?utm_source=unsp
 featured: false
 toc: true
 tags:
-    - agenticai
-    - billing
-    - costmanagement
-    - governance
-    - optimization
-    - copilotstudio
+  - copilotstudio
+  - licensing
+  - governance
+  - agents
 date: 26-08-08
 ---
 

@@ -7,7 +7,11 @@ author: admin
 slug: choosing-generative-ai-solutions-build-your-own-or-use-microsoft-copilot
 canonical_url: https://holgerimbery.blog/choosing-generative-ai-solutions-build-your-own-or-use-microsoft-copilot
 image: ./images/choosing-generative-ai-solutions-build-your-own-or-use-microsoft-copilot.jpeg
-tags: [copilot]
+tags:
+  - microsoftfoundry
+  - generativeai
+  - integration
+  - productivity
 featured: false
 toc: true
 

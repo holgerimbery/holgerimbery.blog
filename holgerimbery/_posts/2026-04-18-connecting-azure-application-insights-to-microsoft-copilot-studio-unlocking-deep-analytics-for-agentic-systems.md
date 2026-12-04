@@ -9,7 +9,10 @@ canonical_url: https://holgerimbery.blog/connecting-azure-application-insights-t
 image: https://raw.githubusercontent.com/holgerimbery/holgerimbery.blog/main/holgerimbery/images/2026/04/deng-xiang--WXQm_NTK0U-unsplash.jpg
 image_caption: Photo by <a href="https://unsplash.com/@dengxiangs?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText">Deng Xiang</a> on <a href="https://unsplash.com/photos/graphical-user-interface--WXQm_NTK0U?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText">Unsplash</a>
             
-tags: [copilotstudio, agents, applicationinsights, telemetry, monitoring]
+tags:
+  - copilotstudio
+  - observability
+  - integration
 featured: false
 toc: true
 ---

@@ -7,7 +7,11 @@ author: admin
 slug: power-virtual-agents-application-lifecycle-management-38bf9882e2d6
 canonical_url: https://holgerimbery.blog/power-virtual-agents-application-lifecycle-management-38bf9882e2d6
 image: ./images/archive.jpg
-tags: [archive]
+tags:
+  - copilotstudio
+  - alm
+  - automation
+  - archive
 featured: false
 toc: true
 

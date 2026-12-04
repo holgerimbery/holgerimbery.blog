@@ -9,16 +9,12 @@ slug: surface-laptop-ultra-local-ai-developer-setup
 image: https://raw.githubusercontent.com/holgerimbery/holgerimbery.blog/main/holgerimbery/images/2026/11/florian-olivo-4hbJ-eymZ1o-unsplash.jpg
 image_caption: Photo by <a href="https://unsplash.com/@florianolv?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText">Florian Olivo</a> on <a href="https://unsplash.com/photos/lines-of-html-codes-4hbJ-eymZ1o?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText">Unsplash</a>
 tags:
-  - arm64
   - foundrylocal
   - githubcopilot
+  - microsoftfoundry
   - localai
-  - localinference
-  - surface
-  - surfacelaptopultra
-  - windowsml
-  - windowsonarm
-  - wsl
+  - productivity
+  - architecture
 featured: false
 toc: true
 ---

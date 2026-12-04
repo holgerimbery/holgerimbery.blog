@@ -5,7 +5,10 @@ date: 2023-03-25
 author: admin
 slug: power-virtual-agents-gpt-based-conversation-booster-preview
 canonical_url: https://holgerimbery.blog/power-virtual-agents-gpt-based-conversation-booster-preview
-tags: [archive]
+tags:
+  - copilotstudio
+  - generativeai
+  - archive
 image: ./images/archive.jpg
 featured: false
 toc: true

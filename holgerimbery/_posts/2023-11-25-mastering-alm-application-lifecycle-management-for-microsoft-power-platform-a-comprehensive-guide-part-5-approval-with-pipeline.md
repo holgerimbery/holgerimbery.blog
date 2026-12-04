@@ -5,7 +5,10 @@ date: 2023-11-25
 author: admin
 slug: mastering-alm-application-lifecycle-management-for-microsoft-power-platform-a-comprehensive-guide-part-5-approval-with-pipeline
 canonical_url: https://holgerimbery.blog/mastering-alm-application-lifecycle-management-for-microsoft-power-platform-a-comprehensive-guide-part-5-approval-with-pipeline
-tags: [archive]
+tags:
+  - powerplatform
+  - alm
+  - archive
 image: ./images/archive.jpg
 featured: false
 toc: true

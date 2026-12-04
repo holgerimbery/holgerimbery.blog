@@ -7,7 +7,12 @@ author: admin
 slug: enhance-customer-service-with-dynamics-365s-integrated-voice-channel
 canonical_url: https://holgerimbery.blog/enhance-customer-service-with-dynamics-365s-integrated-voice-channel
 image: ./images/enhance-customer-service-with-dynamics-365s-integrated-voice-channel.jpeg
-tags: [dynamics365, contactcenter]
+tags:
+  - dynamics365contactcenter
+  - dynamics365customerservice
+  - voice
+  - integration
+  - customerexperience
 featured: false
 toc: true
 

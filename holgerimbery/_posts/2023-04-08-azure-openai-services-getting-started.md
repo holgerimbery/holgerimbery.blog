@@ -5,7 +5,10 @@ date: 2023-04-08
 author: admin
 slug: azure-openai-services-getting-started
 canonical_url: https://holgerimbery.blog/azure-openai-services-getting-started
-tags: [archive]
+tags:
+  - microsoftfoundry
+  - generativeai
+  - archive
 image: ./images/archive.jpg
 featured: false
 toc: true

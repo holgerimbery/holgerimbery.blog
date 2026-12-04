@@ -5,7 +5,10 @@ date: 2023-10-07
 author: admin
 slug: create-your-owngpt-in-a-protected-way-and-advance-its-potential-part-5-refine-and-enhance-knowledge-on-your-own-data
 canonical_url: https://holgerimbery.blog/create-your-owngpt-in-a-protected-way-and-advance-its-potential-part-5-refine-and-enhance-knowledge-on-your-own-data
-tags: [archive]
+tags:
+  - microsoftfoundry
+  - generativeai
+  - archive
 image: ./images/archive.jpg
 featured: false
 toc: true

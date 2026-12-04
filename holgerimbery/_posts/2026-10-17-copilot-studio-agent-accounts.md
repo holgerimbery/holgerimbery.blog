@@ -9,16 +9,11 @@ slug: copilot-studio-agent-accounts
 image: /images/2026/10/andy-brown-7wN8vcq2_BA-unsplash.jpg
 image_caption: Photo by <a href="https://unsplash.com/@basallt?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText">Andy Brown</a> on <a href="https://unsplash.com/photos/a-hand-holding-a-yellow-box-with-a-sticker-on-it-7wN8vcq2_BA?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText">Unsplash</a>
 tags:
-  - agentaccounts
-  - agentgovernance
   - copilotstudio
-  - entraagentid
-  - frontier
-  - gdpr
-  - githubcopilotharness
-  - identity
+  - entra
+  - security
   - memory
-  - triggers
+  - governance
 featured: false
 toc: true
 ---

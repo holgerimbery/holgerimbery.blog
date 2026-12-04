@@ -5,7 +5,10 @@ date: 2023-09-03
 author: admin
 slug: azure-openai-services-as-a-copilot-in-visual-studio-code
 canonical_url: https://holgerimbery.blog/azure-openai-services-as-a-copilot-in-visual-studio-code
-tags: [archive]
+tags:
+  - microsoftfoundry
+  - generativeai
+  - archive
 image: ./images/archive.jpg
 featured: false
 toc: true

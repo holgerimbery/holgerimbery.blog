@@ -9,16 +9,12 @@ slug: ignite-2026-customer-service-process-architecture
 image: https://raw.githubusercontent.com/holgerimbery/holgerimbery.blog/main/holgerimbery/images/2026/11/roman-kraft-_Zua2hyvTBk-unsplash.jpg
 image_caption: "Photo by <a href=\"https://unsplash.com/@iamromankraft?utm_source=unsplash&amp;utm_medium=referral&amp;utm_content=creditCopyText\">Roman Kraft</a> on <a href=\"https://unsplash.com/photos/man-sitting-on-bench-reading-newspaper-_Zua2hyvTBk?utm_source=unsplash&amp;utm_medium=referral&amp;utm_content=creditCopyText\">Unsplash</a>"
 tags:
-  - agent365
-  - ccaas
-  - contactcenter
+  - dynamics365customerservice
+  - dynamics365contactcenter
   - copilotstudio
-  - customerservice
-  - dynamics365
-  - ignite2026
-  - microsoftiq
-  - processautomation
-  - workiq
+  - roadmap
+  - automation
+  - customerexperience
 featured: false
 toc: true
 ---

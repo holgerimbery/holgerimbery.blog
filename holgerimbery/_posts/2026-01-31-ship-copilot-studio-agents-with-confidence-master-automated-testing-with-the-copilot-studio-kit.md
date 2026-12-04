@@ -9,16 +9,11 @@ canonical_url: https://holgerimbery.blog/ship-copilot-studio-agents-with-confide
 image: https://raw.githubusercontent.com/holgerimbery/holgerimbery.blog/main/holgerimbery/images/2026/01/testalize-me-0jE8ynV4mis-unsplash.jpg
 image_caption: Photo by <a href="https://unsplash.com/@testalizeme?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText">Testalize.me</a> on <a href="https://unsplash.com/photos/green-pink-and-purple-plastic-bottles-0jE8ynV4mis?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText">Unsplash</a>
 tags:
-  - agentevaluation
-  - agents
-  - ai
   - copilotstudio
-  - copilotstudio-kit
-  - devops
-  - governance
-  - llm
   - powerplatform
   - testing
+  - governance
+  - alm
 featured: false
 toc: true
 ---

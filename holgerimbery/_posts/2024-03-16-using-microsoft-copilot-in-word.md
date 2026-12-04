@@ -7,7 +7,10 @@ author: admin
 slug: using-microsoft-copilot-in-word
 canonical_url: https://holgerimbery.blog/using-microsoft-copilot-in-word
 image: ./images/using-microsoft-copilot-in-word.jpeg
-tags: [copilot, microsoft365copilot]
+tags:
+  - microsoft365copilot
+  - productivity
+  - licensing
 featured: false
 toc: true
 

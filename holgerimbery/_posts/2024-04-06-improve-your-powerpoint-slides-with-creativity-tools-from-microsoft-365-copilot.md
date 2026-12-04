@@ -7,7 +7,9 @@ author: admin
 slug: improve-your-powerpoint-slides-with-creativity-tools-from-microsoft-365-copilot
 canonical_url: https://holgerimbery.blog/improve-your-powerpoint-slides-with-creativity-tools-from-microsoft-365-copilot
 image: ./images/improve-your-powerpoint-slides-with-creativity-tools-from-microsoft-365-copilot.jpeg
-tags: [copilot, microsoft365copilot]
+tags:
+  - microsoft365copilot
+  - productivity
 featured: false
 toc: true
 

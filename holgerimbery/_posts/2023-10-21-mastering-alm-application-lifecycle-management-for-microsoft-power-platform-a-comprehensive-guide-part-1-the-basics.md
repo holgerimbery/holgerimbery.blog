@@ -5,7 +5,11 @@ date: 2023-10-21
 author: admin
 slug: mastering-alm-application-lifecycle-management-for-microsoft-power-platform-a-comprehensive-guide-part-1-the-basics
 canonical_url: https://holgerimbery.blog/mastering-alm-application-lifecycle-management-for-microsoft-power-platform-a-comprehensive-guide-part-1-the-basics
-tags: [archive]
+tags:
+  - powerplatform
+  - alm
+  - testing
+  - archive
 image: ./images/archive.jpg
 featured: false
 toc: true

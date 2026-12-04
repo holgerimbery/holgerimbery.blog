@@ -9,9 +9,8 @@ canonical_url: https://holgerimbery.blog/analytics-with-azure-insights
 image: https://raw.githubusercontent.com/holgerimbery/holgerimbery.blog/main/holgerimbery/images/2025/05/yucel-moran-onSPwKgLltg-unsplash.jpg
 image_caption: Photo by <a href="https://unsplash.com/@ymoran?utm_content=creditCopyText&utm_medium=referral&utm_source=unsplash">Yucel Moran</a> on <a href="https://unsplash.com/photos/a-laptop-computer-sitting-on-top-of-a-wooden-desk-onSPwKgLltg?utm_content=creditCopyText&utm_medium=referral&utm_source=unsplash">Unsplash</a>
 tags:
-  - agents
-  - azureapplicationinsights
   - copilotstudio
+  - observability
 featured: false
 toc: true
 ---

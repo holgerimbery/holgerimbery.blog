@@ -7,7 +7,11 @@ author: admin
 slug: revolutionizing-customer-service-the-power-of-copilot-studio-voice-copilots-in-dynamics-365
 canonical_url: https://holgerimbery.blog/revolutionizing-customer-service-the-power-of-copilot-studio-voice-copilots-in-dynamics-365
 image: ./images/revolutionizing-customer-service-the-power-of-copilot-studio-voice-copilots-in-dynamics-365.jpeg
-tags: [dynamics365, customerservice, voicebot]
+tags:
+  - dynamics365customerservice
+  - copilotstudio
+  - voice
+  - customerexperience
 toc: true
 
 ---

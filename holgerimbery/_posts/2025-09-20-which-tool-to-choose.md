@@ -7,9 +7,11 @@ image: https://raw.githubusercontent.com/holgerimbery/holgerimbery.blog/main/hol
 image_caption: Photo by <a href="https://unsplash.com/@winniepix?utm_content=creditCopyText&utm_medium=referral&utm_source=unsplash">Sue Winston</a> on <a href="https://unsplash.com/photos/a-table-filled-with-lots-of-different-types-of-cakes-68mRGAs7tnQ?utm_content=creditCopyText&utm_medium=referral&utm_source=unsplash">Unsplash</a>
 "\r": null
 tags:
-  - agents
-  - aifoundry
   - copilotstudio
+  - microsoftfoundry
+  - integration
+  - automation
+  - productivity
 author: admin
 slug: which-tool-to-choose
 canonical_url: https://holgerimbery.blog/which-tool-to-choose

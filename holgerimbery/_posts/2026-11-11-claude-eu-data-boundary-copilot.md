@@ -10,16 +10,11 @@ image: https://raw.githubusercontent.com/holgerimbery/holgerimbery.blog/main/hol
 image_caption: Photo by <a href="https://unsplash.com/@alexandrelallemand?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText">ALEXANDRE LALLEMAND</a> on <a href="https://unsplash.com/photos/blue-and-yellow-flag-on-pole-Pcs3mOL14Sk?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText">Unsplash</a>
 
 tags:
-  - anthropic
-  - architecture
-  - claude
-  - copilot
+  - microsoft365copilot
   - copilotcowork
-  - datagovernance
-  - dataprotection
-  - eudataboundary
   - governance
-  - microsoft365
+  - architecture
+  - security
 featured: false
 toc: true
 ---

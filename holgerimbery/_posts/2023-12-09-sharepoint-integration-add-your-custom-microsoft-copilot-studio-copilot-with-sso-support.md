@@ -5,7 +5,12 @@ date: 2023-12-09
 author: admin
 slug: sharepoint-integration-add-your-custom-microsoft-copilot-studio-copilot-with-sso-support
 canonical_url: https://holgerimbery.blog/sharepoint-integration-add-your-custom-microsoft-copilot-studio-copilot-with-sso-support
-tags: [archive]
+tags:
+  - sharepoint
+  - copilotstudio
+  - security
+  - integration
+  - archive
 image: ./images/archive.jpg
 featured: false
 toc: true

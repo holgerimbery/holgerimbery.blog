@@ -7,7 +7,10 @@ author: admin
 slug: the-evolution-of-interaction-an-essay-on-copilot-graph-grounded-chat
 canonical_url: https://holgerimbery.blog/the-evolution-of-interaction-an-essay-on-copilot-graph-grounded-chat
 image: ./images/the-evolution-of-interaction-an-essay-on-copilot-graph-grounded-chat.jpeg
-tags: [copilot]
+tags:
+  - microsoft365copilot
+  - security
+  - productivity
 featured: false
 toc: true
 

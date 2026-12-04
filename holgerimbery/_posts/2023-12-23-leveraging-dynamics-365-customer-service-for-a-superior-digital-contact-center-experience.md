@@ -5,7 +5,11 @@ date: 2023-12-23
 author: admin
 slug: leveraging-dynamics-365-customer-service-for-a-superior-digital-contact-center-experience
 canonical_url: https://holgerimbery.blog/leveraging-dynamics-365-customer-service-for-a-superior-digital-contact-center-experience
-tags: [archive]
+tags:
+  - dynamics365customerservice
+  - dynamics365contactcenter
+  - customerexperience
+  - archive
 image: ./images/archive.jpg
 featured: false
 toc: true

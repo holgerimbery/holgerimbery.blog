@@ -7,7 +7,10 @@ author: admin
 slug: give-your-bots-a-voice
 canonical_url: https://holgerimbery.blog/give-your-bots-a-voice
 image: ./images/archive.jpg
-tags: [archive]
+tags:
+  - copilotstudio
+  - voice
+  - archive
 featured: false
 toc: true
 

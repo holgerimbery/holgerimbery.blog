@@ -12,11 +12,11 @@ image_caption: "Photo by <a href=\"https://unsplash.com/@bluestonex_apphaus?utm_
 
   \      "
 tags:
-  - copilot
-  - cowork
-  - governance
   - microsoft365copilot
-  - recommended
+  - copilotcowork
+  - governance
+  - skills
+  - licensing
 ---
 
 {: .q-left }

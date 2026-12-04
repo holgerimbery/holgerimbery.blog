@@ -5,7 +5,12 @@ date: 2023-12-16
 author: admin
 slug: dynamics-365-customer-service-verify-users-with-a-single-use-password-in-text-chat
 canonical_url: https://holgerimbery.blog/dynamics-365-customer-service-verify-users-with-a-single-use-password-in-text-chat
-tags: [archive]
+tags:
+  - dynamics365customerservice
+  - productivity
+  - security
+  - customerexperience
+  - archive
 image: ./images/archive.jpg
 featured: false
 toc: true

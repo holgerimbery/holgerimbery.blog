@@ -7,7 +7,11 @@ author: admin
 slug: power-virtual-agents-developer-environment-a-low-code-platform-for-conversational-assistants
 canonical_url: https://holgerimbery.blog/power-virtual-agents-developer-environment-a-low-code-platform-for-conversational-assistants
 image: ./images/archive.jpg
-tags: [archive]
+tags:
+  - copilotstudio
+  - alm
+  - voice
+  - archive
 featured: false
 toc: true
 

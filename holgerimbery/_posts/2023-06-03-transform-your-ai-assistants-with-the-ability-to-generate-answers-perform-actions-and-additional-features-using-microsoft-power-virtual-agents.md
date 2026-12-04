@@ -5,7 +5,10 @@ date: 2023-06-03
 author: admin
 slug: transform-your-ai-assistants-with-the-ability-to-generate-answers-perform-actions-and-additional-features-using-microsoft-power-virtual-agents
 canonical_url: https://holgerimbery.blog/transform-your-ai-assistants-with-the-ability-to-generate-answers-perform-actions-and-additional-features-using-microsoft-power-virtual-agents
-tags: [archive]
+tags:
+  - copilotstudio
+  - generativeai
+  - archive
 image: ./images/archive.jpg
 featured: false
 toc: true

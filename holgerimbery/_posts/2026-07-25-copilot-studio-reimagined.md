@@ -6,14 +6,11 @@ date: 2026-07-25
 author: admin
 slug: copilot-studio-reimagined
 tags:
-  - agents
-  - agentskills
-  - build2026
   - copilotstudio
   - microsoftfoundry
-  - microsoftiq
-  - orchestration
   - skills
+  - orchestration
+  - roadmap
 featured: false
 toc: true
 canonical_url: https://holgerimbery.blog/copilot-studio-reimagined

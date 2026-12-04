@@ -7,7 +7,9 @@ author: admin
 slug: step-by-step-guide-to-launching-an-enterprise-chat-application-with-azure-ai-studio
 canonical_url: https://holgerimbery.blog/step-by-step-guide-to-launching-an-enterprise-chat-application-with-azure-ai-studio
 image: ./images/step-by-step-guide-to-launching-an-enterprise-chat-application-with-azure-ai-studio.jpeg
-tags: [azureaistudio]
+tags:
+  - microsoftfoundry
+  - generativeai
 featured: false
 toc: true
 

@@ -5,7 +5,10 @@ date: 2023-04-15
 author: admin
 slug: creating-powerful-bots-with-power-virtual-agents-natural-language-understanding-and-custom-entities
 canonical_url: https://holgerimbery.blog/creating-powerful-bots-with-power-virtual-agents-natural-language-understanding-and-custom-entities
-tags: [archive]
+tags:
+  - copilotstudio
+  - multilingual
+  - archive
 image: ./images/archive.jpg
 featured: false
 toc: true

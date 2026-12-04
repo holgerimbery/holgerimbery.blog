@@ -9,7 +9,10 @@ canonical_url: https://holgerimbery.blog/testing-copilot-agents-when-to-use-agen
 image: https://raw.githubusercontent.com/holgerimbery/holgerimbery.blog/main/holgerimbery/images/2026/04/gustavo-torres-rBLTWS3WsQ8-unsplash.jpg
 image_caption: Photo by <a href="https://unsplash.com/@topspot?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText">Gustavo Torres</a> on <a href="https://unsplash.com/photos/person-on-balance-board-rBLTWS3WsQ8?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText">Unsplash</a>
 
-tags: [copilotstudio, agents, agentevaluation, testing, qualityassurance]
+tags:
+  - copilotstudio
+  - testing
+  - governance
 featured: false
 toc: true
 ---

@@ -5,7 +5,12 @@ date: 2023-06-10
 author: admin
 slug: creating-multilingual-chatbots-with-power-virtual-agents-3-workarounds-to-get-started
 canonical_url: https://holgerimbery.blog/creating-multilingual-chatbots-with-power-virtual-agents-3-workarounds-to-get-started
-tags: [archive]
+tags:
+  - copilotstudio
+  - multilingual
+  - automation
+  - voice
+  - archive
 image: ./images/archive.jpg
 featured: false
 toc: true

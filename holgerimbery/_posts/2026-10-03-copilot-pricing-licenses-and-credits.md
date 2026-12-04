@@ -9,18 +9,13 @@ slug: copilot-pricing-licenses-and-credits
 image: https://raw.githubusercontent.com/holgerimbery/holgerimbery.blog/main/holgerimbery/images/2026/10/immo-wegmann-lLRm3S-7Kfw-unsplash.jpg
 image_caption: "Photo by <a href=\"https://unsplash.com/@tinkerman?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText\">Immo Wegmann</a> on <a href=\"https://unsplash.com/photos/silver-and-gold-round-coins-lLRm3S-7Kfw?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText\">Unsplash</a>"
 tags:
-  - agent365
-  - agentfinops
-  - copilotcowork
-  - copilotcredits
-  - copilotstudio
-  - finops
-  - licensing
   - microsoft365copilot
-  - microsoft365e7
-  - pricing
-  - usagebasedbilling
-  - usersubscriptionlicense
+  - copilotcowork
+  - copilotstudio
+  - agent365
+  - licensing
+  - roadmap
+  - productivity
 featured: true
 toc: true
 ---

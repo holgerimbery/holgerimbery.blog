@@ -7,7 +7,10 @@ author: admin
 slug: unlocking-productivity-and-creativity-harnessing-the-power-of-microsoft-365-copilot-with-good-prompts
 canonical_url: https://holgerimbery.blog/unlocking-productivity-and-creativity-harnessing-the-power-of-microsoft-365-copilot-with-good-prompts
 image: ./images/unlocking-productivity-and-creativity-harnessing-the-power-of-microsoft-365-copilot-with-good-prompts.jpeg
-tags: [prompts, copilot, microsoft365copilot]
+tags:
+  - microsoft365copilot
+  - productivity
+  - generativeai
 featured: false
 toc: true
 
