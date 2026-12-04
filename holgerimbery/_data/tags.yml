@@ -1,0 +1,20 @@
+# Tags that name a product. Every other tag is listed as a topic on the /tags/ page.
+products:
+  - agent365
+  - contactcenterintelligence
+  - copilotcowork
+  - copilotstudio
+  - dynamics365contactcenter
+  - dynamics365customerservice
+  - dynamics365sales
+  - entra
+  - fabric
+  - foundrylocal
+  - githubcopilot
+  - microsoft365copilot
+  - microsoftagentframework
+  - microsoftfoundry
+  - microsoftteams
+  - powerplatform
+  - purview
+  - sharepoint
