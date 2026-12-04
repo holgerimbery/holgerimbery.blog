@@ -1,7 +1,7 @@
 /* Tags */
 
-/* Shared tag colors (cards, post header, tags page). Doubled class beats the per-component rules. */
-a.tag--chip.tag--product {
+/* Shared tag colors (cards, post header, tags page). [class] raises specificity above the per-component rules. */
+a.tag--chip.tag--product[class] {
   color: var(--tag-product-text);
   background: var(--tag-product-bg);
   border: 1px solid var(--tag-product-border);
@@ -11,7 +11,7 @@ a.tag--chip.tag--product {
   }
 }
 
-a.tag--chip.tag--topic {
+a.tag--chip.tag--topic[class] {
   color: var(--tag-topic-text);
   background: var(--tag-topic-bg);
   border: 1px solid var(--tag-topic-border);
