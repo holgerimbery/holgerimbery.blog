@@ -67,6 +67,16 @@
   --th-color: var(--cp-surface-soft);
   --tr-color: var(--cp-surface-soft);
   --syntax-highlighting-background: var(--cp-surface-soft);
+
+  /* tag colors: products reddish, topics bluish */
+  --tag-product-bg: rgba(177, 31, 75, .10);
+  --tag-product-bg-hover: rgba(177, 31, 75, .20);
+  --tag-product-border: rgba(177, 31, 75, .35);
+  --tag-product-text: #9a1a41;
+  --tag-topic-bg: rgba(0, 120, 212, .10);
+  --tag-topic-bg-hover: rgba(0, 120, 212, .20);
+  --tag-topic-border: rgba(0, 120, 212, .35);
+  --tag-topic-text: #005a9e;
 }
 
 :root[dark] {
@@ -133,4 +143,13 @@
   --th-color: var(--cp-surface);
   --tr-color: var(--cp-surface);
   --syntax-highlighting-background: var(--cp-surface);
+
+  --tag-product-bg: rgba(238, 122, 155, .16);
+  --tag-product-bg-hover: rgba(238, 122, 155, .28);
+  --tag-product-border: rgba(238, 122, 155, .45);
+  --tag-product-text: #f4a3ba;
+  --tag-topic-bg: rgba(77, 166, 255, .16);
+  --tag-topic-bg-hover: rgba(77, 166, 255, .28);
+  --tag-topic-border: rgba(77, 166, 255, .45);
+  --tag-topic-text: #9ccdff;
 }

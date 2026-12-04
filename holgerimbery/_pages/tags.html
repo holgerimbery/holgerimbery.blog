@@ -46,13 +46,13 @@ permalink: /tags/
         <div class="col col-12"><h2 class="tag__title">Products</h2></div>
         {% for this_word in product_tags %}
           <div class="col col-4 col-d-6 col-t-12">
-            <a href="#{{ this_word | cgi_escape | url_decode }}" class="tag__link">{{ this_word }} ({{ site.tags[this_word].size }})</a>
+            <a href="#{{ this_word | cgi_escape | url_decode }}" class="tag__link tag--chip tag--product">{{ this_word }} ({{ site.tags[this_word].size }})</a>
           </div>
         {% endfor %}
         <div class="col col-12"><h2 class="tag__title">Topics</h2></div>
         {% for this_word in topic_tags %}
           <div class="col col-4 col-d-6 col-t-12">
-            <a href="#{{ this_word | cgi_escape | url_decode }}" class="tag__link">{{ this_word }} ({{ site.tags[this_word].size }})</a>
+            <a href="#{{ this_word | cgi_escape | url_decode }}" class="tag__link tag--chip tag--topic">{{ this_word }} ({{ site.tags[this_word].size }})</a>
           </div>
         {% endfor %}
       </div>
