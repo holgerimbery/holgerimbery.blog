@@ -24,7 +24,7 @@
         {% if post.tags.size >= 1 %}
         <div class="article__tags">
         {% for tag in post.tags limit: 4 %}
-          <a href="{{ site.baseurl }}/tags#{{ tag }}" class="article__tag">{{ tag }}</a>
+          <a href="{{ site.baseurl }}/tags#{{ tag }}" class="article__tag tag--chip {% if site.data.tags.products contains tag %}tag--product{% else %}tag--topic{% endif %}">{{ tag }}</a>
         {% endfor %}
         {% if post.tags.size > 4 %}
           <a href="{{ post.url | relative_url }}" class="article__tag article__tag--more" aria-label="{{ post.tags.size | minus: 4 }} more tags">+{{ post.tags.size | minus: 4 }}</a>
