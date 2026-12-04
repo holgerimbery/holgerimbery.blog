@@ -15,7 +15,7 @@ tags:
   - microsoft365copilot
   - copilotcowork
   - governance
-  - skills
+  - agentskills
   - licensing
 ---
 

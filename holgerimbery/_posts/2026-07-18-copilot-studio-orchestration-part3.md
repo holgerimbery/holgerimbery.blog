@@ -13,8 +13,8 @@ tags:
   - microsoft365copilot
   - microsoftfoundry
   - orchestration
-  - skills
-  - memory
+  - agentskills
+  - agentmemory
 featured: false
 toc: true
 ---

@@ -12,7 +12,7 @@ tags:
   - copilotstudio
   - orchestration
   - automation
-  - memory
+  - agentmemory
 featured: false
 toc: true
 ---

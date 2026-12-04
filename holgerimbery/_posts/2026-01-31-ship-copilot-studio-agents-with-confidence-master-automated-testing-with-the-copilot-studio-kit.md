@@ -13,7 +13,7 @@ tags:
   - powerplatform
   - testing
   - governance
-  - alm
+  - deployment
 featured: false
 toc: true
 ---

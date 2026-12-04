@@ -8,7 +8,7 @@ image_caption: Photo by <a href="https://unsplash.com/@voznenko_artur?utm_conten
       
 tags:
   - copilotstudio
-  - alm
+  - deployment
   - governance
   - testing
 author: admin

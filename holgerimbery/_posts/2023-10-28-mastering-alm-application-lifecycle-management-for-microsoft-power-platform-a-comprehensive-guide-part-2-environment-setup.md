@@ -7,7 +7,7 @@ slug: mastering-alm-application-lifecycle-management-for-microsoft-power-platfor
 canonical_url: https://holgerimbery.blog/mastering-alm-application-lifecycle-management-for-microsoft-power-platform-a-comprehensive-guide-part-2-environment-setup
 tags:
   - powerplatform
-  - alm
+  - deployment
   - productivity
   - archive
 image: ./images/archive.jpg

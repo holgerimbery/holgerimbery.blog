@@ -15,7 +15,7 @@ tags:
   - copilotcowork
   - governance
   - licensing
-  - alm
+  - deployment
 featured: false
 toc: true
 ---

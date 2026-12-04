@@ -7,7 +7,7 @@ slug: mastering-alm-application-lifecycle-management-for-microsoft-power-platfor
 canonical_url: https://holgerimbery.blog/mastering-alm-application-lifecycle-management-for-microsoft-power-platform-a-comprehensive-guide-part-5-approval-with-pipeline
 tags:
   - powerplatform
-  - alm
+  - deployment
   - archive
 image: ./images/archive.jpg
 featured: false

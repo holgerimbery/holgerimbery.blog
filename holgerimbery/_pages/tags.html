@@ -16,6 +16,9 @@ permalink: /tags/
     {% assign topic_tags = topic_tags | push: word %}
   {% endif %}
 {% endfor %}
+{% if site.tags.archive %}
+  {% assign topic_tags = topic_tags | where_exp: "t", "t != 'archive'" | push: 'archive' %}
+{% endif %}
 {% assign tag_groups = product_tags | concat: topic_tags %}
 
 <!-- begin hero -->
