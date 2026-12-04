@@ -9,7 +9,7 @@ image: https://raw.githubusercontent.com/holgerimbery/holgerimbery.blog/main/hol
 image_caption: Photo by <a href="https://unsplash.com/@getswello?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText">Swello</a> on <a href="https://unsplash.com/photos/people-working-on-laptops-with-notebooks-and-notebooks-ly8NZU7Nsdg?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText">Unsplash</a>
 tags:
   - copilotstudio
-  - skills
+  - agentskills
   - orchestration
   - governance
 featured: false

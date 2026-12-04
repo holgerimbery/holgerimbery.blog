@@ -14,7 +14,7 @@ tags:
   - copilotstudio
   - agent365
   - governance
-  - alm
+  - deployment
   - security
 featured: false
 toc: true

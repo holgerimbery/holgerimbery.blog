@@ -11,7 +11,7 @@ tags:
   - powerplatform
   - governance
   - security
-  - alm
+  - deployment
 author: admin
 slug: copilot-studio-governance
 canonical_url: https://holgerimbery.blog/copilot-studio-governance

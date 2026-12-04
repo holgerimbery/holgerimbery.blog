@@ -9,7 +9,7 @@ canonical_url: https://holgerimbery.blog/power-virtual-agents-application-lifecy
 image: ./images/archive.jpg
 tags:
   - copilotstudio
-  - alm
+  - deployment
   - automation
   - archive
 featured: false

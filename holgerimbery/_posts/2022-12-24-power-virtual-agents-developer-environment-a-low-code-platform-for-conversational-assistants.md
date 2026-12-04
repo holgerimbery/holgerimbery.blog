@@ -9,7 +9,7 @@ canonical_url: https://holgerimbery.blog/power-virtual-agents-developer-environm
 image: ./images/archive.jpg
 tags:
   - copilotstudio
-  - alm
+  - deployment
   - voice
   - archive
 featured: false

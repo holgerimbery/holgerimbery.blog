@@ -11,8 +11,7 @@ image_caption: Photo by <a href="https://unsplash.com/@silverkblack?utm_source=u
 tags:
   - copilotstudio
   - orchestration
-  - a2a
-  - skills
+  - agentskills
 featured: false
 toc: true
 ---

@@ -11,7 +11,7 @@ image_caption: Photo by <a href="https://unsplash.com/@sutanto?utm_source=unspla
 tags:
   - copilotstudio
   - microsoft365copilot
-  - skills
+  - agentskills
   - agents
   - governance
 featured: false

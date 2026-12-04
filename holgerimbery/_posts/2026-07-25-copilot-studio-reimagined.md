@@ -8,7 +8,7 @@ slug: copilot-studio-reimagined
 tags:
   - copilotstudio
   - microsoftfoundry
-  - skills
+  - agentskills
   - orchestration
   - roadmap
 featured: false

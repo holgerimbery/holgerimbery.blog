@@ -10,7 +10,7 @@ tags:
   - microsoftteams
   - licensing
   - integration
-  - skills
+  - agentskills
   - archive
 image: ./images/archive.jpg
 featured: false

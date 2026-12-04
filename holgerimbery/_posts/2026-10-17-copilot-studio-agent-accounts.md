@@ -12,7 +12,7 @@ tags:
   - copilotstudio
   - entra
   - security
-  - memory
+  - agentmemory
   - governance
 featured: false
 toc: true

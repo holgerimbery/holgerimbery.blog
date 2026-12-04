@@ -12,7 +12,6 @@ tags:
   - copilotstudio
   - orchestration
   - mcp
-  - a2a
 featured: false
 toc: true
 ---

@@ -12,7 +12,7 @@ tags:
   - foundrylocal
   - microsoftfoundry
   - localai
-  - memory
+  - agentmemory
 featured: false
 toc: true
 ---
