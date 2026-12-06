@@ -9,16 +9,11 @@ slug: digital-sovereignty-by-workload
 image: https://raw.githubusercontent.com/holgerimbery/holgerimbery.blog/main/holgerimbery/images/2026/12/guillaume-perigois-0NRkVddA2fw-unsplash.jpg
 image_caption: Photo by <a href="https://unsplash.com/@guillaumeperigois?utm_source=unsplash&amp;utm_medium=referral&amp;utm_content=creditCopyText">Guillaume Périgois</a> on <a href="https://unsplash.com/photos/row-of-european-union-flags-0NRkVddA2fw?utm_source=unsplash&amp;utm_medium=referral&amp;utm_content=creditCopyText">Unsplash</a>
 tags:
-  - azurelocal
-  - datasovereignty
-  - digitalsovereignty
+  - microsoft365copilot
   - foundrylocal
-  - m365local
-  - microsoft365
-  - opendesk
-  - opensource
-  - sovereigncloud
-  - workloads
+  - governance
+  - architecture
+  - localai
 featured: true
 toc: true
 ---
