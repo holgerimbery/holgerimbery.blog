@@ -12,7 +12,7 @@ tags:
   - microsoft365copilot
   - foundrylocal
   - governance
-  - architecture
+  - digitalsovereignty
   - localai
 featured: true
 toc: true
