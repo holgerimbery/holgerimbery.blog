@@ -6,7 +6,7 @@ description: "Since December 1, Copilot can be bought without a Microsoft 365 su
 date: 26-12-08
 author: admin
 slug: copilot-without-microsoft-365
-image: /images/2026/12/dean-mcquade-BpvC0E1gtx8-unsplash.jpg
+image: https://raw.githubusercontent.com/holgerimbery/holgerimbery.blog/main/holgerimbery/images/2026/12/dean-mcquade-BpvC0E1gtx8-unsplash.jpg
 image_caption: Photo by <a href="https://unsplash.com/@diempic?utm_source=unsplash&amp;utm_medium=referral&amp;utm_content=creditCopyText">Dean McQuade</a> on <a href="https://unsplash.com/photos/man-in-black-jacket-wearing-black-headphones-BpvC0E1gtx8?utm_source=unsplash&amp;utm_medium=referral&amp;utm_content=creditCopyText">Unsplash</a>
 tags:
   - microsoft365copilot
