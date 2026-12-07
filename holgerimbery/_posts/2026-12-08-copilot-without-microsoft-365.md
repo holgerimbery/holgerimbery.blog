@@ -1,8 +1,7 @@
 ---
 layout: post
 canonical_url: https://holgerimbery.blog/copilot-without-microsoft-365
-title: "Copilot Without Microsoft 365: What You Buy and What You Leave Behind"
-description: "Since December 1, Copilot can be bought without a Microsoft 365 subscription. For architects, this is more about data access and governance than about price. This article explains what is in the offer, what stays with Microsoft 365, and when standalone makes sense."
+title: "Since December 1, customers can buy Copilot without a Microsoft 365 subscription. But for architects, the real questions go beyond price: Who controls the data? What can Copilot access? This article explores what the standalone offer includes, what still requires Microsoft 365, and when standalone makes sense."
 date: 26-12-08
 author: admin
 slug: copilot-without-microsoft-365
