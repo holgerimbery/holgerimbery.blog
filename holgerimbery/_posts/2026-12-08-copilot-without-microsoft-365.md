@@ -20,7 +20,7 @@ toc: true
 ---
 
 {: .q-left }
-> In my article on [Copilot pricing, licenses, and credits](https://holgerimbery.blog/copilot-pricing-licenses-and-credits) I described how the licensing pieces fit together inside a Microsoft 365 estate. Since December 1, a new piece sits outside that estate: Copilot without a Microsoft 365 subscription. This article looks at what you get, what stays with Microsoft 365, and how I plan to discuss the decision with customers. In short, I see it as a decision about data access and governance first, and about price second.
+> In my article on [Copilot pricing, licenses, and credits](https://holgerimbery.blog/copilot-pricing-licenses-and-credits), I described how the licensing pieces fit together inside a Microsoft 365 estate. Since December 1, a new piece sits outside that estate: Copilot without a Microsoft 365 subscription. This article looks at what you get, what stays with Microsoft 365, and how I plan to discuss the decision with customers. In short, I see it as a decision about data access and governance first, and about price second.
 
 ## Introduction
 
@@ -28,7 +28,7 @@ Until now, my first licensing talk with a customer was always the same. You need
 
 On December 1, 2026, Microsoft changed that rule. Customers can now buy Copilot without a Microsoft 365 subscription.
 
-The first reason is commercial. Microsoft wants to sell Copilot to organizations that use other tools, for example, Google Workspace. It also wants to reach people among existing customers who never had a Microsoft 365 license. That is true, but it does not help much when you design a solution.
+The first reason is commercial. Microsoft wants to sell Copilot to organizations that use other tools, for example, Google Workspace. It also wants to reach existing customers who have never had a Microsoft 365 license. That is true, but it doesn't help much when you're designing a solution.
 
 For architects, two other questions matter more. If you take Copilot out of Microsoft 365, what does it still know about your organization? And who controls what it does? The answers decide whether standalone Copilot is useful for your users.
 
@@ -84,7 +84,7 @@ Until now, organizations bought Copilot after they had already made the Microsof
 
 ### The reason to buy changes
 
-Inside Microsoft 365, the main reason to buy Copilot was not the model. It was access to your work data: Copilot could see your mail, meetings, files, and chats within your permissions. The standalone offer focuses on something different. It offers models from two providers, document creation in Excel, PowerPoint, and Word, and agent features like Cowork, Code, and Autopilot. That makes it more similar to ChatGPT and Claude, the tools named in the GigaOm comparison.
+In Microsoft 365, the main reason to buy Copilot wasn't the model. It was access to your work data: Copilot could see your mail, meetings, files, and chats within your permissions. The standalone offer focuses on something different. It offers models from two providers, document creation in Excel, PowerPoint, and Word, and agent features like Cowork, Code, and Autopilot. That makes it more similar to ChatGPT and Claude, the tools named in the GigaOm comparison.
 
 For many tasks, this is enough. They need a good model and good document creation, but no company data. It does change what you test, though. A pilot of standalone Copilot tells you how good the assistant is. It doesn't tell you how good Copilot is on your organization's data.
 
@@ -144,7 +144,7 @@ The post is clear that Purview, Entra, and Agent 365 come with Microsoft 365. Th
 
 * **Data protection.** Purview sensitivity labels and policies travel with the content Copilot reads and creates.
 * **Identity.** Entra decides who the user is, what they can access, and under which conditions.
-* **Agent governance.** Agent 365 gives a place to see and control the agents in the organization.
+* **Agent governance.** Agent 365 gives you a place to see and control agents across the organization.
 
 With standalone Copilot, none of these are part of the same purchase. That does not mean you have no governance. It means governance isn't included, and you'll need to plan how to provide it.
 
@@ -154,7 +154,7 @@ The governance gap matters more because the standalone offer includes more than 
 
 When Copilot was mostly a chat assistant, a governance gap meant the risk of a user pasting the wrong document into a prompt. With agents, there are more questions. Which agents run? On whose behalf? With which access? Who can stop them? Inside Microsoft 365, Agent 365 is Microsoft's answer to those questions. In the standalone offer, the post does not say what the equivalent is.
 
-In my projects, customers often underestimate agent governance. The first agents are built by a few keen users; they work, and nobody keeps a list of them. Without Agent 365 in the same suite, keeping that list gets harder.
+In my projects, customers often underestimate agent governance. A few keen users build the first agents; they work, and nobody keeps a list. Without Agent 365 in the same suite, keeping that list gets harder.
 
 ### How to close the gap
 
@@ -240,5 +240,5 @@ Once Microsoft publishes the standalone price, I will add it to my [Copilot pric
 
 - Microsoft Copilot Blog, [Expanding the availability of Copilot](https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/expanding-the-availability-of-copilot/4578077), December 1, 2026: availability of Copilot without a Microsoft 365 subscription from December 1, contents of the standalone offer, Google Workspace plugins in the Copilot Plugin Catalog, what Microsoft 365 adds (Work IQ, Copilot in Outlook, Teams, and the Office apps, Purview, Entra, and Agent 365), the cited GigaOm cost comparison, and the absence of a stated price
 - Microsoft, [Copilot Credits Guide](https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/microsoft/bade/documents/products-and-services/en-us/ai/CopilotCreditsGuide.pdf), December 2026: reference for Copilot Credits and usage-based billing
-- GigaOm report as cited in the Microsoft Copilot Blog post above: the 84% and 63% cost comparison. **Not an independent source in this article**, the figures are vendor-cited, and the underlying report was not reviewed
+- GigaOm report as cited in the Microsoft Copilot Blog post above: the 84% and 63% cost comparison. **Not an independent source in this article**; the figures are vendor-cited, and the underlying report was not reviewed
 - Previous articles on holgerimbery.blog: [Copilot pricing, licenses, and credits](https://holgerimbery.blog/copilot-pricing-licenses-and-credits) and [Agent FinOps in the Microsoft ecosystem](https://holgerimbery.blog/agent-finops-microsoft-ecosystem)
