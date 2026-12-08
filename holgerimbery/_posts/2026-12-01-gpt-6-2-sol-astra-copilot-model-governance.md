@@ -16,7 +16,7 @@ tags:
   - licensing
   - governance
   - generativeai
-featured: true
+featured: false
 toc: true
 ---
 
