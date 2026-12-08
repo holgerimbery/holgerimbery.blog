@@ -341,6 +341,7 @@ Unpack both ZIP files into that folder, without subfolders. When you use Extract
 Then set the variable, open a new PowerShell window, and check that llama.cpp can see the GPU:
 
 ```powershell
+
 setx LLAMACPP_SERVER_PATH "$env:LOCALAPPDATA\Programs\llama.cpp\<build>-cuda-13.5-arm64\llama-server.exe"
 ```
 
