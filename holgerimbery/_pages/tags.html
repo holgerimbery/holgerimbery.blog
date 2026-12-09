@@ -45,17 +45,39 @@ permalink: /tags/
 
   <div class="tag__head">
     <div class="container">
+      <div class="tag-year-filter" hidden>
+        <label for="year-type">Year type</label>
+        <select id="year-type">
+          <option value="calendar">Calendar year</option>
+          <option value="mvp">MVP year</option>
+        </select>
+        <label for="publishing-year">Publishing year</label>
+        <select id="publishing-year">
+          <option value="">All years</option>
+        </select>
+        <span class="tag-year-filter__description">1 January to 31 December</span>
+        <details class="tag-product-filter">
+          <summary>Filter products</summary>
+          <fieldset>
+            <legend>Articles must match all selected products</legend>
+            {% for this_word in product_tags %}
+            <label><input type="checkbox" class="tag-product-filter__option" value="{{ this_word | escape }}"> {{ this_word | escape }}</label>
+            {% endfor %}
+          </fieldset>
+        </details>
+      </div>
+      <p class="tag-filter-empty" role="status" hidden>No articles match the selected filters.</p>
       <div class="row">
         <div class="col col-12"><h2 class="tag__title">Products</h2></div>
         {% for this_word in product_tags %}
-          <div class="col col-4 col-d-6 col-t-12">
-            <a href="#{{ this_word | cgi_escape | url_decode }}" class="tag__link tag--chip tag--product">{{ this_word }} ({{ site.tags[this_word].size }})</a>
+          <div class="col col-4 col-d-6 col-t-12 tag__item" data-tag-index="{{ forloop.index0 }}">
+            <a href="#{{ this_word | cgi_escape | url_decode }}" class="tag__link tag--chip tag--product">{{ this_word }} (<span class="tag__count">{{ site.tags[this_word].size }}</span>)</a>
           </div>
         {% endfor %}
         <div class="col col-12"><h2 class="tag__title">Topics</h2></div>
         {% for this_word in topic_tags %}
-          <div class="col col-4 col-d-6 col-t-12">
-            <a href="#{{ this_word | cgi_escape | url_decode }}" class="tag__link tag--chip tag--topic">{{ this_word }} ({{ site.tags[this_word].size }})</a>
+          <div class="col col-4 col-d-6 col-t-12 tag__item" data-tag-index="{{ forloop.index0 | plus: product_tags.size }}">
+            <a href="#{{ this_word | cgi_escape | url_decode }}" class="tag__link tag--chip tag--topic">{{ this_word }} (<span class="tag__count">{{ site.tags[this_word].size }}</span>)</a>
           </div>
         {% endfor %}
       </div>
@@ -63,7 +85,7 @@ permalink: /tags/
   </div>
 
   {% for this_word in tag_groups %}
-  <div class="tags__inner">
+  <div class="tags__inner" data-tag-index="{{ forloop.index0 }}">
 
     <div class="container">
       <div class="section__info">
@@ -79,7 +101,7 @@ permalink: /tags/
         <div class="row">
         {% for post in site.tags[this_word] %}
           {% if post.title != null %}
-          <div class="col col-4 col-d-6 col-t-12">
+          <div class="col col-4 col-d-6 col-t-12 tag__post" data-publication-date="{{ post.date | date: '%Y-%m-%d' }}" data-post-tags="{{ post.tags | jsonify | escape }}">
             {% include article.html %}
           </div>
           {% endif %}
@@ -94,3 +116,5 @@ permalink: /tags/
 
 </section>
 <!-- end tags -->
+
+<script src="{{ '/js/tags-year-filter.js' | relative_url }}" defer></script>
