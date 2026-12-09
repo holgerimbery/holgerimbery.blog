@@ -48,6 +48,7 @@ function visit(initialUrl = 'https://example.com/tags/') {
       ['2026-04-01', ['beta']],
     ], '6'),
     group('1', [['2024-12-31', ['beta']]], '1'),
+    group('2', [['2024-12-31', ['other']]], '1'),
   ];
   const document = {
     querySelector: selector => ({
@@ -127,25 +128,32 @@ test('ignores unknown year types and unavailable years', () => {
   assert.equal(groups[0].count.textContent, '6');
 });
 
-test('requires every selected product and combines products with the selected year', () => {
+test('matches any selected product and combines products with the selected year', () => {
   const { products, select, groups, empty, window } = visit('https://example.com/tags/?other=kept#topic');
   products[0].checked = true;
   products[0].change();
   assert.equal(groups[0].count.textContent, '4');
-  products[1].checked = true;
-  products[1].change();
-  assert.deepEqual(groups[0].posts.map(post => post.hidden), [true, false, true, false, true, true]);
-  assert.equal(groups[0].count.textContent, '2');
-  assert.equal(groups[1].chip.hidden, true);
-  assert.equal(window.location.href, 'https://example.com/tags/?other=kept&yearType=calendar&product=alpha&product=beta#topic');
   select.value = '2024';
   select.change();
   assert.equal(empty.hidden, false);
+  select.value = '';
+  select.change();
+  products[1].checked = true;
+  products[1].change();
+  assert.deepEqual(groups[0].posts.map(post => post.hidden), [false, false, false, false, false, false]);
+  assert.equal(groups[0].count.textContent, '6');
+  assert.equal(groups[1].chip.hidden, false);
+  assert.equal(groups[2].chip.hidden, true);
+  assert.equal(window.location.href, 'https://example.com/tags/?other=kept&yearType=calendar&product=alpha&product=beta#topic');
+  select.value = '2024';
+  select.change();
+  assert.equal(empty.hidden, true);
   assert.equal(groups[0].section.hidden, true);
+  assert.equal(groups[1].section.hidden, false);
   select.value = '2025';
   select.change();
   assert.equal(empty.hidden, true);
-  assert.equal(groups[0].count.textContent, '1');
+  assert.equal(groups[0].count.textContent, '3');
   products[0].checked = false;
   products[0].change();
   assert.equal(groups[0].count.textContent, '2');
@@ -154,12 +162,13 @@ test('requires every selected product and combines products with the selected ye
   select.value = '';
   select.change();
   assert.equal(groups[0].count.textContent, '6');
+  assert.equal(groups[2].section.hidden, false);
 });
 
 test('restores selected products from the URL and browser navigation', () => {
   const { products, groups, window } = visit('https://example.com/tags/?yearType=mvp&year=2025&product=alpha&product=beta#topic');
   assert.deepEqual(products.map(product => product.checked), [true, true]);
-  assert.equal(groups[0].count.textContent, '2');
+  assert.equal(groups[0].count.textContent, '4');
   window.location.href = 'https://example.com/tags/?product=beta';
   window.popstate();
   assert.deepEqual(products.map(product => product.checked), [false, true]);

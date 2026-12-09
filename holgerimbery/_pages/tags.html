@@ -46,20 +46,24 @@ permalink: /tags/
   <div class="tag__head">
     <div class="container">
       <div class="tag-year-filter" hidden>
-        <label for="year-type">Year type</label>
-        <select id="year-type">
-          <option value="calendar">Calendar year</option>
-          <option value="mvp">MVP year</option>
-        </select>
-        <label for="publishing-year">Publishing year</label>
-        <select id="publishing-year">
-          <option value="">All years</option>
-        </select>
+        <div class="tag-year-filter__field">
+          <label for="year-type">Year type</label>
+          <select id="year-type">
+            <option value="calendar">Calendar year</option>
+            <option value="mvp">MVP year</option>
+          </select>
+        </div>
+        <div class="tag-year-filter__field">
+          <label for="publishing-year">Publishing year</label>
+          <select id="publishing-year">
+            <option value="">All years</option>
+          </select>
+        </div>
         <span class="tag-year-filter__description">1 January to 31 December</span>
         <details class="tag-product-filter">
           <summary>Filter products</summary>
           <fieldset>
-            <legend>Articles must match all selected products</legend>
+            <legend>Articles match any selected product</legend>
             {% for this_word in product_tags %}
             <label><input type="checkbox" class="tag-product-filter__option" value="{{ this_word | escape }}"> {{ this_word | escape }}</label>
             {% endfor %}

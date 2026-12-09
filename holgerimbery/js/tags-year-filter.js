@@ -33,7 +33,7 @@
       let visible = 0;
       posts.forEach(post => {
         post.hidden = (select.value !== '' && publishingYear(post) !== select.value) ||
-          !selectedProducts.every(product => postTags.get(post).includes(product));
+          (selectedProducts.length > 0 && !selectedProducts.some(product => postTags.get(post).includes(product)));
         if (!post.hidden) visible += 1;
       });
       if (visible > 0) hasResults = true;

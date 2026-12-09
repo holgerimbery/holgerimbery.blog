@@ -7,40 +7,126 @@
 .tag-year-filter {
   display: flex;
   flex-wrap: wrap;
-  align-items: center;
-  gap: 12px;
+  align-items: flex-end;
+  gap: 16px;
   margin-bottom: 32px;
+  padding: 24px;
+  border: 1px solid var(--border-color);
+  border-radius: 22px;
+  background: var(--background-alt-color);
 
-  label {
+  &__field {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+  }
+
+  &__field label {
     font-weight: 700;
   }
 
   select {
-    padding: 8px 12px;
+    min-width: 180px;
+    padding: 10px 14px;
     color: var(--heading-font-color);
-    background: var(--background-alt-color);
-    border: 1px solid var(--tag-topic-border);
-    border-radius: 8px;
+    background: var(--background-alt-color-2);
+    border: 1px solid var(--border-color);
+    border-radius: 12px;
+  }
+
+  &__description {
+    padding-bottom: 10px;
+    color: var(--text-alt-color);
+    font-size: 14px;
+  }
+
+  select:focus-visible,
+  summary:focus-visible,
+  input:focus-visible {
+    outline: 2px solid var(--cp-accent-text);
+    outline-offset: 3px;
+  }
+
+  @media (max-width: $mobile) {
+    padding: 20px;
+
+    &__field {
+      width: 100%;
+    }
+
+    select {
+      width: 100%;
+    }
   }
 }
 
 .tag-product-filter {
+  width: 100%;
+
   summary {
+    display: inline-block;
+    padding: 10px 16px;
+    color: var(--tag-product-text);
+    background: var(--tag-product-bg);
+    border: 1px solid var(--tag-product-border);
+    border-radius: 60px;
     cursor: pointer;
     font-weight: 700;
+
+    &::after {
+      content: "+";
+      margin-left: 8px;
+    }
+
+    &:hover {
+      background: var(--tag-product-bg-hover);
+    }
+  }
+
+  &[open] summary::after {
+    content: "-";
   }
 
   fieldset {
-    display: grid;
+    display: flex;
+    flex-wrap: wrap;
     gap: 8px;
-    margin: 12px 0;
-    padding: 12px;
-    border: 1px solid var(--tag-topic-border);
-    border-radius: 8px;
+    min-width: 0;
+    margin: 16px 0 0;
+    padding: 0;
+    border: 0;
+  }
+
+  legend {
+    margin-bottom: 10px;
+    color: var(--text-alt-color);
+    font-size: 14px;
   }
 
   label {
-    font-weight: 400;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 8px 12px;
+    color: var(--tag-product-text);
+    background: var(--tag-product-bg);
+    border: 1px solid var(--tag-product-border);
+    border-radius: 60px;
+    cursor: pointer;
+    font-weight: 500;
+    overflow-wrap: anywhere;
+
+    &:hover {
+      background: var(--tag-product-bg-hover);
+    }
+  }
+
+  input {
+    accent-color: var(--cp-accent);
+  }
+
+  label:has(input:checked) {
+    background: var(--tag-product-bg-hover);
   }
 }
 
