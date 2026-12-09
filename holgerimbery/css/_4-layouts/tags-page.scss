@@ -1,5 +1,49 @@
 /* Tags */
 
+.tags [hidden] {
+  display: none !important;
+}
+
+.tag-year-filter {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 32px;
+
+  label {
+    font-weight: 700;
+  }
+
+  select {
+    padding: 8px 12px;
+    color: var(--heading-font-color);
+    background: var(--background-alt-color);
+    border: 1px solid var(--tag-topic-border);
+    border-radius: 8px;
+  }
+}
+
+.tag-product-filter {
+  summary {
+    cursor: pointer;
+    font-weight: 700;
+  }
+
+  fieldset {
+    display: grid;
+    gap: 8px;
+    margin: 12px 0;
+    padding: 12px;
+    border: 1px solid var(--tag-topic-border);
+    border-radius: 8px;
+  }
+
+  label {
+    font-weight: 400;
+  }
+}
+
 /* Shared tag colors (cards, post header, tags page). [class] raises specificity above the per-component rules. */
 a.tag--chip.tag--product[class] {
   color: var(--tag-product-text);
