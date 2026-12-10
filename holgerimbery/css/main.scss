@@ -36,6 +36,7 @@
     3.11-Section About
     3.12-Section Subscribe
     3.13-Buttons
+    3.14-Newsletters
 :: 4-Layouts
     4.1-Post Page
     4.2-Authors
@@ -109,6 +110,8 @@
 {% include_relative _3-modules/section-subscribe.scss %}
 /* >>>>>>>>>>>>>> :: 3.13-Buttons <<<<<<<<<<<<<<< */
 {% include_relative _3-modules/buttons.scss %}
+/* >>>>>>>>>>>>>> :: 3.14-Newsletters <<<<<<<<<<<<<<< */
+{% include_relative _3-modules/section-newsletters.scss %}
 
 /* =======================
 :: 4-Layouts
