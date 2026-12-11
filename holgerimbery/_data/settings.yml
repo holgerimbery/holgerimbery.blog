@@ -65,6 +65,25 @@ recommended:
 
 
 #-------------------------------
+# Newsletters Section Settings (LinkedIn newsletters shown on the homepage)
+newsletters:
+  enable: true
+  title: Newsletters
+  expanded: false # Set to true to show the newsletter list expanded by default.
+  items:
+    - title: "The Sovereign & Local Wrap-Up"
+      frequency: "Monthly"
+      description: "A monthly look at what matters across Microsoft Sovereign Cloud, Azure Local, and Foundry local AI."
+      url: "https://www.linkedin.com/build-relation/newsletter-follow?entityUrn=7532143949273239552"
+      button_text: "Subscribe on LinkedIn"
+    - title: "The Power & AI Wrap-Up"
+      frequency: "Weekly"
+      description: "A weekly look at what matters across Microsoft Copilot, agents, and Power Platform."
+      url: "https://www.linkedin.com/build-relation/newsletter-follow?entityUrn=7520857734511247361"
+      button_text: "Subscribe on LinkedIn"
+
+
+#-------------------------------
 # About Section Settings
 about:
   enable: true

@@ -1,3 +1,33 @@
+.newsletters__summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  cursor: pointer;
+  list-style: none;
+
+  &::-webkit-details-marker {
+    display: none;
+  }
+
+  &:focus-visible {
+    outline: 2px solid var(--primary-color);
+    outline-offset: 3px;
+  }
+}
+
+.newsletters__toggle {
+  color: var(--text-alt-color);
+
+  i {
+    transition: $global-transition;
+  }
+}
+
+.newsletters__details[open] .newsletters__toggle i {
+  transform: rotate(180deg);
+}
+
 .newsletters__list {
   display: flex;
   flex-direction: column;
