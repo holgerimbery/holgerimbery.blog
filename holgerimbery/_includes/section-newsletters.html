@@ -1,27 +1,30 @@
+{% if site.data.settings.newsletters.enable == true and site.data.settings.newsletters.items %}
+<!-- begin section-newsletters -->
 <section class="section newsletters animate">
   <div class="container">
     <div class="section__inner">
-      <div class="section__info">
-        <div class="section__head">
-          <h2 class="section__title">Newsletters</h2>
+      <details class="newsletters__details"{% if site.data.settings.newsletters.expanded == true %} open{% endif %}>
+        <summary class="section__info newsletters__summary">
+          <h2 class="section__title">{{ site.data.settings.newsletters.title | default: 'Newsletters' }}</h2>
+          <span class="newsletters__toggle" aria-hidden="true"><i class="fa-solid fa-chevron-down"></i></span>
+        </summary>
+        <div class="newsletters__list">
+          {% for newsletter in site.data.settings.newsletters.items %}
+          <article class="newsletters__card">
+            {% if newsletter.frequency %}
+            <span class="newsletters__frequency">{{ newsletter.frequency }}</span>
+            {% endif %}
+            <h3 class="newsletters__title">{{ newsletter.title }}</h3>
+            {% if newsletter.description %}
+            <p>{{ newsletter.description }}</p>
+            {% endif %}
+            <a class="button newsletters__button" href="{{ newsletter.url }}" target="_blank" rel="noopener" aria-label="{{ newsletter.button_text | default: 'Subscribe on LinkedIn' }}: {{ newsletter.title }}">{{ newsletter.button_text | default: 'Subscribe on LinkedIn' }}</a>
+          </article>
+          {% endfor %}
         </div>
-      </div>
-
-      <div class="newsletters__list">
-        <article class="newsletters__card">
-          <span class="newsletters__frequency">Monthly</span>
-          <h3 class="newsletters__title">The Sovereign &amp; Local Wrap-Up</h3>
-          <p>A monthly look at what matters across Microsoft Sovereign Cloud, Azure Local, and Foundry local AI.</p>
-          <a class="button newsletters__button" href="https://www.linkedin.com/build-relation/newsletter-follow?entityUrn=7532143949273239552" target="_blank" rel="noopener" aria-label="Subscribe to The Sovereign &amp; Local Wrap-Up on LinkedIn">Subscribe on LinkedIn</a>
-        </article>
-
-        <article class="newsletters__card">
-          <span class="newsletters__frequency">Weekly</span>
-          <h3 class="newsletters__title">The Power &amp; AI Wrap-Up</h3>
-          <p>A weekly look at what matters across Microsoft Copilot, agents, and Power Platform.</p>
-          <a class="button newsletters__button" href="https://www.linkedin.com/build-relation/newsletter-follow?entityUrn=7520857734511247361" target="_blank" rel="noopener" aria-label="Subscribe to The Power &amp; AI Wrap-Up on LinkedIn">Subscribe on LinkedIn</a>
-        </article>
-      </div>
+      </details>
     </div>
   </div>
 </section>
+<!-- end section-newsletters -->
+{% endif %}
