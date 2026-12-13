@@ -23,13 +23,13 @@ toc: true
 ---
 
 {: .q-left }
-> In my article on [multi-agent orchestration and harnesses](https://holgerimbery.blog/multi-agent-orchestration-copilot-studio-harnesses) I said the harness is the first thing to decide when you build a serious Copilot Studio agent. The December update adds three things around that decision. MCP apps let a tool show its own interface in the chat. The msagent CLI puts agent source files into Git and pull requests. Spending policies put cost limits into the Microsoft 365 admin center. In this article I go through each of them, the questions I still have, and how I plan to use them with my enterprise customers.
+> In my article on [multi-agent orchestration and harnesses](https://holgerimbery.blog/multi-agent-orchestration-copilot-studio-harnesses) I said the harness is the first thing to decide when you build a serious Copilot Studio agent. The December update adds three things around that decision. MCP apps let a tool show its own interface in the chat. The msagent CLI puts agent source files into Git and pull requests. Spending policies put cost limits into the Microsoft 365 admin center. In this article, I go through each one, the questions I still have, and how I plan to use them with my enterprise customers.
 
 ## Introduction
 
 I read the Copilot Studio update every month. Usually I note two or three items for customers and move on. This month I spent more time on it.
 
-The [December post on the Microsoft Copilot Blog](https://www.microsoft.com/en-us/copilot/blog/copilot-studio/new-and-improved-mcp-apps-msagent-cli-and-other-powerful-agent-capabilities-in-microsoft-copilot-studio/) was written by Jason Moore and published on December 9, 2026. When I put its items next to each other, I see Copilot Studio moving closer to a platform that engineering teams can work with in the way they are used to.
+The [December post on the Microsoft Copilot Blog](https://www.microsoft.com/en-us/copilot/blog/copilot-studio/new-and-improved-mcp-apps-msagent-cli-and-other-powerful-agent-capabilities-in-microsoft-copilot-studio/) was written by Jason Moore and published on December 9, 2026. When I put its items side by side, I see Copilot Studio moving closer to a platform engineering teams can work with as they are used to.
 
 Copilot Studio has always been good at getting a first agent running quickly. It was weaker at what comes after that first agent. How do you review a change? How do you see what changed last month? How do you control what each team spends? Which identity does the agent use when it acts? In my projects, these questions decide whether an agent goes live or stays a pilot.
 
@@ -64,7 +64,7 @@ Some details matter for the rest of this article, so here they are in a bit more
 
 **Memory.** Makers can guide what an agent remembers, based on what the agent is for. Users keep control over their personal memories.
 
-**msagent CLI.** A developer can start with an empty project folder and end with a deployed agent, all from the terminal. The CLI runs multiturn tests and evaluations and works with coding assistants like GitHub Copilot. Agent source files can go into a remote repository, and changes can be reviewed in GitHub pull requests.
+**msagent CLI.** A developer can start with an empty project folder and end with a deployed agent, all from the terminal. The CLI runs multi-turn tests and evaluations and works with coding assistants like GitHub Copilot. Agent source files can go into a remote repository, and changes can be reviewed in GitHub pull requests.
 
 **Spending policies.** This is opt-in. Admins can set policies for agents or environments, set limits and alerts, and watch Copilot Credit consumption in the Microsoft 365 admin center.
 
@@ -78,11 +78,11 @@ I look at this release from the side of the people who have to run agents once t
 
 ### Maker tools and engineering practice
 
-At most of my customers, Copilot Studio agents start in a business team. Someone builds an agent in the browser, it works, and colleagues start using it. A few weeks later people ask: who changed the instructions? Why does the agent answer differently now? Can we go back to the old version? Did anyone look at the new knowledge source before it went live?
+At most of my customers, Copilot Studio agents start in a business team. Someone builds an agent in the browser; it works, and colleagues start using it. A few weeks later, people ask: who changed the instructions? Why does the agent answer differently now? Can we go back to the old version? Did anyone look at the new knowledge source before it went live?
 
 Power Platform answers some of this with solutions, environments, and pipelines. But the agent itself was mostly edited in the web designer. The "review" was usually one person clicking through the designer and saying it looked fine. A software team would not call that a review.
 
-With the msagent CLI, agent source files can live in a repository. Then every change shows up as a diff, and a diff can be reviewed, commented on, approved, or rejected. This matters a lot once more than one person works on the same agent.
+With the msagent CLI, agent source files can live in a repository. Then every change shows up as a diff, and you can review, comment on, approve, or reject it. This matters a lot once more than one person works on the same agent.
 
 ### Tools with their own interface
 
@@ -90,7 +90,7 @@ Until now, a tool call returned data, and the agent turned that data into text, 
 
 With MCP apps, part of that decision moves to whoever owns the MCP server. The tool can bring its own interactive interface into the conversation. Microsoft's example is a project manager who looks at milestones and charts inside the chat, instead of switching between the chat, a project tool, and a dashboard.
 
-Users will like this. For architects, it raises a question: who owns the user experience of the agent now? If three MCP servers each bring their own interface, the agent ends up hosting front ends built by other teams. I go into this in the architecture section.
+Users will like this. For architects, it raises a question: who owns the agent's user experience now? If three MCP servers each bring their own interface, the agent ends up hosting front ends built by other teams. I go into this in the architecture section.
 
 ### Cost control in the admin center
 
@@ -113,8 +113,8 @@ Most architects have seen an MCP server as a back-end topic so far. You expose t
 Microsoft says the app content runs in a sandbox and tool access follows the connection and authentication controls. That is a good start, but I still want to review more. These are the questions I am adding to the checklist for every MCP app a customer wants to turn on:
 
 * **Who hosts the MCP server, and who can change it?** The interface comes from the server. So if the server changes, users see something different in your agent, even though nobody touched the agent. You depend on a release you do not control.
-* **What can the sandboxed content reach?** I want to know which network calls the app content can make, and whether data a user types into the app can leave the tenant that way. The blog post does not go into this, so I will test it and ask.
-* **Which identity do the tool calls use?** "Connection and authentication controls" can mean different setups. For each app I check whether the tool calls run with the user's own credentials or with a shared connection set up by the maker. With a shared connection, users may see data they should not see.
+* **What can the sandboxed content reach?** I want to know which network calls the app content can make, and whether data a user types into the app can leave the tenant that way. The blog post doesn't cover this, so I will test it and ask.
+* **Which identity do the tool calls use?** "Connection and authentication controls" can mean different setups. For each app, I check whether the tool calls run with the user's own credentials or with a shared connection set up by the maker. With a shared connection, users may see data they shouldn't.
 * **How does context flow from the app to the agent?** The post says the app can retrieve information, call tools, and share context with the agent. So content from the app ends up in what the agent works with. I treat that content like any other outside input: I do not trust it by default.
 * **How is the app tested before publishing?** Makers can test in Copilot Studio before they publish. I want that test to be repeatable, not a manual click-through. This is one place where the CLI and MCP apps fit together.
 
@@ -126,7 +126,7 @@ There is also a usability point. If one agent hosts several MCP app interfaces, 
 
 The CLI is the item I am most interested in. It also leaves the most open questions for enterprise ALM.
 
-Many of my customers already have ALM for Power Platform in place. Solutions carry the components, separate environments are used for dev, test, and production, and Power Platform pipelines, Azure DevOps, or GitHub Actions move solutions between them. Copilot Studio agents fit into this as solution components.
+Many of my customers already have Power Platform ALM in place. Solutions carry the components, separate environments are used for dev, test, and production, and Power Platform pipelines, Azure DevOps, or GitHub Actions move solutions between them. Copilot Studio agents fit into this as solution components.
 
 The msagent CLI adds a second way of working: agent source files in Git, changed locally, reviewed in pull requests, and deployed from the terminal. Both ways can work. I expect problems when a team uses both for the same agent without a clear rule.
 
@@ -134,7 +134,7 @@ These are the questions I am working on:
 
 * **What is the source of truth?** If a maker edits the agent in the designer and a developer edits the files in Git, which version wins? I want one written answer per agent.
 * **How does a CLI deployment fit with solutions?** I need to see how agents deployed with the CLI show up in environments that are managed with solutions and pipelines. That includes connection references and environment variables. Until I have tested this, I will not use both deployment paths for the same agent.
-* **Where do evaluations run?** The CLI can run multiturn tests and evaluations, so they could run in a CI pipeline and block a pull request that fails. I want to know which credentials and which environment those runs use, and what they cost.
+* **Where do evaluations run?The CLI can run multi-turn tests and evaluations, so they could run in a CI pipeline and block a failing pull request. I want to know which credentials and which environment those runs use, and what they cost.
 * **What does a reviewer see?** A pull request only helps if the diff is readable. If a change to the instructions or a topic shows up as a clean diff, reviews will work. If it shows up as large generated files, people will approve without reading.
 
 Which way a team works depends more on the team than on the agent. This is the rough split I use:
@@ -155,7 +155,7 @@ Now that memory is GA, "does this agent remember things?" is a fixed question in
 
 Microsoft's example is a procurement agent that remembers a buyer's evaluation preferences and carries decisions forward in an ongoing purchasing case. That makes sense. The same feature in an HR or customer service agent raises questions about what gets stored, for how long, and who can see it.
 
-Microsoft says makers can guide what an agent remembers, and users keep control over their personal memories. For each agent I now write down three things. What should it remember? What must it never remember? How does a user or admin delete a memory? If a team cannot answer these, the agent runs without memory until they can.
+Microsoft says makers can guide what an agent remembers, and users keep control over their personal memories. For each agent, I now write down three things. What should it remember? What must it never remember? How does a user or admin delete a memory? If a team cannot answer these, the agent runs without memory until they can.
 
 Memory also makes testing harder. With memory, the same input can lead to a different answer, depending on what the agent remembered before. Evaluations have to handle that. You either test with a clean memory state or include memory in the test setup.
 
@@ -163,29 +163,29 @@ Memory also makes testing harder. With memory, the same input can lead to a diff
 
 With agent accounts, a supported agent gets its own Microsoft 365 identity and can work in Teams and Outlook. With browser-based computer use, agents on the Microsoft Copilot harness can use web applications through Microsoft Edge. The customer conversation harness is now generally available for agents that talk to external audiences.
 
-All three make the harness choice more important. What an agent can do depends more and more on the harness it runs on. That is why I still pick the harness first and design the agent after that. An agent on the customer conversation harness and an agent on the Microsoft Copilot harness with computer use are different systems with different risks.
+All three make the harness choice more important. What an agent can do increasingly depends on the harness it runs on. That is why I still pick the harness first and design the agent after that. An agent on the customer conversation harness and an agent on the Microsoft Copilot harness with computer use are different systems with different risks.
 
-A short note on computer use. It lets an agent work with systems that have no API, which helps with older applications. But it breaks easily. A renamed button or a new page layout can stop the process. I use computer use as a temporary solution until an API or MCP server exists, not as the long-term design.
+A short note on computer use. It lets an agent work with systems that have no API, which helps with older applications. But it breaks easily. Renaming a button or changing the page layout can break the process. I use computer use as a temporary solution until an API or MCP server exists, not as the long-term design.
 
 ## Governance implications
 
 I expect most of the internal discussion at customers to happen here, because these topics are about roles and responsibilities more than technology.
 
-### Who owns the budget, IT or the business
+### Who owns the budget: IT or the business
 
 Admins can now set spending limits per agent or per environment. The open question is who decides on the numbers.
 
-In most organizations, IT runs the Microsoft 365 admin center. But the business team that uses an agent knows what the agent is worth and whether it is worth its cost. If IT sets the limit alone, the number looks random to the business, and they will see it as a blocker. If the business sets it alone, nobody watches the total for the tenant.
+In most organizations, IT runs the Microsoft 365 admin center. But the business team that uses an agent knows what it's worth and whether it is worth the cost. If IT sets the limit alone, the number looks random to the business, and they will see it as a blocker. If the business sets it alone, nobody monitors the tenant's total.
 
 This is how I split the work with customers:
 
 * **IT owns the setup.** IT turns on spending management, decides how policies are structured, sets alerts, and watches Copilot Credit consumption across the tenant.
 * **The business owns the number.** Each agent or environment has a named business owner who agrees to a limit and gets the alerts.
-* **Finance owns the allocation.** Whoever handles internal charging decides if a team pays from its own budget or from a central pool.
+* **Finance owns the allocation.** Whoever handles internal charging decides whether a team pays from its own budget or from a central pool.
 
-Choosing between per-agent and per-environment policies is also an architecture decision. If one environment holds agents from several teams, a policy per environment cannot separate their costs. That is another reason to give each business unit its own environment. I already do this for other governance reasons.
+Choosing between per-agent and per-environment policies is also an architecture decision. If one environment holds agents from several teams, a per-environment policy can't separate their costs. That is another reason to give each business unit its own environment. I already do this for other governance reasons.
 
-I also want to know what happens when a limit is reached. Does the agent stop answering, show a message, or fall back to something else? The blog post talks about limits and alerts but not about what users see at the limit. I will test this in a dev environment before I set a limit on any production agent. An agent that stops in the middle of a customer conversation can do more harm than going over budget.
+I also want to know what happens when a limit is reached. Does the agent stop answering, show a message, or fall back to something else? The blog post talks about limits and alerts but not about what users see at the limit. I will test this in a dev environment before I set a limit on any production agent. An agent that stops mid-conversation can do more harm than going over budget.
 
 Spending management is opt-in, so nothing changes until an admin turns it on. I don't see a reason to wait, but someone has to make that call.
 
@@ -194,7 +194,7 @@ Before you set a limit on a production agent, find out what users see when the l
 
 ### Agent identities need the same lifecycle as user identities
 
-Agent accounts give an agent its own Microsoft 365 identity in Teams and Outlook. That helps for agents that take part in shared processes. It also gives the identity team a new type of account to manage.
+Agent accounts give an agent its own Microsoft 365 identity in Teams and Outlook. That helps for agents that take part in shared processes. It also gives the identity team a new account type to manage.
 
 I ask identity teams the same questions they ask for any other account:
 
@@ -234,7 +234,7 @@ This is what I am doing with this release now, and what comes next.
 
 **A source-of-truth rule for every agent.** Before anyone on a project uses the msagent CLI, each agent gets one written rule. Either the designer and solution pipelines are the source of truth, or the Git repository is. Until I understand how the two paths work together, nobody edits the same agent both ways.
 
-**One agent through the full CLI path.** I am taking one internal agent through every step: empty folder, local build, multiturn tests, evaluations, commit, pull request review, and deployment. I want to see how readable the diffs are and how the deployment fits with our solution-based ALM.
+**One agent through the full CLI path.** I am taking one internal agent through every step: empty folder, local build, multi-turn tests, evaluations, commit, pull request review, and deployment. I want to see how readable the diffs are and how the deployment fits with our solution-based ALM.
 
 **MCP apps on the tool review checklist.** Every MCP server a customer wants to connect already gets a review. I am adding a part for MCP apps: who hosts the interface, what the sandboxed content can reach, which identity the tools use, and how context moves from the app into the agent.
 
@@ -249,13 +249,13 @@ This is what I am doing with this release now, and what comes next.
 3. What network access does MCP app content have inside the sandbox?
 4. How does memory work with evaluations and test runs?
 
-If a team asks me where to start, I say cost first, then ALM, then MCP apps. Spending policies help from the first day and need no change to existing agents. The CLI needs a decision about how you develop. MCP apps need a review of every server you connect. So the order goes from least work to most work.
+If a team asks me where to start, I say cost first, then ALM, then MCP apps. Spending policies help from day one and require no changes to existing agents. The CLI needs a decision about how you develop. MCP apps need a review of every server you connect. So the order goes from least work to most work.
 
 ## Conclusion
 
-Copilot Studio is not a full engineering platform yet, and several of the most interesting items are still in preview. But with this release, agents get source control and pull requests through the msagent CLI. Tools can bring their own interfaces through MCP apps, inside a sandbox and under the existing authentication controls. Costs get limits and alerts through spending policies in the Microsoft 365 admin center. Memory is generally available, and agents can get their own identities.
+Copilot Studio is not a full engineering platform yet, and several of the most interesting items are still in preview. But with this release, agents get source control and pull requests through the msagent CLI. Tools can bring their own interfaces through MCP apps, inside a sandbox and under the existing authentication controls. Spending policies set cost limits and alerts in the Microsoft 365 admin center. Memory is generally available, and agents can get their own identities.
 
-Each item helps on its own. Used together, they let enterprise teams handle agents like their other software. Agents are built in a repository, reviewed before release, tested with evaluations, and run on a budget that a named person owns. I expect the organizations that settle ownership early to get the most out of it. Someone has to review changes, someone has to own the budget, and someone has to own each agent's identity.
+Each item helps on its own. Together, they let enterprise teams manage agents like their other software. Agents are built in a repository, reviewed before release, tested with evaluations, and run on a budget owned by a named person. I expect the organizations that settle ownership early to get the most out of it. Someone has to review changes, someone has to own the budget, and someone has to own each agent's identity.
 
 Next, I am setting up the test tenant. I will turn on spending management, take one agent through the CLI path, and run the first MCP app through the review checklist. I will write about the results here.
 
