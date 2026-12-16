@@ -3,23 +3,23 @@ layout: post
 canonical_url: https://holgerimbery.blog/digital-sovereignty-by-workload
 title: "Digital Sovereignty Is a Workload Decision, Not a Product Label"
 description: "Digital sovereignty is not one product decision. The workload should set the level. This article scores Microsoft's Sovereign Public Cloud, the disconnected Sovereign Private Cloud, and an open-source stack, checks how much US influence sits in that open-source stack, sorts workloads into three tiers, and works through the office worker workload with pros, cons, and costs for each option."
-date: 33-12-17
+date: 26-12-24
 author: admin
 slug: digital-sovereignty-by-workload
 image: https://raw.githubusercontent.com/holgerimbery/holgerimbery.blog/main/holgerimbery/images/2026/12/guillaume-perigois-0NRkVddA2fw-unsplash.jpg
 image_caption: Photo by <a href="https://unsplash.com/@guillaumeperigois?utm_source=unsplash&amp;utm_medium=referral&amp;utm_content=creditCopyText">Guillaume Périgois</a> on <a href="https://unsplash.com/photos/row-of-european-union-flags-0NRkVddA2fw?utm_source=unsplash&amp;utm_medium=referral&amp;utm_content=creditCopyText">Unsplash</a>
 tags:
-  - microsoft365copilot
+  - digitalsovereignty
   - foundrylocal
   - governance
-  - digitalsovereignty
   - localai
+  - microsoft365copilot
 featured: true
 toc: true
 ---
 
 {: .q-left }
-> Most sovereignty discussions start with a product and ask whether it is sovereign. I started there too, with Azure Local, Microsoft 365 Local, and Foundry Local. The more I looked, the clearer it became that the product is the wrong starting point. The workload is. In this article I explain what digital sovereignty means and why the workload, not the product, should set the level. Then I look at what Microsoft offers, score three stacks against the European Commission's Cloud Sovereignty Framework, check how much US influence sits inside the open-source alternative, and sort workloads into three tiers: what can stay in the public cloud, what fits a bridge such as Azure Local, and what needs full sovereignty. To make it concrete, I work through one workload in detail, the everyday office worker, with the pros, cons, and costs of all three options for an enterprise. I use Microsoft products as the example throughout, because that is where most of my readers run today.
+> Most sovereignty discussions start with a product and ask whether it is sovereign. I started there too, with Azure Local, Microsoft 365 Local, and Foundry Local. The more I looked, the clearer it became that the workload is the more useful starting point. Each option is good at something different, and the workload decides which one fits. In this article I explain what digital sovereignty means and why the workload, not the product, should set the level. Then I look at what Microsoft offers, score three stacks against the European Commission's Cloud Sovereignty Framework, check how much US influence sits inside the open-source alternative, and sort workloads into three tiers: what can stay in the public cloud, what fits a bridge such as Azure Local, and what needs full sovereignty. For each tier I say clearly when it is the right choice and when it is not enough. To make it concrete, I work through one workload in detail, the everyday office worker, with the pros, cons, and costs of all three options for an enterprise. I use Microsoft products as the example throughout, because that is where most of my readers run today.
 
 ## What digital sovereignty means
 
@@ -36,7 +36,7 @@ That is why I find it useful to split sovereignty into layers and look at each o
 * **Supply chain.** Where hardware, firmware, updates, and models come from.
 * **Continuity.** Whether you can keep working if the provider stops serving you.
 
-A product can be strong on some of these layers and weak on others. That is the normal case, not the exception.
+Every product is stronger on some of these layers than on others. That is the normal case, not a flaw of one vendor.
 
 ## The European Commission's Cloud Sovereignty Framework
 
@@ -69,9 +69,9 @@ Before I look at any product, I want to name two common mistakes.
 
 The first is treating sovereignty as all or nothing. An organization declares "we need sovereignty" and then either moves nothing, because a full exit is too expensive, or tries to move everything and stalls.
 
-The second is buying a product with "sovereign" in its name and assuming the problem is solved. As the scorecard later in this article shows, each option covers some layers and leaves others open.
+The second is expecting one product to answer every sovereignty question. As the scorecard later in this article shows, each option covers some layers well and leaves others to other options.
 
-The way out is to turn the question around. Do not ask whether a product is sovereign. Ask how much sovereignty a given workload needs, and then pick the cheapest option that meets that level. The Commission's framework points the same way, as the previous section showed.
+The way out is to turn the question around. Do not ask whether a product is sovereign. Ask how much sovereignty a given workload needs, and then pick the option that meets that level with the least effort. The Commission's framework points the same way, as the previous section showed.
 
 I call this a sovereignty workload model. The workload is the lever. It decides how much sovereignty you need, and that decides where it runs.
 
@@ -109,7 +109,7 @@ Microsoft has also added confidential VMs on AMD SEV-SNP, SQL Server on Azure Lo
 
 In France and Germany, Microsoft technology is run by locally owned companies. Bleu, a joint venture of Orange and Capgemini, targets SecNumCloud in France. Delos Cloud, an SAP subsidiary, targets the German government's cloud platform requirements. Microsoft is the technology supplier, not the operator.
 
-## Is the Sovereign Private Cloud really sovereign
+## How far the Sovereign Private Cloud goes
 
 My short answer: it is a large step forward on data, legal exposure, and operations, including control over the keys. It reaches a high level on those layers. On technology and supply chain it stays with Microsoft as the software supplier, which is what it is designed for.
 
@@ -126,6 +126,15 @@ Here is how I read it layer by layer.
 **Supply chain.** Vendor dependent. Updates, licenses, and models come from Microsoft. A disconnected cluster keeps running if the link is cut, and updates arrive through staged workflows. As with any long-term platform, an exit plan belongs in the design.
 
 **Functionality.** Microsoft 365 Local is the server generation of productivity. It is not Teams, it is not Copilot, and it is not the Microsoft 365 experience most users know today.
+
+To make the scope clear, this is what is in the Sovereign Private Cloud and what is not:
+
+| In the Sovereign Private Cloud | Not in the Sovereign Private Cloud |
+|---|---|
+| Azure Local with a local control plane, connected or disconnected | Teams |
+| Exchange Server, SharePoint Server, and Skype for Business Server as Microsoft 365 Local | Microsoft 365 Copilot inside Word, Excel, and PowerPoint |
+| Foundry Local with a model catalog and agentic retrieval | The agent service and guardrails as GA (both still in preview) |
+| GitHub Enterprise Local, SQL Server, and confidential VMs | A supply chain independent of Microsoft |
 
 {: .important }
 Disconnected is a strong answer to "who can reach my data". The question "can I keep running this for ten years on my own" is a different one, and it applies to every commercial platform. A sovereignty plan needs an answer to both.
@@ -205,9 +214,11 @@ Three points stand out for me.
 
 **Disconnected adds about 14 points.** The gain comes from legal, data, and operational control. Strategic anchoring, supply chain, and technology stay at SEAL-1, because the product and its owner do not change when you pull the cable.
 
-**The open-source stack wins clearly, but it is not perfect.** It still scores only SEAL-2 on supply chain, because of hardware and the US share in its own components that the previous section describes.
+**The open-source stack scores highest, but it is not perfect.** It still scores only SEAL-2 on supply chain, because of hardware and the US share in its own components that the previous section describes.
 
 **None of the three meets SEAL-3 on every objective.** If a tender sets SEAL-3 as the minimum across the board, all three would be rejected. That surprised me at first. It also shows how high the bar for "full" sovereignty really is.
+
+A lower score does not mean a weaker product. The framework measures sovereignty only. It says nothing about security, features, user experience, or value for money, and on those points the Microsoft cloud is strong.
 
 I keep the scores, the weights, and the formula in a workbook so I can change a score and see the effect right away.
 
@@ -235,15 +246,20 @@ This tier is for workloads where a foreign access request would be unwelcome but
 
 **Target level.** SEAL-1 to SEAL-2 on most objectives. That matches what I scored for Microsoft 365 in the public cloud.
 
-**What it costs you.** Least effort, newest features, and the full AI offer. Data stays under US jurisdiction, so the remaining legal risk should be accepted on purpose and written down.
+**What it costs you.** Least effort, newest features, and the full AI offer. Microsoft is a US company, so US law applies to it. The EU Data Boundary, Customer Lockbox, and your own keys reduce this exposure, and the remaining risk is a known one that you accept on purpose.
 
-For most organizations, this tier will hold the majority of their users and workloads. That is fine. The point of the model is to make that choice on purpose and in writing.
+**When the cloud is the right choice.** When foreign access would be unwelcome but not dangerous, when the workload depends on Teams, Copilot, and agents, and when you want security and new features without running a platform yourself. For most organizations, this covers the majority of users and workloads.
+
+**When it is not enough.** When a law, a regulator, or a contract says that no foreign provider may be able to reach the data, or when the workload must keep running without any connection to the cloud.
+
+{: .tip }
+The public cloud with the sovereignty controls switched on is not a compromise. For most work it is the right answer. The point of the model is to make that choice on purpose and in writing.
 
 ## Tier 2: workloads for bridge solutions
 
 This tier is for workloads that must not be reachable by a foreign authority, or that must keep running when the connection to the cloud is cut, but where using Microsoft technology on your own hardware is acceptable.
 
-I call these bridge solutions because they bridge two needs. They give you control over data and operations today, and they keep the tools and skills your teams already know. They do not remove the dependency on Microsoft as the software supplier.
+I call these bridge solutions because they bridge two needs. They give you control over data and operations today, and they keep the tools and skills your teams already know. Microsoft stays the software supplier, which is exactly why the tools stay familiar.
 
 **Typical workloads.** Sensitive case files, health and social data, critical infrastructure operations and OT, defense and police work below the highest classification, research data under strict contracts, and AI on data that must not leave the building.
 
@@ -253,8 +269,12 @@ I call these bridge solutions because they bridge two needs. They give you contr
 
 **What it costs you.** Your own hardware, a dedicated management cluster, staff who can run it, and an eligible agreement with a support plan. Microsoft Learn also says disconnected operations need "a valid business need" before you can procure them. Functionality is narrower: no Teams and no Microsoft 365 Copilot in Microsoft 365 Local.
 
-{: .caution }
-A bridge needs a far side. For every Tier 2 workload, write down what you would do if updates or licenses stopped. Usually the answer is an open format for the data and a tested migration path to a Tier 3 stack. Without that, Tier 2 is a more expensive Tier 1.
+**When Azure Local and Microsoft 365 Local are the right choice.** When data must stay in your own building, when a site must keep working without a cloud connection, when AI must work with documents that may not leave the site, and when your teams should keep the Microsoft tools and skills they already have.
+
+**When they are not enough.** When a regulator or tender sets SEAL-3 or higher on supply chain and technology as well, or when the workload must keep running even if no Microsoft updates or licenses arrive for years. They are also not the right place for work that depends on Teams and Copilot, because those stay in the cloud.
+
+{: .note }
+Plan the exit path for every Tier 2 workload as part of the design, as you would for any long-term platform. Usually that means open formats for the data and a known migration path to a Tier 3 stack.
 
 ## Tier 3: workloads that need full sovereignty
 
@@ -267,6 +287,10 @@ This tier is for workloads where a foreign decision, whether a data request, a s
 **Target level.** SEAL-3 or higher on every objective, as far as the market allows. My scorecard shows that even this stack does not reach SEAL-3 on supply chain today.
 
 **What it costs you.** The most effort. You need people who can run and patch these components, a support contract with EU vendors, mirrors for every registry, and acceptance that some features will be missing.
+
+**When full sovereignty is the right choice.** Only when a foreign decision would stop the organization from doing what it exists to do, or when a law or tender requires it.
+
+**When it is more than you need.** For everyday collaboration, general documents, and productivity AI. Here Tier 3 costs the most and gives users the least.
 
 The emergency workplace is the best place to start this tier. The German social insurers' openDesk test shows the idea: a second, independent workplace that can take over communication in a crisis, while daily work continues on Microsoft 365.
 
@@ -310,7 +334,7 @@ Two things follow from this map.
 
 **Identity is the hidden dependency.** If every tier signs in through Microsoft Entra ID, then Tier 2 and Tier 3 are only as sovereign as the cloud identity service. Disconnected Azure Local handles identity locally, and Tier 3 needs its own identity system. Plan this layer first.
 
-**Data must be able to move between tiers.** A workload can move up a tier when the risk changes. That only works if the data sits in open or well-documented formats. Exchange and SharePoint content can be exported. Teams chat history and Copilot interactions are much harder to take with you.
+**Data must be able to move between tiers.** A workload can move up a tier when the risk changes. That only works if the data sits in open or well-documented formats. Exchange and SharePoint content can be exported with standard tools. Teams chat history and Copilot interactions need a planned export, so decide early which of them you need to keep.
 
 ## Example: the office worker workload
 
@@ -365,7 +389,7 @@ On confidentiality, the average office worker fits Tier 1: foreign access would 
 
 **Cons.**
 
-* Data stays under US jurisdiction, so the legal risk remains a known and accepted one.
+* Microsoft is a US company, so US law applies. The sovereignty controls reduce this exposure, and the rest is a known and accepted risk.
 * The service depends on the connection to Microsoft. This includes the desktop apps: Microsoft Learn says users must reach the Office Licensing Service over the internet "at least once every 30 days".
 * Supply chain and technology stay at SEAL-1.
 
@@ -476,7 +500,14 @@ The pattern I take from this example: Tier 1 is expensive per user but has no hi
 
 ## What I take from this
 
-These are the outcomes I take from this work.
+These are the outcomes I take from this work. First, the short version of when each option fits:
+
+| Option | Fits when | Not enough when |
+|---|---|---|
+| Microsoft 365 and Azure in the public cloud, with the sovereignty controls switched on | Foreign access would be unwelcome but not dangerous, and users need Teams, Copilot, and agents | No foreign provider may be able to reach the data, or work must continue without a cloud connection |
+| Azure Local, Microsoft 365 Local, and Foundry Local | Data and AI must stay in your own building, sites must run disconnected, and Microsoft tools should stay | Supply chain and technology must reach SEAL-3, or the workload needs Teams and Copilot |
+| Open-source stack such as openDesk | A foreign decision would stop the organization's core work, or a law or tender requires full sovereignty | Everyday work where users need the full Microsoft experience and the effort does not pay off |
+
 
 * **Azure Local, Microsoft 365 Local, and Foundry Local are a strong bridge.** Run disconnected, they keep data, operations, and keys inside your own building and leave little for a foreign order to reach. Software, updates, and licenses come from Microsoft, as with any commercial platform. Microsoft's own documentation positions disconnected operations for workloads with "a valid business need", which fits the workload model well.
 * **Open source is the only route to full sovereignty, but it is not European by default.** Eight of the 28 components I checked have high US influence. Its dependencies need the same scrutiny as a cloud contract.
