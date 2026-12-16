@@ -3,7 +3,7 @@ layout: post
 canonical_url: https://holgerimbery.blog/digital-sovereignty-by-workload
 title: "Digital Sovereignty Is a Workload Decision, Not a Product Label"
 description: "Digital sovereignty is not one product decision. The workload should set the level. This article scores Microsoft's Sovereign Public Cloud, the disconnected Sovereign Private Cloud, and an open-source stack, checks how much US influence sits in that open-source stack, sorts workloads into three tiers, and works through the office worker workload with pros, cons, and costs for each option."
-date: 26-12-17
+date: 33-12-17
 author: admin
 slug: digital-sovereignty-by-workload
 image: https://raw.githubusercontent.com/holgerimbery/holgerimbery.blog/main/holgerimbery/images/2026/12/guillaume-perigois-0NRkVddA2fw-unsplash.jpg
