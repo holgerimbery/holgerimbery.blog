@@ -1,8 +1,8 @@
 ---
 layout: post
 canonical_url: https://holgerimbery.blog/agent-365-third-party-agents-entra-agent-id
-title: "Agent 365 Now Sees Agents from Salesforce, Google and AWS. What That Changes for Governance"
-description: "Microsoft has extended Entra Agent ID and Agent 365 to agents from 11 other platforms. This is a good start for a cross-platform agent register, but seeing an agent is not the same as controlling it. A practical look for architects, security teams and agent owners."
+title: Agent 365 Now Sees Agents from Salesforce, Google and AWS. What That Changes for Governance
+description: Microsoft has extended Entra Agent ID and Agent 365 to agents from 11 other platforms. This is a good start for a cross-platform agent register, but seeing an agent is not the same as controlling it. A practical look for architects, security teams and agent owners.
 date: 26-12-22
 author: admin
 slug: agent-365-third-party-agents-entra-agent-id
@@ -10,15 +10,11 @@ image: /images/2026/12/waldemar-brandt-6vVEd4LOxl0-unsplash.jpg
 image_caption: Photo by <a href="https://unsplash.com/@waldemarbrandt67w?utm_source=unsplash&amp;utm_medium=referral&amp;utm_content=creditCopyText">Waldemar Brandt</a> on <a href="https://unsplash.com/photos/black-metal-gate-near-green-trees-during-daytime-6vVEd4LOxl0?utm_source=unsplash&amp;utm_medium=referral&amp;utm_content=creditCopyText">Unsplash</a>
 tags:
   - agent365
-  - agentgovernance
-  - aiagents
   - copilotstudio
-  - dataverse
   - entra
-  - entraagentid
-  - foundry
-  - microsoft
   - security
+  - governance
+  - microsoftfoundry
 featured: true
 toc: true
 ---
