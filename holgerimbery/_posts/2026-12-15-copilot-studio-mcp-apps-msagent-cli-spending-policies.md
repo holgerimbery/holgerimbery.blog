@@ -6,7 +6,7 @@ description: The December 2026 Copilot Studio update adds MCP apps, the msagent 
 date: 26-12-15
 author: admin
 slug: copilot-studio-mcp-apps-msagent-cli-spending-policies
-image: /images/2026/12/karthik-balakrishnan-Y4zNMW3pQAs-unsplash.jpg
+image: https://raw.githubusercontent.com/holgerimbery/holgerimbery.blog/main/holgerimbery/images/2026/12/karthik-balakrishnan-Y4zNMW3pQAs-unsplash.jpg
 image_caption: Photo by <a href="https://unsplash.com/@karthikb351?utm_source=unsplash&amp;utm_medium=referral&amp;utm_content=creditCopyText">Karthik Balakrishnan</a> on <a href="https://unsplash.com/photos/man-and-woman-laughing-at-smartphone-Y4zNMW3pQAs?utm_source=unsplash&amp;utm_medium=referral&amp;utm_content=creditCopyText">Unsplash</a>
 tags:
   - copilotstudio

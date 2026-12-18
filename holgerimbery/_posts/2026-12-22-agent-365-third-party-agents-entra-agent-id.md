@@ -6,7 +6,7 @@ description: Microsoft has extended Entra Agent ID and Agent 365 to agents from 
 date: 26-12-22
 author: admin
 slug: agent-365-third-party-agents-entra-agent-id
-image: /images/2026/12/waldemar-brandt-6vVEd4LOxl0-unsplash.jpg
+image: https://raw.githubusercontent.com/holgerimbery/holgerimbery.blog/main/holgerimbery/images/2026/12/waldemar-brandt-6vVEd4LOxl0-unsplash.jpg
 image_caption: Photo by <a href="https://unsplash.com/@waldemarbrandt67w?utm_source=unsplash&amp;utm_medium=referral&amp;utm_content=creditCopyText">Waldemar Brandt</a> on <a href="https://unsplash.com/photos/black-metal-gate-near-green-trees-during-daytime-6vVEd4LOxl0?utm_source=unsplash&amp;utm_medium=referral&amp;utm_content=creditCopyText">Unsplash</a>
 tags:
   - agent365
