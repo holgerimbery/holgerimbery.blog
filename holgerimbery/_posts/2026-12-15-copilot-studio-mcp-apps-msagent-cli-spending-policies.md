@@ -129,7 +129,7 @@ These are the questions I am working on:
 
 * **What is the source of truth?** If a maker edits the agent in the designer and a developer edits the files in Git, which version wins? I want one written answer per agent.
 * **How does a CLI deployment fit with solutions?** I need to see how agents deployed with the CLI show up in environments that are managed with solutions and pipelines. That includes connection references and environment variables. Until I have tested this, I will not use both deployment paths for the same agent.
-* **Where do evaluations run?The CLI can run multi-turn tests and evaluations, so they could run in a CI pipeline and block a failing pull request. I want to know which credentials and which environment those runs use, and what they cost.
+* **Where do evaluations run?** The CLI can run multi-turn tests and evaluations, so they could run in a CI pipeline and block a failing pull request. I want to know which credentials and which environment those runs use, and what they cost.
 * **What does a reviewer see?** A pull request only helps if the diff is readable. If a change to the instructions or a topic shows up as a clean diff, reviews will work. If it shows up as large generated files, people will approve without reading.
 
 Which way a team works depends more on the team than on the agent. This is the rough split I use:
