@@ -2,13 +2,14 @@
 layout: post
 canonical_url: https://holgerimbery.blog/digital-sovereignty-by-workload
 title: "Digital Sovereignty Is a Workload Decision, Not a Product Label"
-description: "Digital sovereignty is not one product decision. The workload should set the level. This article scores Microsoft's Sovereign Public Cloud, the disconnected Sovereign Private Cloud, and an open-source stack, checks how much US influence sits in that open-source stack, sorts workloads into three tiers, and works through the office worker workload with pros, cons, and costs for each option."
+description: "The workload, not the product, should set the level of digital sovereignty. I score three stacks against the EU framework and sort workloads into three tiers."
 date: 26-12-24
 author: admin
 slug: digital-sovereignty-by-workload
 image: https://raw.githubusercontent.com/holgerimbery/holgerimbery.blog/main/holgerimbery/images/2026/12/guillaume-perigois-0NRkVddA2fw-unsplash.jpg
 image_caption: Photo by <a href="https://unsplash.com/@guillaumeperigois?utm_source=unsplash&amp;utm_medium=referral&amp;utm_content=creditCopyText">Guillaume Périgois</a> on <a href="https://unsplash.com/photos/row-of-european-union-flags-0NRkVddA2fw?utm_source=unsplash&amp;utm_medium=referral&amp;utm_content=creditCopyText">Unsplash</a>
 tags:
+  - azurelocal
   - digitalsovereignty
   - foundrylocal
   - governance
@@ -19,7 +20,7 @@ toc: true
 ---
 
 {: .q-left }
-> Most sovereignty discussions start with a product and ask whether it is sovereign. I started there too, with Azure Local, Microsoft 365 Local, and Foundry Local. The more I looked, the clearer it became that the workload is the more useful starting point. Each option is good at something different, and the workload decides which one fits. In this article I explain what digital sovereignty means and why the workload, not the product, should set the level. Then I look at what Microsoft offers, score three stacks against the European Commission's Cloud Sovereignty Framework, check how much US influence sits inside the open-source alternative, and sort workloads into three tiers: what can stay in the public cloud, what fits a bridge such as Azure Local, and what needs full sovereignty. For each tier I say clearly when it is the right choice and when it is not enough. To make it concrete, I work through one workload in detail, the everyday office worker, with the pros, cons, and costs of all three options for an enterprise. I use Microsoft products as the example throughout, because that is where most of my readers run today.
+> Most sovereignty discussions start with a product and ask whether it is sovereign. I started there too, with Azure Local, Microsoft 365 Local, and Foundry Local. The more I looked, the clearer it became that the workload is the better starting point. In this article I score three stacks against the European Commission's Cloud Sovereignty Framework, sort workloads into three tiers, and work through the office worker in detail, with pros, cons, and costs.
 
 ## What digital sovereignty means
 
@@ -36,7 +37,7 @@ That is why I find it useful to split sovereignty into layers and look at each o
 * **Supply chain.** Where hardware, firmware, updates, and models come from.
 * **Continuity.** Whether you can keep working if the provider stops serving you.
 
-Every product is stronger on some of these layers than on others. That is the normal case, not a flaw of one vendor.
+Every product is stronger on some of these layers than on others. Every commercial platform, Microsoft's included, leaves you dependent on its maker for software, updates, and licenses. The scores below show that dependency as it is.
 
 ## The European Commission's Cloud Sovereignty Framework
 
@@ -111,7 +112,7 @@ In France and Germany, Microsoft technology is run by locally owned companies. B
 
 ## How far the Sovereign Private Cloud goes
 
-My short answer: it is a large step forward on data, legal exposure, and operations, including control over the keys. It reaches a high level on those layers. On technology and supply chain it stays with Microsoft as the software supplier, which is what it is designed for.
+My short answer: it is a large step forward on data, legal exposure, and operations, including control over the keys. It reaches a high level on those layers. On technology and supply chain it stays with Microsoft as the software supplier.
 
 Here is how I read it layer by layer.
 
@@ -119,11 +120,13 @@ Here is how I read it layer by layer.
 
 **Legal.** Much stronger than the public cloud. The US CLOUD Act reaches data that a US provider possesses, holds, or controls. If Microsoft has no access path to a disconnected cluster you run yourself, there is very little for a US order to reach. This question comes up in many public-sector discussions. In June 2025 Microsoft France was asked in the French Senate whether it could guarantee that public-sector data would never be passed to US authorities without French consent, and it answered openly that it could not give that guarantee for the public cloud. The disconnected model is Microsoft's answer for workloads that need that guarantee.
 
-**Operations.** Strong. The eligibility rules require "an active support plan (Standard or higher) with Microsoft" and an eligible Microsoft agreement. You run the platform, and Microsoft provides support and updates.
+The legal layer has a second mechanism besides the CLOUD Act: sanctions. In spring 2025 the chief prosecutor of the International Criminal Court lost access to his Microsoft email after the US sanctioned him. Microsoft says that at no point did it cease or suspend its services to the court, and in February 2026 it asked the UK Parliament to correct testimony one of its directors had given on the case. The court later decided to move to openDesk. Whoever switched the account off, the mechanism is clear: a US company must follow US sanctions. A disconnected cluster removes that switch for your data and your running systems. It does not remove it for licenses, support, and updates, because those still come from a US company.
 
-**Technology.** Vendor managed. Azure Local, Exchange Server, and SharePoint Server are commercial products. Microsoft maintains and develops them, as with any commercial software.
+**Operations.** Strong. The eligibility rules require "an active support plan (Standard or higher) with Microsoft" and an eligible Microsoft agreement. You run the platform, and Microsoft provides support and updates. Support is still an access path. Microsoft Learn describes on-demand and fallback log collection for troubleshooting, so diagnostic data leaves the site only when you collect it and hand it over. Treat every log package and every support session like any other privileged access: approved, logged, and limited to what the case needs.
 
-**Supply chain.** Vendor dependent. Updates, licenses, and models come from Microsoft. A disconnected cluster keeps running if the link is cut, and updates arrive through staged workflows. As with any long-term platform, an exit plan belongs in the design.
+**Technology.** Vendor managed. Azure Local, Exchange Server, and SharePoint Server are commercial products. Microsoft owns the code, and you cannot audit or change it.
+
+**Supply chain.** Vendor dependent. Updates, licenses, and models come from Microsoft. A disconnected cluster keeps running if the link is cut, and updates arrive through staged workflows. The eligible agreement and the support plan are conditions to procure disconnected operations. What happens to a running cluster and its updates when either of them ends, or when a sanction stops them, belongs in the contract and in the exit plan.
 
 **Functionality.** Microsoft 365 Local is the server generation of productivity. It is not Teams, it is not Copilot, and it is not the Microsoft 365 experience most users know today.
 
@@ -137,7 +140,7 @@ To make the scope clear, this is what is in the Sovereign Private Cloud and what
 | GitHub Enterprise Local, SQL Server, and confidential VMs | A supply chain independent of Microsoft |
 
 {: .important }
-Disconnected is a strong answer to "who can reach my data". The question "can I keep running this for ten years on my own" is a different one, and it applies to every commercial platform. A sovereignty plan needs an answer to both.
+Disconnected is a strong answer to "who can reach my data". The question "can I keep running this for ten years on my own" is a different one. A sovereignty plan needs an answer to both.
 
 ## What a full sovereignty stack looks like
 
@@ -160,7 +163,9 @@ There are clear gaps in this stack. Chips and server hardware are not European. 
 
 ## How much US influence sits in the open-source stack
 
-Open source is often treated as sovereign by default. I wanted to test that. I looked at 28 components from the reference stack and checked who owns them, who pays the main developers, which foundation hosts them, and which platforms they depend on.
+Open source is often treated as sovereign by default. I wanted to test that. I looked at 28 components from the reference stack and checked who owns them, who pays the main developers, which foundation hosts them, and which platforms they depend on. The ratings, reasons, and sources for all 28 are in the second sheet of the [Digital Sovereignty Scorecard workbook](https://github.com/holgerimbery/assets/blob/main/20261224/Digital%20Sovereignty%20Scorecard.xlsx).
+
+I used one rule for the ratings. **High** means a US company owns the project, or US companies do most of the core development. **Medium** means mixed contributors with a US foundation as the legal home, or significant US capital. **Low** means a European owner, or community governance with no US company or US foundation steering the project. PostgreSQL is the closest call: many of its contributors work for US companies, but no US company or foundation steers it.
 
 The result: **8 components have high US influence, 3 have medium influence, and 17 have low influence.**
 
@@ -168,7 +173,7 @@ The result: **8 components have high US influence, 3 have medium influence, and 
 |---|---|---|
 | High | Kubernetes, Ceph, Keycloak, Jitsi, MinIO, vLLM, Ollama, GitLab | US company owns it, or most core developers work for US firms |
 | Medium | Linux kernel, OpenStack, Mistral models | Mixed contributors, US foundation, or significant US capital |
-| Low | Debian, openSUSE, Proxmox VE, Sovereign Cloud Stack, Univention, Nextcloud, Collabora, LibreOffice, OX App Suite, Element, XWiki, OpenProject, CryptPad, draw.io, openDesk, PostgreSQL, Forgejo | European owner or community governance |
+| Low | Debian, openSUSE, Proxmox VE, Sovereign Cloud Stack, Univention, Nextcloud, Collabora, LibreOffice, OX App Suite, Element, XWiki, OpenProject, CryptPad, draw.io, openDesk (integration and deployment code), PostgreSQL, Forgejo | European owner or community governance |
 
 Some examples make this concrete.
 
@@ -196,7 +201,7 @@ Open source gives you the right to fork, audit, and run software without permiss
 
 ## How I scored the three stacks
 
-I scored three stacks against the eight SEAL objectives and computed the weighted Sovereignty Score with the framework's formula. These are my own assessments from public documentation, not an official rating.
+I scored three stacks against the eight SEAL objectives and computed the weighted Sovereignty Score with the framework's formula. These are my own assessments from public documentation, not an official rating. The scores, the reason for each one, and the formula are in the [Digital Sovereignty Scorecard workbook](https://github.com/holgerimbery/assets/blob/main/20261224/Digital%20Sovereignty%20Scorecard.xlsx) on GitHub.
 
 | Objective | Microsoft 365 public cloud | Sovereign Private Cloud (disconnected) | Open-source stack (openDesk) |
 |---|---|---|---|
@@ -210,6 +215,19 @@ I scored three stacks against the eight SEAL objectives and computed the weighte
 | SOV-8 Environmental | 3 | 2 | 2 |
 | **Sovereignty Score** | **32.5%** | **46.3%** | **71.3%** |
 
+These are the reasons behind the scores, in short:
+
+| Objective | Why the scores differ |
+|---|---|
+| SOV-1 Strategic | Both Microsoft stacks have a US owner that controls the roadmap. openDesk is steered by ZenDiS, owned by the German federal government, with mostly European suppliers. |
+| SOV-2 Legal | In the public cloud Microsoft holds the data, so the CLOUD Act reaches it. Disconnected, Microsoft has no possession, custody, or control of the data, but license and support contracts still sit with a US company. openDesk on an EU operator falls under EU law only. |
+| SOV-3 Data and AI | The EU Data Boundary keeps data in the EU, but under Microsoft's control. Disconnected and openDesk keep data and inference on site. GPUs stay non-European for both. |
+| SOV-4 Operational | Disconnected, you run the control plane, but updates and support come only from Microsoft. openDesk is run by approved EU partners or your own staff, and skills are the bottleneck. |
+| SOV-5 Supply chain | All three run on US-designed chips built in Asia. Microsoft software is built and updated by a US company. openDesk is mostly EU-led, but some build tools and dependencies are hosted in the US. |
+| SOV-6 Technology | The Microsoft stacks are proprietary, with no right to audit or change the source. openDesk is open source on open standards. |
+| SOV-7 Security | Microsoft has strong certifications, but security patches can only come from Microsoft, even if you run your own security operations center. With openDesk, an EU security team can patch on its own because it has the source. |
+| SOV-8 Environmental | Hyperscale datacenters usually have better energy efficiency and reporting. On-premises and smaller EU clouds depend on the operator. |
+
 Three points stand out for me.
 
 **Disconnected adds about 14 points.** The gain comes from legal, data, and operational control. Strategic anchoring, supply chain, and technology stay at SEAL-1, because the product and its owner do not change when you pull the cable.
@@ -218,9 +236,9 @@ Three points stand out for me.
 
 **None of the three meets SEAL-3 on every objective.** If a tender sets SEAL-3 as the minimum across the board, all three would be rejected. That surprised me at first. It also shows how high the bar for "full" sovereignty really is.
 
-A lower score does not mean a weaker product. The framework measures sovereignty only. It says nothing about security, features, user experience, or value for money, and on those points the Microsoft cloud is strong.
+The framework measures sovereignty only, not security, features, or value for money.
 
-I keep the scores, the weights, and the formula in a workbook so I can change a score and see the effect right away.
+You can change any score in the workbook and see the effect on the total right away.
 
 The scores answer the product question. They do not say which option a given workload needs. That is where the workload model comes back in.
 
@@ -253,7 +271,7 @@ This tier is for workloads where a foreign access request would be unwelcome but
 **When it is not enough.** When a law, a regulator, or a contract says that no foreign provider may be able to reach the data, or when the workload must keep running without any connection to the cloud.
 
 {: .tip }
-The public cloud with the sovereignty controls switched on is not a compromise. For most work it is the right answer. The point of the model is to make that choice on purpose and in writing.
+For most work, the public cloud with the sovereignty controls switched on is enough. The point of the model is to make that choice on purpose and in writing.
 
 ## Tier 2: workloads for bridge solutions
 
@@ -274,7 +292,7 @@ I call these bridge solutions because they bridge two needs. They give you contr
 **When they are not enough.** When a regulator or tender sets SEAL-3 or higher on supply chain and technology as well, or when the workload must keep running even if no Microsoft updates or licenses arrive for years. They are also not the right place for work that depends on Teams and Copilot, because those stay in the cloud.
 
 {: .note }
-Plan the exit path for every Tier 2 workload as part of the design, as you would for any long-term platform. Usually that means open formats for the data and a known migration path to a Tier 3 stack.
+Plan the exit path for every Tier 2 workload as part of the design. Usually that means open formats for the data and a known migration path to a Tier 3 stack.
 
 ## Tier 3: workloads that need full sovereignty
 
@@ -282,7 +300,7 @@ This tier is for workloads where a foreign decision, whether a data request, a s
 
 **Typical workloads.** Classified government information, crisis and emergency communication, the identity and access system that everything else depends on during a crisis, core functions of the state such as elections, tax, and social benefit payments, and any workload where a regulator or tender sets SEAL-3 or higher on every objective.
 
-**Example stack.** The open-source reference stack from above: openDesk run by an EU operator or in your own datacenter, Sovereign Cloud Stack or Proxmox for infrastructure, Univention Nubus for identity, open-weight models served in your own environment, and Forgejo for code. This tier sits outside what a commercial software vendor offers, Microsoft included, because it requires full control over the software supply chain.
+**Example stack.** The open-source reference stack from above: openDesk run by an EU operator or in your own datacenter, Sovereign Cloud Stack or Proxmox for infrastructure, Univention Nubus for identity, open-weight models served in your own environment, and Forgejo for code. This tier sits outside what any single non-EU vendor can offer, Microsoft included, because it requires EU control over the software supply chain. Commercial vendors still play a part: the openDesk Enterprise Edition comes from European companies.
 
 **Target level.** SEAL-3 or higher on every objective, as far as the market allows. My scorecard shows that even this stack does not reach SEAL-3 on supply chain today.
 
@@ -292,7 +310,7 @@ This tier is for workloads where a foreign decision, whether a data request, a s
 
 **When it is more than you need.** For everyday collaboration, general documents, and productivity AI. Here Tier 3 costs the most and gives users the least.
 
-The emergency workplace is the best place to start this tier. The German social insurers' openDesk test shows the idea: a second, independent workplace that can take over communication in a crisis, while daily work continues on Microsoft 365.
+The emergency workplace is the best place to start this tier. The German social insurers' openDesk test shows the idea: a second, independent workplace that can take over communication in a crisis, while daily work continues on Microsoft 365. The International Criminal Court went further and decided to move to openDesk completely after the sanctions case described above.
 
 ## The workload model for a whole organization
 
@@ -428,6 +446,7 @@ On top come your own certified hardware, a dedicated management cluster, GPU ser
 **Cons.**
 
 * Fewer features than Microsoft 365 in the cloud.
+* For users who also keep Microsoft 365, it means a second workplace: a second mailbox, a second file store, usually a second sign-in, and Skype for Business instead of Teams for the sensitive work.
 * High fixed costs for hardware, GPUs, and people, and the disconnected price is not public.
 * Updates, licenses, and models still come from Microsoft, so supply chain and technology stay at SEAL-1.
 
@@ -468,14 +487,14 @@ On top come your own certified hardware, a dedicated management cluster, GPU ser
 | Sovereignty score | 32.5% | 46.3% | 71.3% |
 | License per user and month (list price) | €84.13 (E5 and Copilot) | Depends on agreement | €0 (Community) or on request |
 | Hardware and operations (not in license price) | Included in subscription | High, main cost driver | Medium to high, main cost driver |
-| Change for users | None | Medium | High |
+| Change for users | None | Medium to high | High |
 
 ### My answer for this workload
 
 For the office worker I do not pick one option. I combine all three, each for the part of the workload it fits.
 
 * **Tier 1 for daily work.** All office workers stay on Microsoft 365 with the sovereignty controls switched on: EU Data Boundary, customer-managed keys, and Customer Lockbox. This reaches SEAL-2 on data and keeps Teams and Copilot, which most users depend on. Legal and operations stay at SEAL-1, which I accept as a known risk.
-* **Tier 2 on top for sensitive groups.** Legal, HR, research, and the board keep their Tier 1 workplace for everyday collaboration with the rest of the company. In addition, their sensitive mail, files, and AI work move to Microsoft 365 Local and Foundry Local on Azure Local, which reaches SEAL-3 on data, legal, and operations.
+* **Tier 2 on top for sensitive groups.** Legal, HR, research, and the board keep their Tier 1 workplace for everyday collaboration with the rest of the company. In addition, their sensitive mail, files, and AI work move to Microsoft 365 Local and Foundry Local on Azure Local, which reaches SEAL-3 on data, legal, and operations. This is the hardest part for users. They work in two places, with two mailboxes and Skype for Business instead of Teams for the sensitive part. It only works with a clear rule for which content goes where, because Microsoft 365 Copilot in Tier 1 can still use everything the group stores in Tier 1.
 * **Tier 3 as the tested fallback for everyone.** An openDesk instance stands ready as the emergency workplace. It covers the continuity risk that the five questions showed as the biggest one, closes the gap that SEAL-1 on legal and operations leaves in Tier 1, and gives the organization a working exit path if a license or service stops.
 
 The cost example below follows this split.
@@ -489,9 +508,9 @@ All figures in this section are license list prices only. For the two options ou
 
 **Tier 1 for all 5,000 users.** Microsoft 365 E5 and Copilot at €84.13 per user and month comes to €5,047,800 per year. This is the base cost, because every user, including the sensitive groups, keeps this workplace.
 
-**Tier 2 on top for 500 users in legal, HR, research, and the board.** This is an additional cost, not a replacement for Tier 1. The server licenses for Exchange Server SE and SharePoint Server SE depend on how you bought your Microsoft 365 licenses, so there is no single list price for them. To show the scale of the platform fee: if the Tier 2 workloads ran on 256 physical cores, the published L1 fee and the Windows Server subscription would add $8,524.80 per month, or $102,297.60 per year, before hardware, GPUs, partner, and staff. The disconnected L3 fee is quoted separately.
+**Tier 2 on top for 500 users in legal, HR, research, and the board.** This is an additional cost, not a replacement for Tier 1. The server licenses for Exchange Server SE and SharePoint Server SE depend on how you bought your Microsoft 365 licenses, so there is no single list price for them. To show the scale of the platform fee, I assumed 256 physical cores, for example eight nodes with 32 cores each. The published L1 fee and the Windows Server subscription would add $8,524.80 per month, or $102,297.60 per year. That is the price of a cloud-managed, connected cluster. The disconnected mode I use for this group has its own L3 fee, which Microsoft quotes on request, so this number shows the scale, not the Tier 2 price. Hardware, GPUs, partner, and staff come on top.
 
-**Tier 3 as the emergency workplace for everyone.** An openDesk instance that stands ready for all 5,000 users if Tier 1 fails. Managed operation of one instance starts at €899.95 per month in the published examples, plus cluster capacity sized for a crisis, plus the Enterprise subscription if you want vendor support.
+**Tier 3 as the emergency workplace for everyone.** An openDesk instance that stands ready for all 5,000 users if Tier 1 fails. There is no public price for this scope. The published managed-operation fees, from €899.95 per month, cover running one instance. They do not cover cluster capacity sized for 5,000 users in a crisis or the Enterprise subscription for vendor support, and those are the larger part of the cost.
 
 {: .note }
 The license line is the only part of Tier 2 and Tier 3 with a public price, so the numbers above make both options look cheaper than they are. Ask for quotes on the same scope, including hardware and operations, for each option before you compare.
@@ -500,16 +519,9 @@ The pattern I take from this example: Tier 1 is expensive per user but has no hi
 
 ## What I take from this
 
-These are the outcomes I take from this work. First, the short version of when each option fits:
+These are the outcomes I take from this work.
 
-| Option | Fits when | Not enough when |
-|---|---|---|
-| Microsoft 365 and Azure in the public cloud, with the sovereignty controls switched on | Foreign access would be unwelcome but not dangerous, and users need Teams, Copilot, and agents | No foreign provider may be able to reach the data, or work must continue without a cloud connection |
-| Azure Local, Microsoft 365 Local, and Foundry Local | Data and AI must stay in your own building, sites must run disconnected, and Microsoft tools should stay | Supply chain and technology must reach SEAL-3, or the workload needs Teams and Copilot |
-| Open-source stack such as openDesk | A foreign decision would stop the organization's core work, or a law or tender requires full sovereignty | Everyday work where users need the full Microsoft experience and the effort does not pay off |
-
-
-* **Azure Local, Microsoft 365 Local, and Foundry Local are a strong bridge.** Run disconnected, they keep data, operations, and keys inside your own building and leave little for a foreign order to reach. Software, updates, and licenses come from Microsoft, as with any commercial platform. Microsoft's own documentation positions disconnected operations for workloads with "a valid business need", which fits the workload model well.
+* **Azure Local, Microsoft 365 Local, and Foundry Local are a strong bridge.** Run disconnected, they keep data, operations, and keys inside your own building and leave little for a foreign order to reach. Software, updates, and licenses still come from a US company, which leaves them exposed to US sanctions. Microsoft sells disconnected operations only to customers with "a valid business need", so it is not a default option.
 * **Open source is the only route to full sovereignty, but it is not European by default.** Eight of the 28 components I checked have high US influence. Its dependencies need the same scrutiny as a cloud contract.
 * **The workload sets the level, not the product.** Ask how much sovereignty a workload needs, then pick the option that meets that level with the least effort.
 * **Tier 3 is not needed for all workloads.** Full sovereignty is the most expensive and most demanding option. It belongs only where a foreign decision would stop the organization from doing what it exists to do, such as crisis communication, crisis identity, classified information, and core state functions. Most workloads stay in Tier 1 with the sovereignty controls switched on, and some move to Tier 2. Moving everything to Tier 3 would cost the most and deliver the least for daily work.
@@ -519,11 +531,14 @@ These are the outcomes I take from this work. First, the short version of when e
 
 ## What I did and what I will do next
 
-For this article I read Microsoft's announcements and Learn pages on Sovereign Public Cloud and Sovereign Private Cloud, the Commission's framework, the French Senate record, and ZenDiS's own reports on openDesk. I scored three stacks against the eight SEAL objectives in a workbook and checked 28 open-source components for US ownership, funding, contributors, and platform dependency.
+For this article I read Microsoft's announcements and Learn pages on Sovereign Public Cloud and Sovereign Private Cloud, the Commission's framework, the French Senate record, press reports on the International Criminal Court email case, and ZenDiS's own reports on openDesk. I scored three stacks against the eight SEAL objectives in a workbook and checked 28 open-source components for US ownership, funding, contributors, and platform dependency.
 
 Next, I will build the workload map for a real environment with the five questions above, starting with identity and the emergency workplace. I will also test Foundry Local on Azure Local with an open-weight model against a set of sensitive documents, because AI is where the gap between Tier 1 and Tier 2 is largest today. I will share both results here.
 
 The first step I take with any organization is the same: list your ten most important workloads, answer the five questions for each, and agree on a tier before anyone talks about products.
+
+{: .note }
+I am a Microsoft MVP. Microsoft did not review or sponsor this article, and all scores are my own assessment.
 
 ## Sources
 
@@ -533,7 +548,7 @@ The first step I take with any organization is the same: list your ten most impo
 - Microsoft, [Announcing comprehensive sovereign solutions empowering European organizations](https://blogs.microsoft.com/blog/2025/06/16/announcing-comprehensive-sovereign-solutions-empowering-european-organizations/), June 16, 2025: the three parts of Microsoft Sovereign Cloud, Data Guardian, External Key Management, Bleu, and Delos Cloud
 - Microsoft Learn, [What is Sovereign Public Cloud?](https://learn.microsoft.com/en-us/azure/azure-sovereign-clouds/public/overview-sovereign-public-cloud): EU Data Boundary, Customer Lockbox, Data Guardian, Production Touch Ledger, key options, Sovereign Control Panel, and the note that controls vary by product and region
 - Microsoft, [Sovereign Public Cloud solutions](https://www.microsoft.com/en-us/sovereignty/sovereign-public-cloud): list of operational and data controls
-- Microsoft Learn, [Disconnected operations for Azure Local overview](https://learn.microsoft.com/en-us/azure/azure-local/manage/disconnected-operations-overview?view=azloc-2611): supported services, eligibility (agreement, support plan, business need, own hardware, management cluster)
+- Microsoft Learn, [Disconnected operations for Azure Local overview](https://learn.microsoft.com/en-us/azure/azure-local/manage/disconnected-operations-overview?view=azloc-2611): supported services, eligibility (agreement, support plan, business need, own hardware, management cluster), and on-demand and fallback log collection for troubleshooting
 - Microsoft Learn, [Disconnected operations for Azure Local (Sovereign Cloud)](https://learn.microsoft.com/en-us/azure/azure-sovereign-clouds/private/azure-local/disconnected-operations-overview): local control plane, offline or staged updates, local identity
 - Microsoft Tech Community, [What's new with Sovereign Private Cloud at Microsoft Ignite 2026](https://techcommunity.microsoft.com/blog/azurearcblog/whats-new-with-sovereign-private-cloud-at-microsoft-ignite-2026/4573886), November 17, 2026: Foundry Local GA on Azure Local, previews, confidential VMs, SQL Server, GitHub Enterprise Local, connected to disconnected preview
 - Microsoft Tech Community, [Sovereign Private Cloud: Bringing more choice and control to AI and cloud infrastructure](https://techcommunity.microsoft.com/blog/azurearcblog/sovereign-private-cloud-bringing-more-choice-and-control-to-ai-and-cloud-infrast/4565953), October 20, 2026: Foundry Local agentic retrieval and multitenancy plans
@@ -555,6 +570,8 @@ The first step I take with any organization is the same: list your ten most impo
 - RiKuWe, [OpenDesk als Managed Service](https://rikuwe.com/services/groupware/opendesk/): published starting price for managed openDesk operation
 - **Not first-party:** LicenseQ, [Microsoft 365 Local licensing: the clause that decides what it costs](https://licenseq.com/microsoft-365-local-licensing/), October 7, 2026: Exchange Server SE and SharePoint Server SE licensing, the Extended Use Rights clause, and what Microsoft 365 Local does not include
 - **Not first-party:** EU Vetted, [openDesk for businesses and individuals](https://euvetted.com/insights/opendesk), December 2, 2026: openDesk partner program since September 23, 2026, no public price list, and Enterprise Edition modules
+- Holger Imbery, [Digital Sovereignty Scorecard](https://github.com/holgerimbery/assets/blob/main/20261224/Digital%20Sovereignty%20Scorecard.xlsx), December 2026: SEAL scores with the reason for each, weights and formula, and the US influence ratings with sources for 28 components
+- **Not first-party:** The Register, [Microsoft throws spox under the bus in ICC email flap](https://www.theregister.com/off-prem/2026/02/18/microsoft-throws-spox-under-the-bus-in-icc-email-flap/4890338?td=rt-3a), February 18, 2026: the ICC prosecutor's email case, Microsoft's statement that it did not cease or suspend services to the court, the correction request to the UK Parliament, and the court's decision to adopt openDesk
 - **Not first-party:** TechCrunch, [GitHub bans users in sanctioned countries](https://techcrunch.com/2019/07/29/github-ban-sanctioned-countries/), July 29, 2019: the 2019 GitHub restrictions and the "personal communications only" wording
 - **Not first-party:** Decision Achats, [Audition de Microsoft: des réponses en demi-teinte sur la souveraineté numérique](https://www.decision-achats.fr/Thematique/familles-achats-1300/it-digital-2287/Breves/audition-microsoft-reponses-demi-teinte-souverainete-numerique-482226.htm), June 10, 2025: report on the Senate hearing and the quoted answer
 - **Not first-party:** various project pages and press reports on Jitsi (8x8), MinIO, Ollama, Keycloak maintainers, and Mistral investors: ownership and funding details used for the US influence ratings; the MinIO timeline after December 2025 rests on secondary sources only
