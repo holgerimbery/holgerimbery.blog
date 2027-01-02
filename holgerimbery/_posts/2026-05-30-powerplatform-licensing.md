@@ -1,8 +1,8 @@
 ---
 layout: post
-title: "Understanding Microsoft Power Platform Licensing Rev.8"
+title: Understanding Microsoft Power Platform Licensing Rev.9
 description: A practitioner's reference for Power Platform core, Copilot Studio, Dataverse, Dynamics 365 Contact Center, and Dynamics 365 Customer Service.
-date:  2026-12-01
+date: 2027-01-01
 author: admin
 slug: powerplatform-licensing
 canonical_url: https://holgerimbery.blog/powerplatform-licensing
@@ -10,12 +10,12 @@ image: https://raw.githubusercontent.com/holgerimbery/holgerimbery.blog/main/hol
 image_caption: Photo by <a href="https://unsplash.com/@andretaissin?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText">Andre Taissin</a> on <a href="https://unsplash.com/photos/pink-pig-coin-bank-on-brown-wooden-table-5OUMf1Mr5pU?utm_source=unsplash&utm_medium=referral&utm_content=creditCopyText">Unsplash</a>
 "\r": null
 tags:
-  - powerplatform
+  - agents
   - copilotstudio
   - dynamics365contactcenter
+  - dynamics365customerservice
   - licensing
-  - customerexperience
-  - integration
+  - powerplatform
 featured: true
 toc: true
 ---
@@ -38,18 +38,18 @@ Power Apps in 2026 has three commercial purchase paths and one free developer pa
 
 | SKU | List price (USD) | Entitlement |
 |-----|------------------|-------------|
-| **Power Apps Premium** (per user) | **$20 / user / month** → **$22** (Jan 1, 2027) | Unlimited custom canvas + model-driven apps and Power Pages portals (run-time). Includes Premium connectors, custom connectors, on-prem data gateway, and **250 MB Dataverse database + 2 GB Dataverse file accrued capacity per user**, as shown on the live Power Apps pricing page and in the November 2026 Power Platform Licensing Guide (Accrued column). The 20 GB figure sometimes quoted is the tenant-wide **default**, not per-user accrual — see §3.1–§3.2. Per the November 2026 guide, running apps built in Copilot Studio and Copilot Cowork in the Copilot Managed Runtime host is also included, subject to Power Apps Premium request limits. Usage above those limits is billed at 0.1 Copilot Credits per API call. AI runtime (agents, Work IQ APIs) and building or updating apps in Copilot Cowork are billed separately in Copilot Credits (see §2.0). |
-| **Power Apps Premium** (volume tier) | **$12 / user / month** → **$14** (Jan 1, 2027) | Same entitlement as Power Apps Premium, available with a **2,000-seat minimum** (live pricing page). The November 2026 Power Platform Licensing Guide words this as **2,000+ new per user licenses**. (Earlier revisions tied this tier to 2,000+ Microsoft 365 licenses, which the guide does not say.) |
+| **Power Apps Premium** (per user) | **$22 / user / month** (was $20 until December 31, 2026) | Unlimited custom canvas + model-driven apps and Power Pages portals (run-time). Includes Premium connectors, custom connectors, on-prem data gateway, and **250 MB Dataverse database + 2 GB Dataverse file accrued capacity per user**, as shown on the live Power Apps pricing page and in the December 2026 Power Platform Licensing Guide (Accrued column). The 20 GB figure sometimes quoted is the tenant-wide **default**, not per-user accrual — see §3.1–§3.2. Per the December 2026 guide, running apps built in Copilot Studio and Copilot Cowork in the Copilot Managed Runtime host is also included, subject to Power Apps Premium request limits. Usage above those limits is billed at 0.1 Copilot Credits per API call. AI runtime (agents, Work IQ APIs) and building or updating apps in Copilot Cowork are billed separately in Copilot Credits (see §2.0). |
+| **Power Apps Premium** (volume tier) | **$14 / user / month** (was $12 until December 31, 2026) | Same entitlement as Power Apps Premium, available with a **2,000-seat minimum** (live pricing page). The December 2026 Power Platform Licensing Guide words this as **2,000+ new per user licenses**. (Earlier revisions tied this tier to 2,000+ Microsoft 365 licenses, which the guide does not say.) |
 | **Power Apps per App** (subscription license) | **End of Sale — January 2026** | The per-App *subscription* license is no longer sold (Power Platform Licensing Guide change log, January 2026). Existing customers may renew per Microsoft's transition terms; new per-app scenarios use the pay-as-you-go meter below. |
 | **Power Apps Pay-as-you-go** | **$10 per active user per app / month** | Consumption-billed through an Azure subscription. An "active user" is any user who launches the app within a calendar month. |
-| **Power Apps Developer Plan** | Free | Build/test against a personal developer environment; no production rights. The November 2026 guide removes the Developer Plan for Power Apps, Power Automate and Dataverse and lists it as deprecated. The Power Apps pricing page still shows it. |
+| **Power Apps Developer Plan** | Free | Build/test against a personal developer environment; no production rights. The Power Platform Licensing Guide change log records the Developer Plan for Power Apps, Power Automate and Dataverse as deprecated (December 2026). The Power Apps pricing page still shows it. |
 
-Sources: [Power Apps pricing](https://www.microsoft.com/en-us/power-platform/products/power-apps/pricing), [Power Platform Licensing Guide November 2026 (PDF)](https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/microsoft/bade/documents/products-and-services/en-us/bizapps/PowerPlatformLicensingGuide.pdf).
+Sources: [Power Apps pricing](https://www.microsoft.com/en-us/power-platform/products/power-apps/pricing), [Power Platform Licensing Guide December 2026 (PDF)](https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/microsoft/bade/documents/products-and-services/en-us/bizapps/PowerPlatformLicensingGuide.pdf).
 
 {: .important }
-**Upcoming price change — Power Apps Premium (effective January 1, 2027).** On September 9, 2026 Microsoft announced the first Power Apps Premium list-price increase in more than five years: **Power Apps Premium rises from $20 to $22/user/month**, and the **2,000-seat volume tier from $12 to $14/user/month**. Only these two SKUs change — all other Power Platform products, and all Power Apps entitlements seeded through Microsoft 365 / Dynamics 365, are unchanged, and no entitlements are removed. Existing subscriptions keep their current price through the end of their term; the new price applies to new purchases, renewals, and co-terminations beginning on or after January 1, 2027 (U.S. Government increases are capped at 10%/year and phased). Microsoft adds that the new prices apply to monthly and annual billing alike, that nonprofit and education prices move in line, and that the pricing page, price list, and licensing guide will show the new figures from January 1, 2027. The $20 / $12 prices in the table above remain in effect until then ([Microsoft announcement](https://www.microsoft.com/en-us/licensing/news/power-apps-premium-price-update)).
+**Power Apps Premium price (in effect since January 1, 2027).** Power Apps Premium costs **$22 per user per month** and the 2,000-seat plan **$14 per user per month**, up from $20 and $12. The new price applies to new purchases, renewals, and co-terminations with a term that begins on or after January 1, 2027, on monthly and annual billing alike. Existing subscriptions keep the old price until the end of their term. Only these two plans changed. Other Power Platform products and the Power Apps rights included with Microsoft 365 and Dynamics 365 keep their prices and entitlements. U.S. Government increases are capped at 10% a year and phased over two years, and nonprofit and education prices move in line ([Microsoft Licensing News, September 9, 2026](https://www.microsoft.com/en-us/licensing/news/power-apps-premium-price-update)). The December 2026 Power Platform Licensing Guide still prints $20 and $12; Microsoft said the guide, the price list and the pricing page would show the new figures from January 1, 2027.
 
-**Per-App SKU status flag (resolved).** The **Power Platform Licensing Guide change log records that the Power Apps per App *subscription* license reached End of Sale in January 2026.** What remains on the price list is the **Power Apps per app pay-as-you-go meter at $10 per active user/app/month** (an "active user" is anyone who opens the app one or more times in a calendar month). Per-app economics are therefore still available — as consumption billing, not a fixed subscription. Model role-segmented app usage on the $10 meter, and choose Power Apps Premium ($20, or $12 with a 2,000-seat minimum) when most users run most apps. The November 2026 guide still lists Power Apps Premium as the only Power Apps subscription, with the per app meter as the pay-as-you-go option.
+**Per-App SKU status flag (resolved).** The **Power Platform Licensing Guide change log records that the Power Apps per App *subscription* license reached End of Sale in January 2026.** What remains on the price list is the **Power Apps per app pay-as-you-go meter at $10 per active user/app/month** (an "active user" is anyone who opens the app one or more times in a calendar month). Per-app economics are therefore still available — as consumption billing, not a fixed subscription. Model role-segmented app usage on the $10 meter, and choose Power Apps Premium ($22, or $14 with a 2,000-seat minimum) when most users run most apps. The December 2026 guide still lists Power Apps Premium as the only Power Apps subscription, with the per app meter as the pay-as-you-go option.
 
 #### Standard vs Premium connectors — the core licensing fault line
 
@@ -75,7 +75,7 @@ These rights specifically exclude full Dataverse, all Premium and custom connect
 
 A 500-employee manufacturer deploys three line-of-business Power Apps (HSE incident reporting, plant visitor management, asset-walk inspection), each connecting to Dataverse and Azure SQL.
 
-- **Premium path:** 500 × $20 = **$10,000 / month**. Every user can run all three apps and any future apps. For new purchases and renewals from January 1, 2027 this becomes 500 × $22 = **$11,000 / month**.
+- **Premium path:** 500 × $22 = **$11,000 / month**. Every user can run all three apps and any future apps. A subscription that started before January 1, 2027 stays at 500 × $20 = $10,000 until its renewal.
 - **Per app pay-as-you-go path ($10 per active user per app per month):** three apps × $10 × 500 = **$15,000 / month** if every user opens every app each month. If usage is segmented (200 users on HSE, 300 on visitor management, 100 on asset-walk), the math becomes (200 + 300 + 100) × $10 = **$6,000 / month**. (Earlier revisions used the retired $5 per app subscription.)
 
 **Rule of thumb:** Premium wins when most users run most apps. The per app meter wins when usage is role-segmented and the user count per app is well below the total workforce.
@@ -90,7 +90,7 @@ A 500-employee manufacturer deploys three line-of-business Power Apps (HSE incid
 | **Power Automate Pay-as-you-go** | **$0.60 per premium cloud flow run or attended desktop flow run; $3.00 per unattended desktop flow run or hosted RPA run** | Azure-billed, in preview per Microsoft Learn. Flows that use only Standard connectors are not charged. Suitable for low-frequency, high-variance workloads. |
 | **Process Mining add-on** | **$5,000 / tenant / month** | 100 GB of process mining data stored per tenant per month. Add-on to Power Automate Premium only. Accrues 2 GB Dataverse database and 1 TB Dataverse file capacity. |
 
-Sources: [Power Automate pricing](https://www.microsoft.com/en-us/power-platform/products/power-automate/pricing), [Power Platform Licensing Guide November 2026](https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/microsoft/bade/documents/products-and-services/en-us/bizapps/PowerPlatformLicensingGuide.pdf), [Pay-as-you-go meters (Microsoft Learn)](https://learn.microsoft.com/en-us/power-platform/admin/pay-as-you-go-meters). The flow-run meters are still in preview, and Microsoft notes the hosted RPA price can change at general availability.
+Sources: [Power Automate pricing](https://www.microsoft.com/en-us/power-platform/products/power-automate/pricing), [Power Platform Licensing Guide December 2026](https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/microsoft/bade/documents/products-and-services/en-us/bizapps/PowerPlatformLicensingGuide.pdf), [Pay-as-you-go meters (Microsoft Learn)](https://learn.microsoft.com/en-us/power-platform/admin/pay-as-you-go-meters). The flow-run meters are still in preview, and Microsoft notes the hosted RPA price can change at general availability.
 
 #### Real-world example — Process vs Hosted Process
 
@@ -106,7 +106,7 @@ Power Pages (the renamed Power Apps Portals) is licensed by **monthly active use
 | **Anonymous Users capacity pack** | **$75 / pack / month** (Tier 1, from 1 pack); **$37.50** (Tier 2, from 20 packs); **$25** (Tier 3, from 200 packs) | 500 anonymous MAUs / site / month per pack. Accrues 500 MB Dataverse database, 4 GB file, and 250 MB log capacity per pack. Unused capacity does not carry over to the next month. |
 | **Power Pages PAYG** | **$4 / authenticated MAU / site; $0.30 / anonymous MAU / site** | Azure-billed; no monthly minimum. Capacity packs cannot be used in a pay-as-you-go environment. |
 
-Sources: [Power Pages pricing](https://www.microsoft.com/en-us/power-platform/products/power-pages/pricing), [Power Platform Licensing Guide November 2026 (PDF)](https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/microsoft/bade/documents/products-and-services/en-us/bizapps/PowerPlatformLicensingGuide.pdf) (volume tiers and capacity accrual), [Pay-as-you-go meters (Microsoft Learn)](https://learn.microsoft.com/en-us/power-platform/admin/pay-as-you-go-meters).
+Sources: [Power Pages pricing](https://www.microsoft.com/en-us/power-platform/products/power-pages/pricing), [Power Platform Licensing Guide December 2026 (PDF)](https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/microsoft/bade/documents/products-and-services/en-us/bizapps/PowerPlatformLicensingGuide.pdf) (volume tiers and capacity accrual), [Pay-as-you-go meters (Microsoft Learn)](https://learn.microsoft.com/en-us/power-platform/admin/pay-as-you-go-meters).
 
 #### Real-world example — Power Pages MAU math
 
@@ -127,21 +127,21 @@ Capacity packs win at steady volumes; PAYG wins for unpredictable spikes. Note t
 
 ### 1.5 Managed Environments and Governance Licensing
 
-**Managed Environments** is Microsoft's governance overlay for Power Platform environments — it surfaces DLP enforcement, sharing limits, weekly digests, Power Platform Pipelines, solution checker enforcement, and "Maker welcome content." Managed Environments has **no separate SKU price**, but it gates feature access by *user-license type*: every user accessing a Managed Environment must hold a **Power Apps Premium**, **Power Automate Premium**, **Power Pages**, or qualifying **Dynamics 365** license ([about Managed Environments](https://learn.microsoft.com/en-us/power-platform/admin/managed-environment-overview)).
+**Managed Environments** is Microsoft's governance overlay for Power Platform environments — it surfaces DLP enforcement, sharing limits, weekly digests, Power Platform Pipelines, solution checker enforcement, and "Maker welcome content." Managed Environments has **no separate SKU price**, but it gates feature access by *user-license type*. The December 2026 Power Platform Licensing Guide lists the licenses and meters that include it: **Power Apps Premium**; **Power Automate Premium, Process, Hosted Process, per user and per flow**; **Power Pages** licenses; the **Copilot Studio tenant license**; **Dynamics 365 Premium, Enterprise, Team Members, Customer Insights and Contact Center** licenses; the **Power Apps per app, Power Pages and Copilot Studio pay-as-you-go meters**; and **Microsoft Copilot** for Copilot Studio features. Once an environment is managed, all active use needs one of these. Use rights that come with Dynamics 365 or Microsoft 365 licenses do not count, and the Power Apps per app and Power Pages meters cover only their own workloads, so flows still need standalone Power Automate licenses ([about Managed Environments](https://learn.microsoft.com/en-us/power-platform/admin/managed-environment-overview)).
 
 The practical consequence: a tenant that adopted Managed Environments for governance reasons cannot mix-and-match M365-seeded users into the same environment. This is the most common reason a sizing exercise sized for "Premium for makers, M365 seeded for everyone else" needs to be re-priced upward.
 
 ### 1.6 Trial, Developer, and non-production licenses
 
 - **30-day trials** are available for Power Apps Premium and Power Automate Premium. Trials convert to paid via the Microsoft 365 admin center or your CSP / EA channel.
-- **Power Apps Developer Plan** (free) replaced the retired Power Apps Community Plan. It provides a personal developer environment for build/test, with **no production rights and no commercial use** ([Developer Plan](https://powerapps.microsoft.com/en-us/developerplan/)). The November 2026 Power Platform Licensing Guide removes the Developer Plan for Power Apps, Power Automate and Dataverse and records it as deprecated. The pricing page still advertises it, so I treat it as a plan on its way out and do not build new practices on it.
+- **Power Apps Developer Plan** (free) replaced the retired Power Apps Community Plan. It provides a personal developer environment for build/test, with **no production rights and no commercial use** ([Developer Plan](https://powerapps.microsoft.com/en-us/developerplan/)). The Power Platform Licensing Guide change log records the Developer Plan for Power Apps, Power Automate and Dataverse as deprecated in December 2026. The pricing page still advertises it, so I treat it as a plan on its way out and do not build new practices on it.
 - **Dynamics 365 30-day trials** are available for each base SKU. Customer Service Premium and Contact Center trials are tenant-bound; voice channel usage during trial incurs ACS pass-through charges if a phone number is provisioned.
 
 ---
 
 ## 2. Microsoft Copilot Studio
 
-Copilot Studio is licensed by **Copilot Credit consumption**, which replaced the legacy "message" terminology on September 1, 2025. Credits pool at the tenant level and are consumed FIFO across **all Copilot Studio agents, all environments, and bundled Dynamics 365 AI agents**. Microsoft documentation consistently references the Contact Center and Customer Service AI agents (Customer Intent, Customer Knowledge, Quality Evaluation) as drawing from the same credit pool. Dynamics 365 Sales agents draw on Copilot Credits too; per the November 2026 Dynamics 365 Licensing Guide, Sales Premium includes 1,000 Copilot Credits per user per month for Dynamics 365 agents and tools.
+Copilot Studio is licensed by **Copilot Credit consumption**, which replaced the legacy "message" terminology on September 1, 2025. Credits pool at the tenant level and are consumed FIFO across **all Copilot Studio agents, all environments, and bundled Dynamics 365 AI agents**. Microsoft documentation consistently references the Contact Center and Customer Service AI agents (Customer Intent, Customer Knowledge, Quality Evaluation) as drawing from the same credit pool. Dynamics 365 Sales agents draw on Copilot Credits too; per the December 2026 Dynamics 365 Licensing Guide, Sales Premium includes 1,000 Copilot Credits per user per month for Dynamics 365 agents and tools.
 
 ### 2.0 Build harnesses and apps (December 2026 guide)
 
@@ -156,25 +156,25 @@ The December 2026 Copilot Studio Licensing Guide still describes **three "harnes
 Manual, non-LLM configuration does **not** consume credits; natural-language authoring, evaluation, and preview do. For Microsoft 365 Copilot USL holders, employee-facing (B2E) runtime of **Standard** harness agents in Microsoft channels falls under fair-usage limits instead of credits. The **Microsoft Copilot** and **Customer conversation** harnesses require Copilot Credits at runtime in every case. (Source: Copilot Studio Licensing Guide, December 2026.)
 
 {: .note }
-**Apps in Copilot Studio are generally available (November 2026).** Makers build **apps** (not only agents) in Copilot Studio with the **Microsoft Copilot harness** and publish them to the **Copilot Managed Runtime host**, a Microsoft-managed, Entra-authenticated runtime for deploying, running, monitoring, and managing apps. Both reached general availability in November 2026. App authoring is billed in **Copilot Credits** by app complexity and the amount of generation and iteration. Hosting, runtime, and management are billed in Copilot Credits and measured through API calls. **Running these apps is included for users with a Power Apps Premium USL**, subject to Power Apps Premium request limits. The November 2026 Power Platform Licensing Guide prices usage above those limits at **0.1 Copilot Credits per API call**. AI-powered runtime (agents, Work IQ APIs) consumes Copilot Credits separately. Two more November 2026 additions sit in the Power Platform guide: apps on the Copilot Managed Runtime can use **Microsoft Fabric** as their data backend, billed in Copilot Credits, and **agentic authoring** (building or updating Power Apps in Copilot Cowork) is **not included in Power Apps licenses** and is billed in Copilot Credits.
+**Apps in Copilot Studio are generally available (November 2026).** Makers build **apps** (not only agents) in Copilot Studio with the **Microsoft Copilot harness** and publish them to the **Copilot Managed Runtime host**, a Microsoft-managed, Entra-authenticated runtime for deploying, running, monitoring, and managing apps. Both reached general availability in November 2026. App authoring is billed in **Copilot Credits** by app complexity and the amount of generation and iteration. Hosting, runtime, and management are billed in Copilot Credits and measured through API calls. **Running these apps is included for users with a Power Apps Premium USL**, subject to Power Apps Premium request limits. The December 2026 Power Platform Licensing Guide prices usage above those limits at **0.1 Copilot Credits per API call**. AI-powered runtime (agents, Work IQ APIs) consumes Copilot Credits separately. Two more November 2026 additions sit in the Power Platform guide: apps on the Copilot Managed Runtime can use **Microsoft Fabric** as their data backend, billed in Copilot Credits, and **agentic authoring** (building or updating Power Apps in Copilot Cowork) is **not included in Power Apps licenses** and is billed in Copilot Credits.
 
 {: .note }
-**Business Application tools, including MCP, are generally available (November 2026).** Business Application tools across Dynamics 365, Power Platform, and Dataverse give Microsoft Copilot and agents shared context on business data. They can be exposed through Work IQ APIs or MCP servers. Their usage consumes Copilot Credits, and users still need the right Dynamics 365 or Power Platform license for the underlying data (Power Platform Licensing Guide November 2026; Copilot Studio Licensing Guide December 2026).
+**Business Application tools, including MCP, are generally available (November 2026).** Business Application tools across Dynamics 365, Power Platform, and Dataverse give Microsoft Copilot and agents shared context on business data. They can be exposed through Work IQ APIs or MCP servers. Their usage consumes Copilot Credits, and users still need the right Dynamics 365 or Power Platform license for the underlying data (Power Platform Licensing Guide December 2026; Copilot Studio Licensing Guide December 2026).
 
 ### 2.1 Commercial models
 
-The December 2026 guide defines **five purchasing options** for Copilot Credits, plus the included Microsoft 365 Copilot path. Two dated changes matter: on **January 1, 2027** the capacity pack rises from **$200 to $250** per month, and the Copilot Credit Pre-Purchase Plan tier discounts stop applying. *(Terminology note: the guide reflects Microsoft's August 2026 rebrand of "Microsoft 365 Copilot" to "**Microsoft Copilot**" — the $30/user/month license and its use rights are unchanged; this article keeps the familiar "Microsoft 365 Copilot" name alongside the new one.)*
+The December 2026 guide defines **five purchasing options** for Copilot Credits, plus the included Microsoft 365 Copilot path. Since **January 1, 2027** the capacity pack costs **$250** per month (it was $200), the Copilot Credit Pre-Purchase Plan tier discounts no longer apply, and new Microsoft Agent Pre-Purchase Plans are sold only through an Enterprise Agreement. *(Terminology note: the guide reflects Microsoft's August 2026 rebrand of "Microsoft 365 Copilot" to "**Microsoft Copilot**" — the $30/user/month license and its use rights are unchanged; this article keeps the familiar "Microsoft 365 Copilot" name alongside the new one.)*
 
 | Purchasing construct | List price (USD) | How it works |
 |----------------------|------------------|--------------|
 | **1. Pay-as-you-go Copilot Credit** (Azure-billed meter) | **$0.01 / Copilot Credit** | Post-pay for the exact credits agents and flows consume in a billing month; no upfront commitment. Decrements the Microsoft Azure Consumption Commitment (MACC); not Azure-prepayment eligible. |
 | **2. AI Flex Plan** (new in the December 2026 guide) | Single monetary commitment | One-year or three-year term, paid upfront or monthly, through the Microsoft Customer Agreement for Enterprise (MCA-E). Covers Copilot Credit usage plus Microsoft Foundry, GitHub AI, and Security Copilot usage. |
-| **3. Copilot Credit Pre-Purchase Plan (P3)** | Tiered discount off PAYG until December 31, 2026 (see tiers below) | One-year pay-upfront pool of Copilot Credits that auto-decrements; overage rolls to PAYG or an added pool. Unused credits expire at the end of the annual term. From January 1, 2027 the tiered discounts no longer apply. |
-| **4. Microsoft Agent Pre-Purchase Plan (P3)** | Tiered discount (see tiers below) | One-year pay-upfront pool priced in **Agent Commit Units (ACUs)** that covers eligible usage across **Copilot Studio *and* Microsoft Foundry**. **1 ACU = $1 = 100 Copilot Credits.** Per environment via billing plan; unused ACUs do not roll over. From January 1, 2027 it can be bought or renewed only through an EA or a CSP partner, online purchase and the built-in tier discounts end, and MCA-E customers can no longer buy or renew it (Microsoft Learn). |
-| **5. Copilot Studio capacity pack** (subscription license) | **$200 / pack / month, billed annually = 25,000 Copilot Credits** ($0.008 / credit); **$250 / pack / month from January 1, 2027** ($0.01 / credit) | Per-tenant subscription; buy packs for expected monthly volume. Unused credits do not roll over month to month. Each builder also needs a **Copilot Studio User License ($0)**. |
+| **3. Copilot Credit Pre-Purchase Plan (P3)** | No tier discount since January 1, 2027 (the tiers below applied until December 31, 2026) | One-year pay-upfront pool of Copilot Credits that auto-decrements; overage rolls to PAYG or an added pool. Unused credits expire at the end of the annual term. |
+| **4. Microsoft Agent Pre-Purchase Plan (P3)** | Tiered discount (see tiers below) | One-year pay-upfront pool priced in **Agent Commit Units (ACUs)** that covers eligible usage across **Copilot Studio *and* Microsoft Foundry**. **1 ACU = $1 = 100 Copilot Credits.** Per environment via billing plan; unused ACUs do not roll over. Since January 1, 2027 new purchases are available only through eligible Enterprise Agreements (EA). MCA-E, CSP and direct online purchases are no longer available. Plans bought on or after January 1, 2027 can be renewed, plans bought before that date cannot, and existing balances stay usable until the plan expires (Microsoft Learn). |
+| **5. Copilot Studio capacity pack** (subscription license) | **$250 / pack / month, billed annually = 25,000 Copilot Credits** ($0.01 / credit; $200 until December 31, 2026) | Per-tenant subscription; buy packs for expected monthly volume. Unused credits do not roll over month to month. Each builder also needs a **Copilot Studio User License ($0)**. |
 | **M365 Copilot included usage** (not a purchase) | No charge for licensed M365 Copilot users | B2E runtime of Standard harness agents in Microsoft channels is included in the $30/user/month M365 Copilot USL when the agent runs under the licensed user's identity; no tenant credits drawn. This does not apply to Microsoft Copilot harness agents or to Computer-Using Agent usage. |
 
-**Copilot Credit Pre-Purchase Plan (P3) tiers** (one-year, pay-upfront; the December 2026 guide states these discounts no longer apply from January 1, 2027):
+**Copilot Credit Pre-Purchase Plan (P3) tiers** (one-year, pay-upfront; the December 2026 guide states these discounts no longer apply from January 1, 2027, so the table shows what applied until then):
 
 | Tier | Copilot Credits | Discount |
 |------|-----------------|----------|
@@ -188,7 +188,7 @@ The December 2026 guide defines **five purchasing options** for Copilot Credits,
 | 8 | 225,000,000 | 17% |
 | 9 | 300,000,000 | 20% |
 
-**Microsoft Agent Pre-Purchase Plan (P3) tiers** (one-year, pay-upfront; priced in ACUs, 1 ACU = $1 = 100 Copilot Credits; Microsoft Learn states the built-in tier discounts no longer apply from January 1, 2027):
+**Microsoft Agent Pre-Purchase Plan (P3) tiers** (one-year, pay-upfront; priced in ACUs, 1 ACU = $1 = 100 Copilot Credits; EA only for new purchases since January 1, 2027):
 
 | Tier | Agent Commit Units (ACUs) | Discount |
 |------|---------------------------|----------|
@@ -253,12 +253,9 @@ There are **three distinct user-license states** that affect how a Copilot Studi
 
 ### 2.4 Role-specific Copilots — Sales and Service
 
-Distinct from Copilot Studio agents and from the in-Customer-Service Copilot, Microsoft also sells two **role-overlay Copilot SKUs**:
+Microsoft 365 Copilot for Sales and Microsoft 365 Copilot for Service used to be sold as separate per-user add-ons. They overlaid Microsoft 365 Copilot with CRM context in Outlook and Teams, for Dynamics 365 Sales or Salesforce on the sales side, and for Dynamics 365 Customer Service or ServiceNow on the service side.
 
-- **Microsoft 365 Copilot for Sales** — overlays M365 Copilot with a Sales-side experience that surfaces CRM context in Outlook and Teams, supports both Dynamics 365 Sales and Salesforce as the system of record.
-- **Microsoft 365 Copilot for Service** — equivalent for Service scenarios, integrating with Dynamics 365 Customer Service and ServiceNow.
-
-Each is a **per-user seat license**. Microsoft does not list a price for them on its public pricing pages, so this article gives none. These SKUs are **not** the same as Copilot Studio credits and are **not** consumed from the tenant credit pool — they are flat per-user subscriptions.
+The Dynamics 365 Licensing Guide change log records both as **removed as separate offers and "now included in Microsoft 365 Copilot"** (October 2025). I no longer plan a separate seat for them. A user with a Microsoft 365 Copilot license gets these role experiences, and they do not draw on the tenant Copilot Credit pool. The Dynamics 365 agents (§4.3, §5.1) are a different thing and do consume Copilot Credits.
 
 ### 2.5 Real-world example — Pre-Purchase vs PAYG break-even
 
@@ -266,10 +263,9 @@ A retail customer expects 50,000 generative answers and 5,000 agent actions per 
 
 - Credits required: 50,000 × 2 + 5,000 × 5 = **125,000 credits / month**.
 - PAYG cost: 125,000 × $0.01 = **$1,250 / month**.
-- Capacity packs today: 5 × $200 packs = **$1,000 / month** for 125,000 credits (5 × 25,000). The effective $0.008 / credit is a 20% saving vs PAYG.
-- Capacity packs from January 1, 2027: 5 × $250 = **$1,250 / month**, the same as PAYG ($0.01 / credit).
+- Capacity packs: 5 × $250 = **$1,250 / month** for 125,000 credits (5 × 25,000), the same as PAYG ($0.01 / credit). Until December 31, 2026 the same five packs cost $1,000 ($0.008 / credit).
 
-**Rule of thumb:** Until December 31, 2026, the **$200 capacity pack** beats PAYG above ~25,000 credits / month. From January 1, 2027 the $250 pack costs the same per credit as PAYG, so the pack only buys a predictable monthly bill, and unused credits still expire each month. The tiered discounts on the **Copilot Credit Pre-Purchase Plan (P3)** also end on that date. For new multi-year AI commitments under MCA-E, Microsoft now points to the **AI Flex Plan**; the **Microsoft Agent Pre-Purchase Plan (P3)** remains the EA and CSP option when one up-front commitment must also cover Microsoft Foundry usage.
+**Rule of thumb:** At $250 the capacity pack costs the same per credit as PAYG. The pack buys a predictable monthly bill, but unused credits expire each month, so PAYG is the better fit whenever volume moves from month to month. The tiered discounts on the **Copilot Credit Pre-Purchase Plan (P3)** no longer apply. For new multi-year AI commitments under MCA-E, Microsoft points to the **AI Flex Plan**. The **Microsoft Agent Pre-Purchase Plan (P3)** is now the EA route when one up-front commitment must also cover Microsoft Foundry usage.
 
 ---
 
@@ -279,34 +275,34 @@ Dataverse is the relational data backbone behind model-driven Power Apps and Dyn
 
 ### 3.1 Default tenant entitlement
 
-The first eligible subscription provisioned in a tenant grants a **one-time tenant-level default**. The **November 2026 Power Platform Licensing Guide** puts the Power Apps Premium **File default at 20 GB and the Log default at 2 GB**. For the **Database default** the guide is still internally inconsistent: its worked example uses **10 GB** while its capacity table lists **20 GB** (these tenant defaults were raised in November 2025). This is not per subscription. Purchasing a second Power Apps Premium or Dynamics 365 SKU does NOT double the default. The per-environment default (3 GB DB / 3 GB File / 1 GB Log for the default environment) is separate ([Dataverse capacity storage](https://learn.microsoft.com/en-us/power-platform/admin/capacity-storage)). The **December 2026 Copilot Studio Licensing Guide** states a **Dataverse-for-Copilot-Studio default of 15 GB Database / 20 GB File / 2 GB Log** per tenant (the Database default rose from 5 GB to 15 GB in December 2025). That is the entitlement a tenant's first Copilot Studio, Power Apps, Power Automate, Power Pages or select Dynamics 365 subscription unlocks. Do not confuse it with the general Power Platform tenant default above. Power Pages capacity packs carry their own tenant default in the November 2026 Power Platform guide (15 GB Database / 2 GB Log), and Dynamics 365 CRM apps carry theirs in the Dynamics 365 guide (30 GB Database / 40 GB File / 2 GB Log, see §3.5).
+The first eligible subscription provisioned in a tenant grants a **one-time tenant-level default**. The **December 2026 Power Platform Licensing Guide** puts the Power Apps Premium **File default at 20 GB and the Log default at 2 GB**. For the **Database default** the guide is still internally inconsistent: its worked example uses **10 GB** while its capacity table lists **20 GB** (these tenant defaults were raised in November 2025). This is not per subscription. Purchasing a second Power Apps Premium or Dynamics 365 SKU does NOT double the default. The per-environment default (3 GB DB / 3 GB File / 1 GB Log for the default environment) is separate ([Dataverse capacity storage](https://learn.microsoft.com/en-us/power-platform/admin/capacity-storage)). The **December 2026 Copilot Studio Licensing Guide** states a **Dataverse-for-Copilot-Studio default of 15 GB Database / 20 GB File / 2 GB Log** per tenant (the Database default rose from 5 GB to 15 GB in December 2025). That is the entitlement a tenant's first Copilot Studio, Power Apps, Power Automate, Power Pages or select Dynamics 365 subscription unlocks. Do not confuse it with the general Power Platform tenant default above. Power Pages capacity packs carry their own tenant default in the December 2026 Power Platform guide (15 GB Database / 2 GB Log), and Dynamics 365 CRM apps carry theirs in the Dynamics 365 guide (30 GB Database / 40 GB File / 2 GB Log, see §3.5).
 
 ### 3.2 Per-license accrued capacity
 
-Dataverse capacity has two distinct dimensions that are easy to confuse: a **one-time tenant Default** (raised in November 2025) and **per-user Accrued** capacity (added for each license). The November 2026 Power Platform Licensing Guide lists them in separate columns, and its per-user numbers agree with the live pricing pages. The table below shows the **per-user accrued** values; the tenant default is covered in §3.1.
+Dataverse capacity has two distinct dimensions that are easy to confuse: a **one-time tenant Default** (raised in November 2025) and **per-user Accrued** capacity (added for each license). The December 2026 Power Platform Licensing Guide lists them in separate columns, and its per-user numbers agree with the live pricing pages. The table below shows the **per-user accrued** values; the tenant default is covered in §3.1.
 
 | License | DB accrued | File accrued | Source |
 |---------|------------|--------------|--------|
-| Power Apps Premium | 250 MB / user | 2 GB / user | Live pricing page and November 2026 PPLG (Accrued column). The 20 GB sometimes cited is the tenant-wide **Default**, not per-user accrual (see §3.1). |
+| Power Apps Premium | 250 MB / user | 2 GB / user | Live pricing page and December 2026 PPLG (Accrued column). The 20 GB sometimes cited is the tenant-wide **Default**, not per-user accrual (see §3.1). |
 | Power Apps per App pass (end of sale) | 50 MB / user / pass | 400 MB / user / pass | April 2026 PPLG. Pay-as-you-go environments instead get 1 GB Database and 1 GB File per environment. |
-| Power Automate Premium | 250 MB / user | 2 GB / user | Live pricing page and November 2026 PPLG. |
-| Power Automate Process / Hosted Process | 50 MB / flow or bot | 200 MB / flow or bot | Live pricing page and November 2026 PPLG. |
-| Power Automate Process Mining add-on | 2 GB / license | 1 TB / license | Live pricing page and November 2026 PPLG. |
-| Power Pages Authenticated Users capacity pack | 2 GB / pack | 16 GB / pack | Live pricing page and November 2026 PPLG (plus 1 GB Log / pack). |
-| Power Pages Anonymous Users capacity pack | 500 MB / pack | 4 GB / pack | Live pricing page and November 2026 PPLG (plus 250 MB Log / pack). |
-| Dynamics 365 Customer Service Enterprise, Contact Center Digital | 250 MB / user | 2 GB / user | November 2026 Dynamics 365 Licensing Guide, on top of the 30 GB / 40 GB / 2 GB CRM tenant default. |
-| Dynamics 365 Contact Center, Contact Center Voice, Customer Service Premium | 250 MB / user | 35 GB / user | November 2026 Dynamics 365 Licensing Guide (the larger File accrual covers call recordings). |
-| Dynamics 365 Customer Service Professional | none listed | none listed | November 2026 Dynamics 365 Licensing Guide shows only the 30 GB / 40 GB / 2 GB tenant default. |
-| Dynamics 365 Business Central Essentials / Premium | 3 GB / 5 GB per user | n/a | November 2026 Dynamics 365 Licensing Guide. These are **Business Central Database** figures on top of an 80 GB tenant default, not Dataverse. |
+| Power Automate Premium | 250 MB / user | 2 GB / user | Live pricing page and December 2026 PPLG. |
+| Power Automate Process / Hosted Process | 50 MB / flow or bot | 200 MB / flow or bot | Live pricing page and December 2026 PPLG. |
+| Power Automate Process Mining add-on | 2 GB / license | 1 TB / license | Live pricing page and December 2026 PPLG. |
+| Power Pages Authenticated Users capacity pack | 2 GB / pack | 16 GB / pack | Live pricing page and December 2026 PPLG (plus 1 GB Log / pack). |
+| Power Pages Anonymous Users capacity pack | 500 MB / pack | 4 GB / pack | Live pricing page and December 2026 PPLG (plus 250 MB Log / pack). |
+| Dynamics 365 Customer Service Enterprise, Contact Center Digital | 250 MB / user | 2 GB / user | December 2026 Dynamics 365 Licensing Guide, on top of the 30 GB / 40 GB / 2 GB CRM tenant default. |
+| Dynamics 365 Contact Center, Contact Center Voice, Customer Service Premium | 250 MB / user | 35 GB / user | December 2026 Dynamics 365 Licensing Guide (the larger File accrual covers call recordings). |
+| Dynamics 365 Customer Service Professional | none listed | none listed | December 2026 Dynamics 365 Licensing Guide shows only the 30 GB / 40 GB / 2 GB tenant default. |
+| Dynamics 365 Business Central Essentials / Premium | 3 GB / 5 GB per user | n/a | December 2026 Dynamics 365 Licensing Guide. These are **Business Central Database** figures on top of an 80 GB tenant default, not Dataverse. |
 
-Sources: [Power Apps pricing](https://www.microsoft.com/en-us/power-platform/products/power-apps/pricing); [Power Automate pricing](https://www.microsoft.com/en-us/power-platform/products/power-automate/pricing); [Power Platform Licensing Guide November 2026 (PDF)](https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/microsoft/bade/documents/products-and-services/en-us/bizapps/PowerPlatformLicensingGuide.pdf); [Dynamics 365 Licensing Guide November 2026 (PDF)](https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/microsoft/bade/documents/products-and-services/en-us/bizapps/Dynamics365LicensingGuide.pdf); [Dynamics 365 Licensing Deck March 2026 (PDF)](https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/microsoft/bade/documents/products-and-services/en-us/bizapps/Dynamics-365-Licensing-Deck-March-2026-PUB.pdf).
+Sources: [Power Apps pricing](https://www.microsoft.com/en-us/power-platform/products/power-apps/pricing); [Power Automate pricing](https://www.microsoft.com/en-us/power-platform/products/power-automate/pricing); [Power Platform Licensing Guide December 2026 (PDF)](https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/microsoft/bade/documents/products-and-services/en-us/bizapps/PowerPlatformLicensingGuide.pdf); [Dynamics 365 Licensing Guide December 2026 (PDF)](https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/microsoft/bade/documents/products-and-services/en-us/bizapps/Dynamics365LicensingGuide.pdf); [Dynamics 365 Licensing Deck March 2026 (PDF)](https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/microsoft/bade/documents/products-and-services/en-us/bizapps/Dynamics-365-Licensing-Deck-March-2026-PUB.pdf).
 
 {: .important }
-**Default vs per-user accrual.** The November 2026 Power Platform Licensing Guide shows Power Apps Premium accruing **250 MB DB + 2 GB File per user**, the same as the pricing page. The larger numbers that circulated (e.g., 20 GB) are the **one-time tenant Database default**, not a per-user accrual, and must not be multiplied per user. The November 2026 Dynamics 365 Licensing Guide follows the same pattern: a one-time 30 GB Database / 40 GB File CRM tenant default plus a small per-seat accrual (§3.5).
+**Default vs per-user accrual.** The December 2026 Power Platform Licensing Guide shows Power Apps Premium accruing **250 MB DB + 2 GB File per user**, the same as the pricing page. The larger numbers that circulated (e.g., 20 GB) are the **one-time tenant Database default**, not a per-user accrual, and must not be multiplied per user. The December 2026 Dynamics 365 Licensing Guide follows the same pattern: a one-time 30 GB Database / 40 GB File CRM tenant default plus a small per-seat accrual (§3.5).
 
 ### 3.3 Capacity add-ons
 
-**Subscription capacity add-ons** (billed annually; per the November 2026 Power Platform and December 2026 Copilot Studio Licensing Guides):
+**Subscription capacity add-ons** (billed annually; per the December 2026 Power Platform and Copilot Studio Licensing Guides):
 
 | Add-on | Minimum quantity | List price (USD) |
 |--------|------------------|------------------|
@@ -337,11 +333,11 @@ Limits:
 An admin can **upgrade a Dataverse-for-Teams environment to a full Dataverse production environment**, at which point Premium licensing rules apply and the per-user accrued capacity is added to the tenant pool. This is a one-way upgrade.
 
 {: .warning }
-**Dataverse for Teams is deprecated.** The November 2026 Power Platform Licensing Guide removes Dataverse for Teams and records it as deprecated. I no longer start new Teams-based apps on it. Existing Dataverse for Teams solutions are the candidates for an upgrade to a full Dataverse environment, with the Premium licensing that comes with it.
+**Dataverse for Teams is deprecated.** The Power Platform Licensing Guide change log records Dataverse for Teams as deprecated in December 2026. I no longer start new Teams-based apps on it. Existing Dataverse for Teams solutions are the candidates for an upgrade to a full Dataverse environment, with the Premium licensing that comes with it.
 
 ### 3.5 Real-world example — Dataverse capacity math
 
-A 200-user Dynamics 365 Customer Service Enterprise tenant in 2026. Customer Service Enterprise is a Dynamics 365 **CRM** app, so per the **November 2026 Dynamics 365 Licensing Guide** it draws on the shared CRM **tenant Default of 30 GB Database / 40 GB File / 2 GB Log** (granted once) plus a **per-user accrued** increment of **250 MB Database / 2 GB File per Enterprise seat** (the same accrual pattern as Power Apps Premium). The 30 GB / 40 GB is the **tenant default, not a per-user number**, the same correction applied to Power Apps in §3.2:
+A 200-user Dynamics 365 Customer Service Enterprise tenant in 2026. Customer Service Enterprise is a Dynamics 365 **CRM** app, so per the **December 2026 Dynamics 365 Licensing Guide** it draws on the shared CRM **tenant Default of 30 GB Database / 40 GB File / 2 GB Log** (granted once) plus a **per-user accrued** increment of **250 MB Database / 2 GB File per Enterprise seat** (the same accrual pattern as Power Apps Premium). The 30 GB / 40 GB is the **tenant default, not a per-user number**, the same correction applied to Power Apps in §3.2:
 
 - Database = 30 GB (tenant default) + 200 × 0.25 GB (accrued per seat) = **80 GB Database**
 - File = 40 GB (tenant default) + 200 × 2 GB (accrued per seat) = **440 GB File**
@@ -367,7 +363,7 @@ Source: [Contact Center pricing](https://www.microsoft.com/en-us/dynamics-365/pr
 
 The Contact Center pricing page also notes discount pricing when Contact Center is purchased with Customer Service Enterprise licenses; the discounted price is not published.
 
-**Capacity entitlements** (per the November 2026 Dynamics 365 Licensing Guide):
+**Capacity entitlements** (per the December 2026 Dynamics 365 Licensing Guide):
 
 - **Unified routing:** 50 record routes per user per month on all three Contact Center SKUs. Chats, calls, and text messages do not count as record routes. A Unified Routing add-on adds 10,000 record routes per tenant per month.
 - **Voice (Contact Center Voice and full Contact Center):** 2,000 Intelligent Voicebot (IVR) minutes per user per month for a conversational IVR bot built in Copilot Studio, and 6,000 Call Intelligence minutes per user per month (transcription, sentiment analysis, AI suggestions, call insights). Add-ons of 500 minutes per tenant per month exist for each. Generative AI features in the voice bot need Copilot Credits.
@@ -393,7 +389,7 @@ Phone-number leases are $1 / month (US local number) and $2 / month (US toll-fre
 
 ### 4.3 Where Copilot Studio meets Contact Center
 
-When a customer interacts with an **AI agent** inside Contact Center — for example, a Customer Intent Agent that captures reason-for-contact before routing, or a Customer Knowledge Agent that drafts answers from the knowledge base — each turn consumes **Copilot Credits at the rates in §2.2** (voice agents bill per minute by voice tier: 10, 35, or 75 credits). The organization must hold either a Copilot Studio Pre-Purchase Plan or PAYG capacity. AI agents are NOT included in the base $110 Contact Center subscription — the official pricing page explicitly labels them "Requires Copilot Credits (sold separately)." **Exception (added July 2026):** the Customer Service pricing page shows **Customer Service Premium** with *included* base Copilot Credit capacity for these agents (footnote: "Base Copilot Credit capacity included in Dynamics 365 Customer Service Premium"). The November 2026 Dynamics 365 Licensing Guide puts this at **1,000 Copilot Credits per user per month**. A Premium seat therefore carries a credit allotment that a standalone Contact Center seat does not. Heavier usage still consumes additional credits.
+When a customer interacts with an **AI agent** inside Contact Center — for example, a Customer Intent Agent that captures reason-for-contact before routing, or a Customer Knowledge Agent that drafts answers from the knowledge base — each turn consumes **Copilot Credits at the rates in §2.2** (voice agents bill per minute by voice tier: 10, 35, or 75 credits). The organization must hold Copilot Credit capacity: capacity packs, a pre-purchase plan, the AI Flex Plan, or PAYG. AI agents are NOT included in the base $110 Contact Center subscription — the official pricing page explicitly labels them "Requires Copilot Credits (sold separately)." **Exception (added July 2026):** the Customer Service pricing page shows **Customer Service Premium** with *included* base Copilot Credit capacity for these agents (footnote: "Base Copilot Credit capacity included in Dynamics 365 Customer Service Premium"). The December 2026 Dynamics 365 Licensing Guide puts this at **1,000 Copilot Credits per user per month**, for Dynamics 365 agents and tools or for custom agents that connect to Dynamics 365 MCP servers. A Premium seat therefore carries a credit allotment that a standalone Contact Center seat does not. Heavier usage still consumes additional credits.
 
 This is the single most-misunderstood line in the entire Dynamics 365 portfolio. Buying Contact Center alone gives you the orchestration runtime — channel ingress, routing, the agent desktop, and reporting. It does NOT give you the AI agents the marketing material is built around. Those run on Copilot Studio credits.
 
@@ -410,7 +406,7 @@ A 60-seat outbound sales team uses Contact Center Voice ($95 × 60 = $5,700 / mo
 - 60 toll-free DIDs at $2/each = **$120**
 - **All-in: $5,700 + $1,638 + $120 = $7,458 / month**
 
-Add a Customer Intent AI agent that captures reason-for-contact on every call (2 credits per turn, average 3 turns per call): 60 × 25 × 21 × 3 × 2 = **189,000 credits / month** ≈ $1,512 / month at today's capacity-pack rate ($0.008 per credit), or $1,890 at pay-as-you-go ($0.01). From January 1, 2027 the $250 pack also works out at $0.01 per credit, so both routes cost $1,890. The AI agent line item is real money, so I budget for it separately.
+Add a Customer Intent AI agent that captures reason-for-contact on every call (2 credits per turn, average 3 turns per call): 60 × 25 × 21 × 3 × 2 = **189,000 credits / month** = **$1,890 / month** at $0.01 per credit on pay-as-you-go. Capacity packs now cost the same per credit, but they come in whole packs of 25,000 credits: 8 packs at $250 = $2,000, with the unused remainder expiring each month. The AI agent line item is real money, so I budget for it separately.
 
 ---
 
@@ -422,16 +418,16 @@ Add a Customer Intent AI agent that captures reason-for-contact on every call (2
 |-----|------------------|-------------|
 | **Customer Service Professional** | **$50 / user / month** | Case management, knowledge management, customer service hub UI, mobile app, M365 integration. **Limited customization:** up to 15 custom tables per application (Dynamics 365 Licensing Guide, Appendix E). **No unified routing**, no multisession workspace, no embedded intelligence. |
 | **Customer Service Enterprise** | **$105 / user / month** | Everything in Professional + unified routing, multisession workspace, embedded intelligence, **Copilot in service representative desktop** (case summary, email draft, conversation summary, Q&A over knowledge), full Power Apps customization (write access to all standard/custom tables, unlimited BPFs, dashboards, forms). |
-| **Customer Service Premium** | **$195 / user / month** | Customer Service Enterprise + Dynamics 365 Contact Center bundled. Saves $20 / user / month vs buying them separately ($105 + $110 = $215). Per the pricing page, Premium also includes **base Copilot Credit capacity** (1,000 Copilot Credits per user per month in the November 2026 Dynamics 365 Licensing Guide) for the bundled AI agents (Customer Intent, Customer Knowledge Management, Case Management, Quality Evaluation), which on Professional/Enterprise "require Copilot Credits (sold separately)." |
+| **Customer Service Premium** | **$195 / user / month** | Customer Service Enterprise + Dynamics 365 Contact Center bundled. Saves $20 / user / month vs buying them separately ($105 + $110 = $215). Per the pricing page, Premium also includes **base Copilot Credit capacity** (1,000 Copilot Credits per user per month in the December 2026 Dynamics 365 Licensing Guide) for the bundled AI agents (Customer Intent, Customer Knowledge Management, Case Management, Quality Evaluation), which on Professional/Enterprise "require Copilot Credits (sold separately)." |
 | **Premium step-up** (introduced March 2026) | No public price | Listed in the March 2026 Dynamics 365 Licensing Deck as a step-up from Customer Service Enterprise to Customer Service Premium. |
 
-Sources: [Customer Service pricing](https://www.microsoft.com/en-us/dynamics-365/products/customer-service/pricing), [Dynamics 365 Licensing Guide November 2026 (PDF)](https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/microsoft/bade/documents/products-and-services/en-us/bizapps/Dynamics365LicensingGuide.pdf), [Dynamics 365 Licensing Deck March 2026 (PDF)](https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/microsoft/bade/documents/products-and-services/en-us/bizapps/Dynamics-365-Licensing-Deck-March-2026-PUB.pdf).
+Sources: [Customer Service pricing](https://www.microsoft.com/en-us/dynamics-365/products/customer-service/pricing), [Dynamics 365 Licensing Guide December 2026 (PDF)](https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/microsoft/bade/documents/products-and-services/en-us/bizapps/Dynamics365LicensingGuide.pdf), [Dynamics 365 Licensing Deck March 2026 (PDF)](https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/microsoft/bade/documents/products-and-services/en-us/bizapps/Dynamics-365-Licensing-Deck-March-2026-PUB.pdf).
 
 **Recent pricing changes.** Customer Service Enterprise moved from $95 to **$105 / user / month** in mid-2025; partner blogs dated 2024 still cite $95. The **40% promotional discount** that ran October 1, 2025 → June 30, 2026 applied to **Customer Service Premium**, **Dynamics 365 Contact Center**, **Contact Center Digital**, and **Contact Center Voice** SKUs only — **Customer Service Enterprise was NOT included** in the promotion. **This promotional window closed on June 30, 2026**, and Microsoft's pricing pages show no successor seat promotion ([Contact Center pricing](https://www.microsoft.com/en-us/dynamics-365/products/contact-center/pricing)). The promotion is EA / CSP only and is not stackable with other discounts.
 
 ### 5.2 Capacity entitlements per Customer Service license
 
-- **Dataverse:** 30 GB Database / 40 GB File / 2 GB Log tenant default for CRM apps, plus per-user accrual of 250 MB Database and 2 GB File for Enterprise or 35 GB File for Premium. Professional shows no per-user accrual (November 2026 Dynamics 365 Licensing Guide).
+- **Dataverse:** 30 GB Database / 40 GB File / 2 GB Log tenant default for CRM apps, plus per-user accrual of 250 MB Database and 2 GB File for Enterprise or 35 GB File for Premium. Professional shows no per-user accrual (December 2026 Dynamics 365 Licensing Guide).
 - **Unified routing** (Enterprise and Premium): 50 records per user per month.
 - **Copilot Credits:** Premium includes 1,000 Copilot Credits per user per month for Customer Service agents; Professional and Enterprise need credits bought separately.
 - **API requests:** 40,000 / user / 24 h.
@@ -439,7 +435,7 @@ Sources: [Customer Service pricing](https://www.microsoft.com/en-us/dynamics-365
 
 ### 5.3 Add-ins available to Customer Service Enterprise
 
-The November 2026 Dynamics 365 Licensing Guide lists **Contact Center Digital, Voice, and Digital + Voice add-ons** for Customer Service Enterprise users who do not want the full Premium bundle. **They cannot be purchased on top of Customer Service Professional.** Microsoft does not publish their prices on the Customer Service pricing page or in the guide. The prices below come from a June 2024 answer by a Microsoft employee in the Dynamics community forum and from TrustRadius, and they are the basis for the comparisons in §5.4 and §5.5.
+The December 2026 Dynamics 365 Licensing Guide lists **Contact Center Digital, Voice, and Digital + Voice add-ons** for Customer Service Enterprise users who do not want the full Premium bundle. **They cannot be purchased on top of Customer Service Professional.** Microsoft does not publish their prices on the Customer Service pricing page or in the guide. The prices below come from a June 2024 answer by a Microsoft employee in the Dynamics community forum and from TrustRadius, and they are the basis for the comparisons in §5.4 and §5.5.
 
 | Add-in (guide name) | Price reported in community sources (USD) | Entitlement |
 |---------------------|-------------------------------------------|-------------|
@@ -447,7 +443,7 @@ The November 2026 Dynamics 365 Licensing Guide lists **Contact Center Digital, V
 | **Contact Center Voice add-on** (formerly Voice Channel Add-in) | **$75 / user / month** | Native ACS-powered voice on Customer Service: inbound/outbound PSTN, IVR, call recording, transcription, sentiment analysis. ACS per-minute pass-through still applies. |
 | **Contact Center Digital + Voice add-on** | **$90 / user / month** | Both of the above. |
 
-Sources: [Dynamics 365 Licensing Guide November 2026 (PDF)](https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/microsoft/bade/documents/products-and-services/en-us/bizapps/Dynamics365LicensingGuide.pdf), [Microsoft Dynamics community thread, MS employee response (June 2024)](https://community.dynamics.com/forums/thread/details/?threadid=5752f6aa-042f-ef11-840a-000d3a18baa0), [TrustRadius Customer Service pricing 2026](https://www.trustradius.com/products/microsoft-dynamics-365-customer-service/pricing).
+Sources: [Dynamics 365 Licensing Guide December 2026 (PDF)](https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/microsoft/bade/documents/products-and-services/en-us/bizapps/Dynamics365LicensingGuide.pdf), [Microsoft Dynamics community thread, MS employee response (June 2024)](https://community.dynamics.com/forums/thread/details/?threadid=5752f6aa-042f-ef11-840a-000d3a18baa0), [TrustRadius Customer Service pricing 2026](https://www.trustradius.com/products/microsoft-dynamics-365-customer-service/pricing).
 
 ### 5.4 Customer Service Enterprise vs Contact Center vs Premium — the decision matrix
 
@@ -485,7 +481,7 @@ Premium under the promo was **$31,500 / month cheaper** for 500 seats than the E
 2. **Count the apps per user.** Power Apps Premium wins when most users run most apps; per-App wins when usage is role-segmented and you can count app users by the hundred, not the thousand.
 3. **Separate the AI line item from the seat line item.** Copilot Studio credits are a separate budget. Contact Center seats do not include AI agent consumption. Customer Service Enterprise seats do not include the omnichannel add-ins.
 4. **Promotions come and go, and eligibility is narrow.** The 40% discount applied to **Customer Service Premium**, **Dynamics 365 Contact Center**, **Contact Center Digital**, and **Contact Center Voice** through June 30, 2026 — **that window has now closed** (as of July 25, 2026 it is no longer shown on the pricing pages). **Customer Service Enterprise was never eligible.** If a sizing exercise is sitting on Enterprise + add-ins, model the Premium alternative explicitly before deciding.
-5. **Watch the moving parts.** Copilot Credit billing rates, Copilot Studio purchasing options (the $250 capacity pack and the end of the tier discounts on January 1, 2027), the Power Apps Premium price increase on the same date, and Dataverse entitlements have all moved within the last 12 months. The Changelog at the end tracks them.
+5. **Watch the moving parts.** Copilot Credit billing rates, Copilot Studio purchasing options (the $250 capacity pack, the end of the pre-purchase tier discounts and the EA-only Agent Pre-Purchase Plan, all from January 1, 2027), the Power Apps Premium price of $22 from the same date, and Dataverse entitlements have all moved within the last 12 months. The Changelog at the end tracks them.
 
 ### 6.2 Cloud variants and regulated tenants
 
@@ -509,9 +505,9 @@ Premium under the promo was **$31,500 / month cheaper** for 500 seats than the E
 
 ### 6.5 Negotiation levers — EA vs CSP vs MCA-E
 
-- **Enterprise Agreement (EA).** Best for very large tenants with predictable three-year demand; gates access to certain volume discounts and gated the 40% Contact Center promotion. From January 1, 2027 the Microsoft Agent Pre-Purchase Plan is sold only through EA and CSP. Price-protected through the EA term.
-- **Cloud Solution Provider (CSP).** Most flexible for mid-market — monthly cadence, partner-managed billing, easier mid-term seat changes.
-- **Microsoft Customer Agreement for Enterprise (MCA-E).** Microsoft's direct-purchase model, replacing some EA scenarios. Modern, online-managed, but coverage varies by region and SKU. From January 1, 2027, MCA-E customers can no longer buy or renew the Microsoft Agent Pre-Purchase Plan; the AI Flex Plan is the MCA-E route for AI commitments.
+- **Enterprise Agreement (EA).** Best for very large tenants with predictable three-year demand; gates access to certain volume discounts and gated the 40% Contact Center promotion. Since January 1, 2027 new Microsoft Agent Pre-Purchase Plans are sold only through eligible EAs. Price-protected through the EA term.
+- **Cloud Solution Provider (CSP).** Most flexible for mid-market — monthly cadence, partner-managed billing, easier mid-term seat changes. CSP partners can no longer sell new Microsoft Agent Pre-Purchase Plans since January 1, 2027.
+- **Microsoft Customer Agreement for Enterprise (MCA-E).** Microsoft's direct-purchase model, replacing some EA scenarios. Modern, online-managed, but coverage varies by region and SKU. Since January 1, 2027, MCA-E customers can no longer buy the Microsoft Agent Pre-Purchase Plan; the AI Flex Plan is the MCA-E route for AI commitments.
 
 ---
 
@@ -519,9 +515,9 @@ Premium under the promo was **$31,500 / month cheaper** for 500 seats than the E
 
 Microsoft's business-application licensing in 2026 reflects a maturing, three-pillar commercial design: **per-user subscriptions** for the seat-based products, **capacity-based consumption metering** for Dataverse and Copilot Studio Copilot Credits, and **MAU-based capacity packs** for citizen-facing Power Pages portals.
 
-The structurally interesting shift of the last twelve months is the consolidation of Power Platform AI consumption under a single **Copilot Credit** meter (new and renewed licenses stopped receiving seeded AI Builder credits on November 1, 2026) — a strategic move toward a unified Azure-billed currency for all AI workloads. Future licensing decisions will increasingly be about *how much AI you can commit to up front* versus *flexibility to spike* (pay-as-you-go), rather than which SKU contains which feature. The January 1, 2027 changes shift that balance: the Copilot Studio capacity pack moves to $250 (the same per-credit price as pay-as-you-go), the pre-purchase tier discounts end, and the AI Flex Plan becomes the multi-product commitment under MCA-E. In parallel, the Power Platform Licensing Guide clarified what had looked like a pricing-page-vs-guide discrepancy: it is the **one-time tenant Dataverse default** that rose (November 2025), not per-user accrual. Power Apps Premium still accrues 250 MB DB / 2 GB File per user, and the Dynamics 365 guide follows the same pattern for CRM seats.
+The structurally interesting shift of the last twelve months is the consolidation of Power Platform AI consumption under a single **Copilot Credit** meter (new and renewed licenses stopped receiving seeded AI Builder credits on November 1, 2026) — a strategic move toward a unified Azure-billed currency for all AI workloads. Future licensing decisions will increasingly be about *how much AI you can commit to up front* versus *flexibility to spike* (pay-as-you-go), rather than which SKU contains which feature. The January 1, 2027 changes shifted that balance: the Copilot Studio capacity pack costs $250 (the same per-credit price as pay-as-you-go), the pre-purchase tier discounts are gone, the Microsoft Agent Pre-Purchase Plan is EA only for new purchases, and the AI Flex Plan is the multi-product commitment under MCA-E. In parallel, the Power Platform Licensing Guide clarified what had looked like a pricing-page-vs-guide discrepancy: it is the **one-time tenant Dataverse default** that rose (November 2025), not per-user accrual. Power Apps Premium still accrues 250 MB DB / 2 GB File per user, and the Dynamics 365 guide follows the same pattern for CRM seats.
 
-For the practitioner, three defaults: **Power Apps Premium for new build-outs unless app usage is clearly segmented by role; Customer Service Premium over Enterprise + add-ins for any deployment that includes both voice and digital messaging (the 40% Contact Center promo that made this especially attractive ran to June 30, 2026 and has since closed — Enterprise was never eligible); Copilot Studio capacity packs above ~25,000 credits / month while they cost $200, then a fresh look at pay-as-you-go, EA or CSP pre-purchase, or the AI Flex Plan once the pack moves to $250 on January 1, 2027.**
+For the practitioner, three defaults: **Power Apps Premium for new build-outs unless app usage is clearly segmented by role; Customer Service Premium over Enterprise + add-ins for any deployment that includes both voice and digital messaging (the 40% Contact Center promo that made this especially attractive ran to June 30, 2026 and has since closed — Enterprise was never eligible); Copilot Studio pay-as-you-go as the starting point now that the $250 capacity pack costs the same per credit, with the AI Flex Plan (MCA-E) or an EA pre-purchase plan once AI spend is large and predictable.**
 
 This article is revised on a rolling basis. The **Changelog** at the end records every license-relevant change Microsoft publishes — price adjustments, SKU additions or retirements, capacity changes, billing rate revisions — with effective date, source, and a one-line impact note.
 
@@ -560,8 +556,8 @@ This article is revised on a rolling basis. The **Changelog** at the end records
 
 ## Sources (primary)
 
-1. [Microsoft Power Platform Licensing Guide, November 2026 (PDF)](https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/microsoft/bade/documents/products-and-services/en-us/bizapps/PowerPlatformLicensingGuide.pdf)
-2. [Microsoft Dynamics 365 Licensing Guide, November 2026 (PDF)](https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/microsoft/bade/documents/products-and-services/en-us/bizapps/Dynamics365LicensingGuide.pdf)
+1. [Microsoft Power Platform Licensing Guide, December 2026 (PDF)](https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/microsoft/bade/documents/products-and-services/en-us/bizapps/PowerPlatformLicensingGuide.pdf)
+2. [Microsoft Dynamics 365 Licensing Guide, December 2026 (PDF)](https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/microsoft/bade/documents/products-and-services/en-us/bizapps/Dynamics365LicensingGuide.pdf)
 3. [Microsoft Dynamics 365 Licensing Deck — March 2026 (PDF)](https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/microsoft/bade/documents/products-and-services/en-us/bizapps/Dynamics-365-Licensing-Deck-March-2026-PUB.pdf)
 4. [Microsoft Copilot Studio Licensing Guide, December 2026 (PDF)](https://cdn-dynmedia-1.microsoft.com/is/content/microsoftcorp/microsoft/bade/documents/products-and-services/en-us/ai/MicrosoftCopilotStudioLicensingGuide.pdf)
 5. [Power Apps pricing](https://www.microsoft.com/en-us/power-platform/products/power-apps/pricing)
@@ -595,6 +591,15 @@ This article is revised on a rolling basis. The **Changelog** at the end records
 
 ## Changelog
 
+**Changelog: 2027-01-01 (Revision 9, Power Platform and Dynamics 365 December 2026 guides, Copilot Studio December 2026 guide).** Changes:
+
+- **Guide references moved to the newest editions:** Power Platform December 2026 and Dynamics 365 December 2026 (both were November 2026). Copilot Studio stays on the December 2026 edition (§1 to §5, Sources).
+- **Power Apps Premium (§1.1, §6.1, §7).** The new prices are now in effect: $22 per user per month and $14 for the 2,000-seat plan, for new purchases, renewals and co-terminations from January 1, 2027. The announcement box now states the current price, and the Premium vs per app example uses $22 ($11,000 a month for 500 users).
+- **Copilot Studio purchasing (§2.1, §2.5, §4.5, §6.5, §7).** The capacity pack is $250 a month ($0.01 per credit) and the Copilot Credit Pre-Purchase Plan tier discounts no longer apply. Corrected the Microsoft Agent Pre-Purchase Plan channel: new purchases are EA only (not EA and CSP), plans bought before January 1, 2027 cannot be renewed, and existing balances stay usable to the end of their term. The §2.5 example now shows packs and PAYG at $1,250 a month, and the §4.5 AI agent line shows $1,890 on PAYG or $2,000 for 8 whole packs. The practitioner defaults in the Conclusion now start from pay-as-you-go.
+- **Copilot for Sales and Copilot for Service (§2.4).** Rewritten: the Dynamics 365 guide records both as included in Microsoft 365 Copilot rather than sold as separate per-user seats.
+- **Managed Environments (§1.5).** The list of licenses that include Managed Environments now follows the December 2026 Power Platform guide, including the Copilot Studio tenant license, Dynamics 365 Team Members and Contact Center, the pay-as-you-go meters, and Microsoft Copilot for Copilot Studio features.
+- **Smaller changes.** The Developer Plan and Dataverse for Teams deprecations are now dated December 2026, as in the guide's change log (§1.1, §1.6, §3.4). The Customer Service Premium credit note adds that the 1,000 monthly credits also cover custom agents that connect to Dynamics 365 MCP servers (§4.3). §4.3 now lists all Copilot Credit purchasing options. The Changelog keeps Revisions 9, 8 and 7.
+
 **Changelog: 2026-12-01 (Revision 8, Power Platform and Dynamics 365 November 2026 guides, Copilot Studio December 2026 guide).** Changes:
 
 - **Guide references moved to the newest editions:** Power Platform November 2026, Copilot Studio December 2026, Dynamics 365 November 2026. Links now point to the Microsoft-hosted PDFs of those editions (§1 to §5, Sources).
@@ -619,11 +624,3 @@ This article is revised on a rolling basis. The **Changelog** at the end records
 - **Copilot Studio pricing link (§2.1, Sources).** Microsoft moved the pricing page to microsoft.com/en-us/copilot/pricing/copilot-studio.
 - **Contact Center (§4.1, §4.5).** Added the pricing-page note on discount pricing with Customer Service Enterprise. The §4.5 example now uses list price because the 40% promotion ended June 30, 2026 (all-in $7,458 per month instead of $5,178), and the AI agent cost is labelled at the capacity-pack rate ($1,512) with the pay-as-you-go figure ($1,890).
 - **Smaller fixes.** §5.5 now gives the Premium promo saving as $31,500 per month for 500 seats (was "roughly $30,000 / user / month"). The Conclusion now says the Changelog is at the end.
-
-**Changelog: 2026-10-01 (Revision 6, Copilot Studio September 2026 and Dynamics 365 August 2026 guides).** Changes:
-
-- **Copilot Studio guide → September 2026 (was August 2026).** Two additions in the September 2026 edition: (1) **Apps in Copilot Studio (Paid Public Preview)** — makers can now build *apps* (not just agents) in Copilot Studio using the **GitHub Copilot harness**, billed through Copilot Credits usage-based billing by app complexity and generation/iteration; and (2) the **Copilot Managed Runtime Host**, where those apps are deployed, run, and managed (Entra auth + enterprise governance), also billed via Copilot Credits — **but running them is included for Power Apps Premium USL holders**, subject to Power Apps Premium request limits (AI runtime such as agents and Work IQ APIs is excluded and consumes credits). §2.0 updated.
-- **"Microsoft 365 Copilot" renamed "Microsoft Copilot" (effective August 2026).** The Copilot Studio guide change log records the rebrand; the $30/user/month license and its use rights are unchanged. Noted at §2.1; the article keeps "Microsoft 365 Copilot" for recognizability alongside the new name.
-- **Dynamics 365 guide → August 2026 (was April 2026).** Links updated (§4.1, Sources). New in this edition: Customer Insights **Journey Creation** and **Outreach Optimization** agents (Paid Public Preview); the March 2026 deck's **Customer Service Enterprise→Premium step-up** and **increased Sales Premium Dataverse capacities** are reflected.
-- **§3.5 corrected and resolved.** The old example multiplied **30 GB per user**, producing a fictitious **6,010 GB**. August 2026 Dynamics 365 data shows **30 GB Database / 40 GB File is the one-time tenant *Default* for D365 CRM apps** — *not* a per-user figure. Per-user *accrued* capacity for an Enterprise CRM seat is a small increment (~250 MB DB / 2 GB File, the Power Apps Premium pattern). The example is rewritten: a 200-seat Customer Service Enterprise tenant entitles ≈ **80 GB Database / 440 GB File**. This closes the §3.5 item flagged since Revision 4.
-- **Changelog moved to the end of the article** (per author preference); the intro now points readers to the end.
