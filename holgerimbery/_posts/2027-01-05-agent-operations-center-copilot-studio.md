@@ -18,17 +18,17 @@ toc: true
 ---
 
 {: .q-left }
-> Building a Copilot Studio agent takes days now. Running fifty of them for two years is a different job, and most organizations have not staffed it yet. In December 2026 Microsoft added three pieces of guidance that point at exactly that job: a reference architecture for an agent operations center, the Agent Change Tracker in the Copilot Agent Kit, and an updated article on validating performance and capacity before you scale. This article is my reading of them, what they mean for architecture and governance, and what I am changing in my own customer projects because of them.
+> Building a Copilot Studio agent takes days now. Running fifty of them for two years is a different job, and most organizations have not staffed it yet. In December 2026, Microsoft added three pieces of guidance that point at exactly that job: a reference architecture for an agent operations center, the Agent Change Tracker in the Copilot Agent Kit, and an updated article on validating performance and capacity before you scale. This article is my reading of them, what they mean for architecture and governance, and what I am changing in my own customer projects because of them.
 
 ## Introduction
 
-Most agent workshops I run spend almost all of their time on building. Which harness, which knowledge sources, which tools, which channel. That is understandable. The maker experience in Copilot Studio has become good enough that a motivated team can get a useful agent in front of users in a short time, and that first demo is where the energy is.
+Most agent workshops I run spend almost all of their time on building. Which harness, which knowledge sources, which tools, which channel. That is understandable. The maker experience in Copilot Studio is good enough that a motivated team can get a useful agent in front of users quickly, and that first demo is where the energy is.
 
 The question that usually comes up late, often after go-live, is a different one. Who gets the call when the agent starts giving wrong answers on a Monday morning? In many organizations the honest answer is "the person who built it". Sometimes that is a business user who built it next to their real job. Sometimes it is a consultant whose contract ended last quarter. Neither is an operations model.
 
-I have seen this pattern with Power Apps and Power Automate for years. A solution starts small, becomes important, and nobody notices the moment it turned into a production system. With agents the same thing happens faster, because agents are easier to build and they talk directly to people. When a flow fails, a process stops. When an agent fails quietly, it keeps talking, and it can keep giving confident answers that are no longer right.
+I have seen this pattern with Power Apps and Power Automate for years. A solution starts small, becomes important, and nobody notices the moment it turns into a production system. With agents, the same thing happens faster because they are easier to build and talk directly to people. When a flow fails, a process stops. When an agent fails quietly, it keeps talking, and it can keep giving confident answers that are no longer right.
 
-So my thesis for this article is simple. Building agents is now the easy part. Running them is the part that decides whether an agent program survives its second year. Microsoft's December guidance is the clearest sign so far that the product team sees it the same way.
+So my thesis for this article is simple. Building agents is now the easy part. Running them is what decides whether an agent program survives its second year. Microsoft's December guidance is the clearest sign so far that the product team sees it the same way.
 
 ## What Microsoft announced
 
@@ -40,7 +40,7 @@ The [What's new in Copilot Studio guidance](https://learn.microsoft.com/en-us/mi
 * An updated article, **Validate agent performance and capacity before you scale**.
 * A new reference architecture in the Power Platform and Copilot Studio Architecture Center: **Build an agent operations center for Copilot Studio agents with Power Platform**.
 
-The [What's new in the Power Platform Architecture Center](https://learn.microsoft.com/en-us/power-platform/architecture/whats-new) page lists the same agent operations center reference architecture for December 2026. Next to it sits a second new reference architecture that is not about agents at first sight: **Integrate host systems with Dataverse by using Azure Service Bus and Logic Apps**.
+The [What's new in the Power Platform Architecture Center](https://learn.microsoft.com/en-us/power-platform/architecture/whats-new) page lists the same agent operations center reference architecture for December 2026. Next to it is a second new reference architecture that isn't about agents at first glance: **Integrate host systems with Dataverse by using Azure Service Bus and Logic Apps**.
 
 | Item | Listed on | Type |
 |---|---|---|
@@ -50,7 +50,7 @@ The [What's new in the Power Platform Architecture Center](https://learn.microso
 | Host systems with Dataverse via Azure Service Bus and Logic Apps | Architecture Center | New reference architecture |
 
 {: .note }
-Both pages show the month, December 2026, not an exact publication day. The entries name the articles. They do not describe their content, so for the detailed component list of the reference architecture, read the article itself. What follows in this post is my interpretation and my own practice, not a summary of Microsoft's diagram.
+Both pages show the month, December 2026, not an exact publication day. The entries name the articles. They don't describe their content, so for a detailed component list of the reference architecture, read the article itself. What follows is my interpretation and my own practice, not a summary of Microsoft's diagram.
 
 ## Why it matters
 
@@ -58,7 +58,7 @@ Each of these items on its own is a normal documentation update. Together they t
 
 I think this shift is overdue, and there is a technical reason why agents need it more than classic apps.
 
-**Agents change behavior without a deployment.** In a classic application the behavior changes when someone deploys new code. Operations teams built their whole discipline around that assumption: change requests, release windows, rollback plans. An agent breaks the assumption in several ways. Someone edits the instructions in the portal. A knowledge source gets a new document, or loses an old one. A connector or an API behind a tool changes its response. The underlying model changes. None of these has to pass through a pipeline, and all of them can change what the agent says to users.
+**Agents change behavior without a deployment.** In a classic application, the behavior changes when someone deploys new code. Operations teams built their whole discipline around that assumption: change requests, release windows, rollback plans. An agent breaks the assumption in several ways. Someone edits the instructions in the portal. A knowledge source gets a new document, or loses an old one. A connector or an API behind a tool changes its response. The underlying model changes. None of these has to pass through a pipeline, and all of them can change what the agent says to users.
 
 **Agents fail softly.** A broken flow throws an error. A degraded agent still answers. It might answer from an outdated policy document, or it might route more conversations to "I can't help with that" than last month. Classic uptime monitoring will show green the whole time.
 
@@ -72,7 +72,7 @@ This is where I want to get concrete. I break the topic into four questions: wha
 
 ### What an operations center for agents actually monitors
 
-An operations center that only counts sessions is a reporting dashboard, not an operations center. The test I use is simple. For every signal, there must be a person who acts when it moves. If nobody acts, the signal is decoration.
+An operations center that only counts sessions is a reporting dashboard, not an operations center. The test I use is simple. For every signal, someone must act when it moves. If nobody acts, the signal is decoration.
 
 This is the signal set I work with. It is my own list, built from project experience, not Microsoft's component list.
 
@@ -89,7 +89,7 @@ Two of these rows deserve a comment.
 
 **Answer quality is the hard one.** Errors and latency are easy to measure. Quality is not. In practice I use proxies: escalation rate, the share of conversations that end without resolution, thumbs-down feedback, and a fixed set of test questions that runs on a schedule and compares answers against expected ones. None of these is perfect. Together they catch most regressions before users complain loudly.
 
-**Dependencies are the most underrated row.** In my experience most agent incidents are not caused by the agent. They are caused by something the agent depends on. A SharePoint library gets restructured. An API gets a new version. A back-end system is slow at month end. An operations center that watches only the agent will keep finding symptoms and never the cause.
+**Dependencies are the most underrated row.** In my experience, most agent incidents are not caused by the agent. They are caused by something the agent depends on. A SharePoint library gets restructured. An API gets a new version. A back-end system is slow at month-end. An operations center that watches only the agent will keep finding symptoms and never the cause.
 
 ### Where the operations data lives
 
@@ -99,11 +99,11 @@ An operations center needs data from many environments in one place. That forces
 
 **What you collect.** Conversation transcripts are the richest signal and the most sensitive data. They contain whatever users typed, including personal data they should not have typed. Before I collect transcripts centrally, I want the data protection officer in the room, a clear retention period, and a documented purpose. In Germany, anything that can be used to monitor employee behavior usually needs the works council as well. Plan for that in the project timeline, not at the end.
 
-**Retention and volume.** Agent telemetry grows fast. Decide up front how long you keep detailed data and what you aggregate. Dataverse storage is not free, and an operations center that fills up capacity becomes its own incident.
+**Retention and volume.** Agent telemetry grows fast. Decide up front how long you keep detailed data and what you aggregate. Dataverse storage isn't free, and an operations center that fills up becomes its own incident.
 
 ### Change tracking as an audit and release control
 
-I am most interested in the Agent Change Tracker, because change is where agent operations differ most from classic operations. I have not yet used it in a customer tenant, so I will not describe its features here. What I can describe is what I need from change tracking for agents, and what I will test it against.
+I am most interested in the Agent Change Tracker, because change is where agent operations differ most from classic operations. I haven't used it in a customer tenant yet, so I will not describe its features here. What I can describe is what I need from agent change tracking, and what I will test it against.
 
 I need to answer five questions for any agent in production, at any time:
 
@@ -119,22 +119,22 @@ The fifth question is the important one. Makers can edit agents directly in the 
 
 **As a release control,** it becomes a tripwire. My rule in projects is that every change in production must be traceable to a pipeline run. A change that shows up in the tracker without a matching release is treated as an incident, not as a curiosity. That sounds strict. In practice it is the only way I know to keep "quick fixes in prod" from turning into an agent nobody can explain.
 
-There is a tradeoff. Strict release control slows down the business teams who like the speed of editing in the portal. I accept that for agents that are customer-facing, act autonomously, or touch regulated data. For a team-internal helper agent, it is overkill, and I do not enforce it there.
+There is a tradeoff. Strict release control slows down the business teams who like the speed of editing in the portal. I accept that for customer-facing agents, agents that act autonomously, or agents that touch regulated data. For a team-internal helper agent, it is overkill, and I do not enforce it there.
 
 ### Capacity and performance testing before scale-out
 
 The updated article title, "Validate agent performance and capacity before you scale", is a sentence I would put on the wall of every agent program.
 
-The pattern I keep seeing goes like this. A pilot runs with a small, friendly group. Response times are fine, nobody complains, and the rollout to the whole company gets approved. Then the first Monday morning, or the first payroll day, or the first big IT outage, sends many times the pilot load at the agent in a few minutes. That is when you find out where the limits are.
+The pattern I keep seeing goes like this. A pilot runs with a small, friendly group. Response times are fine, nobody complains, and the rollout to the whole company gets approved. Then the first Monday morning, or the first payroll day, or the first big IT outage sends many times the pilot load to the agent in a few minutes. That is when you find out where the limits are.
 
-A pilot proves that the agent is useful. It does not prove that the agent holds under load. These are the points I look at before any scale-out step:
+A pilot proves that the agent is useful. It doesn't prove the agent holds up under load. These are the points I look at before any scale-out step:
 
 * **Realistic conversation mix.** Load tests with one simple question repeated thousands of times tell you nothing. Real traffic mixes short questions, long multi-turn conversations, and conversations that call tools.
 * **Peaks, not averages.** Test the worst hour of the busiest day you can predict, not the average day.
-* **The back end.** In my experience the agent is rarely the bottleneck. The HR system, the ticketing API, or the on-premises database behind a tool usually is. Those systems were sized for human users clicking through forms, not for an agent calling them on behalf of thousands of people.
+* **The back end.** In my experience, the agent is rarely the bottleneck. The HR system, the ticketing API, or the on-premises database behind a tool usually is. Those systems were sized for human users clicking through forms, not for an agent calling them on behalf of thousands of people.
 * **Degradation behavior.** Decide what the agent should say when a back end is slow or down, and test that it actually says it.
 
-This is where the second December reference architecture, on integrating host systems with Dataverse through Azure Service Bus and Logic Apps, becomes interesting for agent teams too. I have not mapped its content to agent scenarios yet, but the general idea of putting a queue between a fast-moving front end and a slow host system is a well-known way to protect the host system. When agents start to generate real load on old back ends, that kind of decoupling moves from "nice to have" to "needed".
+This is where the second December reference architecture, on integrating host systems with Dataverse through Azure Service Bus and Logic Apps, becomes interesting for agent teams too. I have not mapped its content to agent scenarios yet, but the general idea of putting a queue between a fast-moving front end and a slow host system is a well-known way to protect the host system. When agents start generating real load on old back ends, that kind of decoupling moves from "nice to have" to "needed."
 
 ## Governance implications
 
@@ -154,7 +154,7 @@ My view is that none of them can own it alone, and that the split should follow 
 
 **IT operations owns the run** for agents above a defined criticality. That means monitoring availability, errors, capacity, and dependencies, with the normal incident and on-call processes. Agents go into the service catalog like any other service.
 
-**The business owns the content and the answer quality.** Every production agent has a named agent owner in the business. That person is accountable for whether the answers are right, reviews quality signals on a fixed schedule, and approves content changes.
+**The business owns the content and the answer quality.** Every production agent has a named agent owner in the business. That person is accountable for answer accuracy, reviews quality signals on a fixed schedule, and approves content changes.
 
 The tier model is what makes this workable. Not every agent needs IT operations on call. The criteria I use to place an agent in a tier are:
 
@@ -172,7 +172,7 @@ An agent without a named business owner should not go to production. When the ow
 
 This is what I do in customer projects, and what I am adding now that the December guidance is out.
 
-**Start with an inventory.** Before anyone designs an operations center, I want a list of every agent in production: name, environment, owner, audience, and what it connects to. In most tenants this list does not exist, and building it is already a useful result.
+**Start with an inventory.** Before anyone designs an operations center, I want a list of every agent in production: name, environment, owner, audience, and what it connects to. In most tenants, this list doesn't exist, and building it is already a useful outcome.
 
 **Assign tiers and owners.** Every agent gets a tier based on the criteria above and a named business owner. Agents without an owner get a deadline.
 
@@ -192,7 +192,7 @@ Next, I am mapping the Microsoft reference architecture against the signal set a
 
 None of this is a big launch. It is a handful of entries on two documentation pages, and together they say something that experienced operations people already know: anything that real users depend on needs monitoring, change control, capacity planning, and clear ownership. Agents are no exception. They need this more, because they change without deployments and fail without errors.
 
-The technical building blocks are arriving: a reference architecture for the operations center, a change tracker in the Copilot Agent Kit, and guidance on capacity validation. The harder part is organizational. Someone has to own the run, and that decision is better made before the first incident than during it.
+The technical building blocks are arriving: a reference architecture for the operations center, a change tracker in the Copilot Agent Kit, and guidance on capacity validation. The harder part is organizational. Someone has to own the run, and it's better to decide before the first incident than during it.
 
 A good next step is to pick your most important production agent and answer three questions for it today: who gets the call when it gives wrong answers, what changed in it during the last month, and how much load it was tested for. If any of those answers is "I don't know", that is where your agent operations center starts.
 
