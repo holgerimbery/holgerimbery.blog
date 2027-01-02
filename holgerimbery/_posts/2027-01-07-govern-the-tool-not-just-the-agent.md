@@ -6,8 +6,8 @@ description: "Agents are only as risky as the tools they can call. A look at Fou
 date: 27-01-07
 author: admin
 slug: govern-the-tool-not-just-the-agent
-image: [TODO: hero image URL]
-image_caption: "[TODO: photo credit]"
+image: https://raw.githubusercontent.com/holgerimbery/holgerimbery.blog/main/holgerimbery/images/2027/01/anton-savinov-2Qlj2Gaft7w-unsplash.jpg
+image_caption: Photo by <a href="https://unsplash.com/@tonchik?utm_source=unsplash&amp;utm_medium=referral&amp;utm_content=creditCopyText">Anton Savinov</a> on <a href="https://unsplash.com/photos/a-bunch-of-tools-hanging-up-on-a-wall-2Qlj2Gaft7w?utm_source=unsplash&amp;utm_medium=referral&amp;utm_content=creditCopyText">Unsplash</a>
 tags:
   - agent365
   - agentgovernance

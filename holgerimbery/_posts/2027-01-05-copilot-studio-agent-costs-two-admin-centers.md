@@ -6,7 +6,7 @@ description: "Copilot Studio is moving to agents that bill for every task, and c
 date: 27-01-05
 author: admin
 slug: copilot-studio-agent-costs-two-admin-centers
-image: https://raw.githubusercontent.com/holgerimbery/holgerimbery.blog/main/holgerimbery/images/2027/01/
+image: https://raw.githubusercontent.com/holgerimbery/holgerimbery.blog/main/holgerimbery/images/2027/01/sasun-bughdaryan-5AmcgCr8N1Y-unsplash.jpg
 image_caption: Photo by <a href="https://unsplash.com/@sasun1990?utm_source=unsplash&amp;utm_medium=referral&amp;utm_content=creditCopyText">Sasun Bughdaryan</a> on <a href="https://unsplash.com/photos/a-piggy-bank-wearing-glasses-next-to-a-calculator-5AmcgCr8N1Y?utm_source=unsplash&amp;utm_medium=referral&amp;utm_content=creditCopyText">Unsplash</a>
 tags:
   - agent365
